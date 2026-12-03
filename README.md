@@ -1,6 +1,6 @@
 # Only Skills You Need
 
-Reusable AI agent skills distilled from real production sessions — focused on faceless animated explainer videos, deterministic HyperFrames 3D/Canvas motion graphics, voiceover/caption audio pipelines, social video framing, and pre/post-render quality assurance.
+Reusable AI agent skills distilled from real production sessions — focused on faceless animated explainer videos, deterministic HyperFrames 3D/Canvas motion graphics, voiceover/caption audio pipelines, social video framing, pre/post-render quality assurance, and Next.js App Router technical SEO.
 
 ## Skills Included
 
@@ -13,6 +13,7 @@ Reusable AI agent skills distilled from real production sessions — focused on 
 | `hyperframes-canvas-effects` | Deterministic live HTML5 `<canvas>` pixel effects (multi-pass blur, mosaic pixelation, emoji spring pop, solid covers) | [`skills/hyperframes-canvas-effects/SKILL.md`](./skills/hyperframes-canvas-effects/SKILL.md) |
 | `heygen-voice-captions-mix` | Per-scene HeyGen TTS + word timestamps, synchronized captions, looped BGM, delayed SFX, and LUFS/dBTP mixing | [`skills/heygen-voice-captions-mix/SKILL.md`](./skills/heygen-voice-captions-mix/SKILL.md) |
 | `hyperframes-qa-loop` | Pre-render lint/craft fixes, `snapshot --review` beat/seam visual inspection, and post-render MP4/audio verification | [`skills/hyperframes-qa-loop/SKILL.md`](./skills/hyperframes-qa-loop/SKILL.md) |
+| `nextjs-app-seo` | Technical, canonical, JSON-LD, crawlability, LCP, and rendered-HTML verification workflow for Next.js App Router sites | [`skills/nextjs-app-seo/SKILL.md`](./skills/nextjs-app-seo/SKILL.md) |
 
 ## Installation
 
