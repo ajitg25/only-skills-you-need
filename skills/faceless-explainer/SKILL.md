@@ -14,7 +14,7 @@ Produces a finished, verified MP4 (`45–75 s`) built from bespoke 3D WebGL, vec
 
 ## 1. Preflight Before Building
 
-Verify environment dependencies up front before generating assets or authoring scenes:
+Run `video-env-setup` first if the workstation has not been verified yet, and confirm all dependencies up front before generating assets or authoring scenes:
 
 1. **FFmpeg & FFprobe** (required to encode MP4 and inspect streams):
    ```bash

@@ -6,6 +6,7 @@ Reusable AI agent skills distilled from real production sessions — focused on 
 
 | Skill | Purpose | Path |
 | --- | --- | --- |
+| `video-env-setup` | One-stop setup & diagnostics for HyperFrames, HeyGen auth, FFmpeg, FFprobe, Chrome, and optional offline tools | [`skills/video-env-setup/SKILL.md`](./skills/video-env-setup/SKILL.md) |
 | `faceless-explainer` | End-to-end 45–75 s faceless animated explainer MP4 from scratch (no screen recordings) | [`skills/faceless-explainer/SKILL.md`](./skills/faceless-explainer/SKILL.md) |
 | `social-video-framing` | Platform aspect ratio selection (16:9 for X/LinkedIn vs. 9:16 for Reels/TikTok/Shorts) and safe-zone proportion discipline | [`skills/social-video-framing/SKILL.md`](./skills/social-video-framing/SKILL.md) |
 | `hyperframes-threejs-3d` | Deterministic Three.js WebGL scenes and 3D logo lockups inside HyperFrames sub-compositions | [`skills/hyperframes-threejs-3d/SKILL.md`](./skills/hyperframes-threejs-3d/SKILL.md) |
