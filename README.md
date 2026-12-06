@@ -19,6 +19,12 @@ Reusable AI agent skills distilled from real production sessions — focused on 
 | `daily-video-series` | Recurring "Day N" video series: day counter, data diff, never-repeating scripts, one folder per day | [`skills/daily-video-series/SKILL.md`](./skills/daily-video-series/SKILL.md) |
 | `supabase-mcp-read-only` | Read-only guardrail for the Supabase MCP (server flag plus deny rules) and how to prove it works | [`skills/supabase-mcp-read-only/SKILL.md`](./skills/supabase-mcp-read-only/SKILL.md) |
 
+## Use all skills globally (this machine)
+
+```bash
+./scripts/link-skills.sh   # symlinks every skills/* folder into ~/.claude/skills; re-run after adding a skill
+```
+
 ## Installation
 
 Copy any skill folder into your workspace `.agents/skills/` or global `~/.gemini/config/skills/` directory, or install directly with `npx skills add`:
