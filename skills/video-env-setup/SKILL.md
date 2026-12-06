@@ -69,7 +69,16 @@ Never silently swap to local models without asking the user first. Install these
 | Local Transcription (Parakeet / Whisper) | `npx hyperframes models install parakeet` or `brew install whisper-cpp` |
 | Local Music (MusicGen) | `pip install transformers torch soundfile numpy` |
 
-## 5. Final Readiness Gate
+## 5. Machine Quirks Found in Real Sessions
+
+- **ffmpeg may lack `drawtext`** (no libfreetype): check `ffmpeg -hide_banner -filters | grep drawtext`. If absent, do on-screen text in the editor or HTML, not ffmpeg.
+- **macOS has no `timeout`**: use the tool's own timeout parameter.
+- **Playwright** needs its own browser: `npm i playwright && npx playwright install chromium`; run headed for WebGL.
+- **Chromium `--kiosk` is not true full screen on macOS**; record the page (see `web-app-demo-video`).
+- Desktop-control tools (computer use) may be unavailable; plan for scripted capture instead of driving the real mouse.
+- Plugin CLI: when `npx hyperframes` is not on the path, run the plugin launcher (`node <SKILLS>/hyperframes/scripts/plugin-cli.mjs <command>`).
+
+## 6. Final Readiness Gate
 
 The machine is ready for autonomous video creation when all of the following succeed:
 

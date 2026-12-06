@@ -1,6 +1,6 @@
 # Only Skills You Need
 
-Reusable AI agent skills distilled from real production sessions — focused on faceless animated explainer videos, deterministic HyperFrames 3D/Canvas motion graphics, voiceover/caption audio pipelines, social video framing, pre/post-render quality assurance, and Next.js App Router technical SEO.
+Reusable AI agent skills distilled from real production sessions — focused on faceless animated explainer videos, deterministic HyperFrames 3D/Canvas motion graphics, voiceover/caption audio pipelines, social video framing, pre/post-render quality assurance, Next.js App Router technical SEO, and anti-slop web UI guardrails.
 
 ## Skills Included
 
@@ -14,6 +14,10 @@ Reusable AI agent skills distilled from real production sessions — focused on 
 | `heygen-voice-captions-mix` | Per-scene HeyGen TTS + word timestamps, synchronized captions, looped BGM, delayed SFX, and LUFS/dBTP mixing | [`skills/heygen-voice-captions-mix/SKILL.md`](./skills/heygen-voice-captions-mix/SKILL.md) |
 | `hyperframes-qa-loop` | Pre-render lint/craft fixes, `snapshot --review` beat/seam visual inspection, and post-render MP4/audio verification | [`skills/hyperframes-qa-loop/SKILL.md`](./skills/hyperframes-qa-loop/SKILL.md) |
 | `nextjs-app-seo` | Technical, canonical, OG cards, FAQ/JSON-LD schemas, crawlability, dynamic-page indexability, AI crawler access, analytics hygiene, LCP, rendered/live HTML verification, and post-deploy indexing for Next.js App Router sites | [`skills/nextjs-app-seo/SKILL.md`](./skills/nextjs-app-seo/SKILL.md) |
+| `anti-slop-web` | Visual, copy, layout, and interaction guardrails so websites and web apps look intentionally crafted instead of generic AI slop | [`skills/anti-slop-web/SKILL.md`](./skills/anti-slop-web/SKILL.md) |
+| `web-app-demo-video` | Scripted, full-frame demo videos of a live web or WebGL app: Playwright page capture, ffmpeg cuts, OpenScreen titles and export | [`skills/web-app-demo-video/SKILL.md`](./skills/web-app-demo-video/SKILL.md) |
+| `daily-video-series` | Recurring "Day N" video series: day counter, data diff, never-repeating scripts, one folder per day | [`skills/daily-video-series/SKILL.md`](./skills/daily-video-series/SKILL.md) |
+| `supabase-mcp-read-only` | Read-only guardrail for the Supabase MCP (server flag plus deny rules) and how to prove it works | [`skills/supabase-mcp-read-only/SKILL.md`](./skills/supabase-mcp-read-only/SKILL.md) |
 
 ## Installation
 

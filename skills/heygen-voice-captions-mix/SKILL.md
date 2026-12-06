@@ -19,6 +19,13 @@ Synthesize each scene's spoken line individually via HeyGen Starfish (`heygen-tt
 - **Pro tip when FFmpeg isn't installed yet:** Output `.mp3` (`-o assets/voice/s01.mp3 --words assets/voice/s01.words.json`) — `.mp3` writes raw bytes without needing `ffmpeg`, while still returning exact duration and word timestamps. (Use `.wav` once `ffmpeg` is installed if preferred.)
 - **Voice selection:** List voices with `heygen-tts.mjs --list`. For startup explainers, `991e44c70203403aabd0119611fae7c6` (*Trevin - Direct & Inspiring*) or `a3a4aa242aaf431ea8ec2c4b3bb332fa` (*Wade - Resonant & Narrative*) deliver crisp ~2.5–3.1 wps pacing.
 
+### `media-use` voice pitfalls (learned the hard way)
+
+- `npx hyperframes media-use resolve --type voice --intent "<text>"` reads the **intent aloud word for word**. Never put style notes ("warm, energetic narrator") or the word "Script:" in it, or the narrator says them. Put only the spoken lines.
+- Spell names for the voice: a handle like `jsmithx` -> "J Smith X", numbers in words, `example.com` -> "example dot com".
+- Check every take: `npx hyperframes transcribe <file>` writes `transcript.json` next to it with per-word times. Read the words back for pronunciation errors, and use the times to place visuals. A re-take reuses free minutes (Free plan: 3 min a month).
+- Add a small delay (about 1.5 s) before the voice starts so the opening shot can land first.
+
 ## 2. Synchronized Word-Highlighted Captions
 
 Run [scripts/group-captions.mjs](./scripts/group-captions.mjs) (passing scene offsets) to merge per-scene `.words.json` files into `3–4` word phrase groups without 1-word orphans:
