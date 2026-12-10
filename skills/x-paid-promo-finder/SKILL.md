@@ -2,7 +2,7 @@
 name: x-paid-promo-finder
 description: >-
   Checks paid creator-deal platforms (Pixero, Directly, Naano, Hyperorganic,
-  River, Transformer, PaidPost, Passionfroot, Tutti, Celebex, Gott Creators, Unfair) for open X (Twitter) promo deals for @unfiltered_ajit,
+  River, Transformer, PaidPost, Airaa, Slotted, Passionfroot, Tutti, Bandwagon, MadeForCollab, Celebex, Gott Creators, Unfair) for open X (Twitter) promo deals for @unfiltered_ajit,
   and reports which are new, open, applied, or closed. Use when the user types
   /x-paid-promo-finder or asks whether there are any paid promo deals for them.
 ---
@@ -27,8 +27,12 @@ Opens each creator-deal platform in the user's already-logged-in Chrome, reads t
 | River (Hackmamba) | https://river.hackmamba.io/ | ok |
 | Transformer | https://transformer.gg/ | ok |
 | PaidPost | https://paidpost.net/for-creators | ok |
+| Airaa | https://app.airaa.xyz/ | ok |
+| Slotted | https://creators.slotted.si/ | ok |
 | Passionfroot | https://workspace.passionfroot.me/ | **yellow, user marked caution; report but flag** |
 | Tutti | https://tutti.so/ | **yellow, user marked caution; report but flag** |
+| Bandwagon | https://bandwagon.works/ | **yellow, user marked caution; report but flag** |
+| MadeForCollab | https://www.madeforcollab.com/creators | **yellow, user marked caution; report but flag** |
 | Celebex | https://celebex.notpeople.ai/creator/pools | **yellow, user marked caution; report but flag; always check Pools** |
 | Gott Creators | https://gottcreators.com/creators | **red, user marked it bad; report but flag** |
 | Unfair | https://unfair.so | **red, user marked it bad; report but flag** |
