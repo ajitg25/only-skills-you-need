@@ -19,6 +19,11 @@ Reusable AI agent skills distilled from real production sessions — focused on 
 | `web-app-demo-video` | Scripted, full-frame demo videos of a live web or WebGL app: Playwright page capture, ffmpeg cuts, OpenScreen titles and export | [`skills/web-app-demo-video/SKILL.md`](./skills/web-app-demo-video/SKILL.md) |
 | `daily-video-series` | Recurring "Day N" video series: day counter, data diff, never-repeating scripts, one folder per day | [`skills/daily-video-series/SKILL.md`](./skills/daily-video-series/SKILL.md) |
 | `supabase-mcp-read-only` | Read-only guardrail for the Supabase MCP (server flag plus deny rules) and how to prove it works | [`skills/supabase-mcp-read-only/SKILL.md`](./skills/supabase-mcp-read-only/SKILL.md) |
+| `reel-pipeline` | Runs one Hinglish psychology Reel end to end: reel-topics → (approve) → reel-script → (approve) → storybook-reel-video | [`skills/reel-pipeline/SKILL.md`](./skills/reel-pipeline/SKILL.md) |
+| `reel-topics` | Step 1: 5-topic shortlist (title, hook, concept + source, takeaway, visual beats) from a concept bank and the topics log, then stop | [`skills/reel-topics/SKILL.md`](./skills/reel-topics/SKILL.md) |
+| `reel-script` | Step 2: verified 12–16 line script, Devanagari voice + word-matched Roman captions, visual beats, sources, post caption, script.json | [`skills/reel-script/SKILL.md`](./skills/reel-script/SKILL.md) |
+| `storybook-reel-video` | Step 3: script.json → 2.5D storybook Reel (Blender stickman kit): ElevenLabs voice with exact word timing, scene template, stills review, 8-sample render, word-timed SFX/music mix, checks | [`skills/storybook-reel-video/SKILL.md`](./skills/storybook-reel-video/SKILL.md) |
+| `reel-post-copy` | Step 4: Instagram caption + YouTube Shorts title/description in a fixed, human-sounding Hinglish format (instagram.md, youtube.md) | [`skills/reel-post-copy/SKILL.md`](./skills/reel-post-copy/SKILL.md) |
 
 ## Use all skills globally (this machine)
 

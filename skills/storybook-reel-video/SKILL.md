@@ -1,0 +1,58 @@
+---
+name: storybook-reel-video
+description: >-
+  Use when an approved script (script.json from reel-script) must become a
+  finished 9:16 Reel in the 2.5D storybook look: flat cartoon characters in
+  lit, inked 3D Blender sets (stickman-advanced kit), ElevenLabs Hinglish voice,
+  word-timed captions, CC0 sound effects and music. Step 3 of reel-pipeline;
+  also "make the video", "render episode NNN", "storybook style".
+---
+
+# Storybook Reel Video (step 3 of reel-pipeline)
+
+Input: `episodes/NNN-slug/script.json` (approved). Output: `episodes/NNN-slug/final_mix.mp4` (1080×1920, 30 fps, −14 LUFS) + README with credits and caption.
+Reference episode: `~/Documents/Github/insta-video/episodes/001-overthinking-raat/` (38 s, 17 shots, 3 sets, ~45 min on Apple M5).
+
+## Paths
+```
+INSTA=~/Documents/Github/insta-video
+KIT=$INSTA/stickman-advanced            # blender kit (MIT, audited)
+PY=~/.cache/stickman-studio/venv/bin/python   # pillow + numpy only; never run kit/setup.py (it installs)
+SKILL=<this skill folder>
+EP=$INSTA/episodes/NNN-slug
+```
+`$KIT/kit/env.json` must exist (hand-written, no setup.py): `{"python": PY, "blender": "/opt/homebrew/bin/blender", "ffmpeg": "/opt/homebrew/bin/ffmpeg", "font": "/System/Library/Fonts/Supplemental/Arial Black.ttf", "kokoro_model": null, "kokoro_voices": null, "whisper": null}`.
+
+## Steps
+1. **Scaffold** `python3 $SKILL/scripts/new_episode.py $EP` → audio/, story/, scene template, cast.json, mix.py, sfx.json, voice_text.txt. Fix any word-count warning in script.json first.
+2. **Voice** (ElevenLabs MCP, credits: ~1 credit per character): `creative_generate_speech` with the text of `voice_text.txt`, `model_id="eleven_v4"`, `generations_count=1`, voice `E8ONrYus7I3LTmgx92L6` ("Swati", warm female, channel default; male option `xoIa9hP75TiOUbNcYvrL` "Adii"). Poll `creative_get_flow_run_status`; then
+   - `curl -s -o $EP/audio/voice.mp3 "<content_url>"`
+   - save the response's `words` array as `$EP/audio/words_el.json` (exact word timestamps; no transcription credits needed).
+   Never call generate twice to retry. Free-tier ElevenLabs voices have no commercial rights: fine for testing.
+3. **Timing** `python3 $SKILL/scripts/make_timing.py $EP` → story/voice.wav + story/timing.json. It says which route it used (exact or estimated).
+4. **Cast** edit `story/cast.json` (hero first; see cheat sheet), then `cd $KIT && $PY kit/chars.py $EP/story && $PY kit/chars_art2.py $EP/story`; look at `story/cast/lineup.jpg`.
+5. **Scene** edit `story/scene.py` from the template (episode 001's scene). Keep the look block, helpers (`W`, `vis`, `attach`, `energy`, `thought`) and any set that fits (night bedroom, office, study). Replace acting, props and shots with the new script's visual beats: one shot per 1–2 lines, every line gets a beat on its key word, hook shot already moving. Build new sets from `references/kit-cheatsheet.md`; don't read studio.py unless the sheet lacks something.
+6. **Stills** `cd $KIT && blender -b --factory-startup --python kit/render.py -- $EP/story --stills auto` then `$PY $SKILL/scripts/sheet.py $EP/story/stills` and look at the sheet. Fix (framing table in the cheat sheet), re-run with `--out stills_2`, check single moments with `--stills 5.8,6.9`. Two rounds is normal.
+7. **Render** (background, one Blender at a time):
+   ```
+   cd $KIT && export STUDIO_SAMPLES=8 && \
+   blender -b --factory-startup --python kit/render.py -- $EP/story > $EP/story/render_frames.log 2>&1 && \
+   blender -b --factory-startup --python kit/render.py -- $EP/story --handles > $EP/story/render_handles.log 2>&1 && \
+   $PY kit/finish.py $EP/story > $EP/story/finish.log 2>&1 && python3 $EP/mix.py
+   ```
+   `STUDIO_SAMPLES=8` ≈ 1.6 s/frame on M5 and looks clean; the default 24 is ~6.5 s/frame (4× slower). Resume-safe: delete frames of a range to re-render it.
+8. **Sound** edit `$EP/sfx.json` before step 7's mix: `at` = [line, word] for set-change whooshes, pops on thought clouds, props, a chime on the payoff. Music: `bgm-investigations` (curious) → `bgm-morning` (calm) at the reassurance line; other moods in the library's INDEX.md.
+9. **Check** `ffprobe` duration/size; loudness `ffmpeg -i final_mix.mp4 -af ebur128 -f null -` (≈ −14 LUFS); freezes `ffmpeg -i final_mix.mp4 -vf freezedetect=n=0.002:d=1.0 -an -f null -` (expect none); `$PY $SKILL/scripts/sheet.py $EP/final_mix.mp4` and read it: captions in sync, faces above captions, no empty frames. Then `open` the video.
+10. **Wrap up** README: credits (music "Investigations"/"Morning" Kevin MacLeod CC BY 4.0, SFX CC0), post caption from brief.md, sources. TOPICS.md status → `published` after the user posts. Commit only when asked; render outputs (frames, stills, story/final.mp4) are gitignored in insta-video.
+
+## Time and cost (38 s episode, M5 16 GB)
+Stills ~15 s per round · frames ~40 min · handles ~1.5 min · finish + mix ~3 min · voice ≈ characters in credits (~460 for 14 lines).
+
+## Common mistakes
+| Mistake | Fix |
+|---|---|
+| Running kit/setup.py | it creates venvs and downloads models; env.json is hand-written |
+| Two Blender renders at once | queue them; one at a time |
+| Rendering before reading the stills sheet | stills cost seconds, frames cost 40 minutes |
+| Re-generating the voice to fix timing | timing comes from words_el.json or make_timing's fallback, not a new take |
+| Caption drift | script.json Roman/Devanagari word counts must match per line |

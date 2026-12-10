@@ -1,0 +1,39 @@
+---
+name: reel-pipeline
+description: >-
+  Use when the user wants a new episode of the Hinglish psychology Reel channel
+  made end to end ("make the next reel", "new episode", "start an episode on
+  <topic>", "run the reel pipeline"): runs reel-topics, then reel-script, then
+  storybook-reel-video, with the user's approval between steps.
+---
+
+# Reel Pipeline
+
+One episode, three steps, two approval gates. Each step is its own skill; read only the one you are on.
+
+```
+reel-topics ──(user picks a topic)──> reel-script ──(user approves the script)──> storybook-reel-video ──> reel-post-copy
+```
+
+## Where to start
+Look at `~/Documents/Github/insta-video/episodes/` and `episodes/TOPICS.md`, then enter at the first step not done:
+
+| state | start at |
+|---|---|
+| user named no topic, or asked for ideas | **reel-topics** |
+| user named or approved a topic, no `script.json` for it | **reel-script** |
+| `episodes/NNN-*/script.json` exists and the user approved it | **storybook-reel-video** |
+| `final_mix.mp4` exists, no `instagram.md`/`youtube.md` | **reel-post-copy** |
+| all of the above exist | report it; offer fixes or the next topic |
+
+## Gates
+- After reel-topics: show the 5 topics, end the turn. Continue only on the user's pick.
+- After reel-script: show brief.md, end the turn. Continue only on the user's approval (voice spends ElevenLabs credits).
+- storybook-reel-video runs to the end without stopping, except for a decision that is genuinely the user's (a new set that changes the look, a paid step).
+- If the user says "no stops" or "go all the way", skip the gates but still pick the recommended topic and say which one you picked.
+
+## Production in a subagent (only when the user asks for an agent)
+Dispatch one agent with: the episode folder path, "follow skills/storybook-reel-video/SKILL.md exactly", the approved script.json, and the instruction to return the final_mix.mp4 path, the stills sheet path and any open issues. Review its sheet yourself before telling the user it is done.
+
+## Done means
+`final_mix.mp4` plays, ≈ −14 LUFS, no frozen stretches, captions match the voice on the contact sheet, README has credits + caption, `instagram.md` + `youtube.md` written (reel-post-copy), TOPICS.md updated. Then tell the user the path and open it.

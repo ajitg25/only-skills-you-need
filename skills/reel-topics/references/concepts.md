@@ -1,0 +1,37 @@
+# Concept bank (Hinglish "why do humans..." psychology)
+
+Starting points, not facts to quote. **Verify every source before a script uses it** (Gate 2). Mark a row `used: NNN` when an episode ships.
+Pillars: R = relatable behaviour, E = famous experiment, S = relationships & social, H = habits & focus.
+
+| concept | everyday hook (Hinglish title idea) | pillar | source to verify | notes |
+|---|---|---|---|---|
+| Zeigarnik effect | Raat ko hi overthinking kyun hoti hai? | R | Zeigarnik 1927; Scullin et al. 2018 (bedtime to-do list) | used: 001 |
+| Spotlight effect | Log aapko utna notice nahi karte jitna aap sochte ho | S | Gilovich, Medvec & Savitsky 2000 (embarrassing T-shirt) | strong visual · queued: 002 |
+| Bystander effect | Bheed mein koi madad kyun nahi karta? | E | Darley & Latané 1968 | handle gently; the Kitty Genovese story is disputed, don't use it · queued: 004 |
+| Procrastination as mood repair | Procrastination aalas nahi hai | H | Sirois & Pychyl 2013 | queued: 003 |
+| Variable rewards | Reels band karna itna mushkil kyun hai? | H | Skinner, intermittent reinforcement; slot-machine analogy | avoid "dopamine addiction" overclaims |
+| Imposter phenomenon | Sab kuch theek chal raha hai phir bhi lagta hai "main fake hoon"? | R | Clance & Imes 1978 | not a diagnosis |
+| Marshmallow test | Ek marshmallow abhi ya do baad mein? | E | Mischel 1972; Watts, Duncan & Quan 2018 replication | say the replication found a smaller effect |
+| Negativity bias | Sau tareefein bhool jaate hain, ek taana yaad rehta hai | R | Baumeister et al. 2001 "Bad is stronger than good" | |
+| Mere exposure effect | Gaana pehli baar bekaar, das baar baad favourite? | R | Zajonc 1968 | |
+| Dunning–Kruger effect | Kam jaanne wale zyada confident kyun hote hain? | S | Kruger & Dunning 1999 | popular version is exaggerated; stay with the paper |
+| Sunk cost | Bekaar movie bhi poori kyun dekhte hain? | R | Arkes & Blumer 1985 | |
+| Choice overload | Zyada options = decision mushkil (Netflix scroll) | R | Iyengar & Lepper 2000 (jam study) | later meta-analyses mixed; hedge |
+| Pratfall effect | Chhoti galti se log aapko zyada pasand karte hain? | S | Aronson, Willerman & Floyd 1966 | queued: 006 |
+| Ben Franklin effect | Jisse madad maango, wo aapko zyada pasand karta hai | S | Jecker & Landy 1969 | |
+| Peak–end rule | Trip ka sirf ek pal aur end kyun yaad rehta hai? | R | Kahneman et al. 1993 | |
+| Cocktail party effect | Shor mein bhi apna naam turant sun lete ho | R | Cherry 1953 | |
+| Frequency illusion | Naya phone liya, ab har jagah wahi dikhta hai | R | Zwicky 2006 term ("Baader-Meinhof") | |
+| Doorway effect | Kamre mein aate hi bhool gaye kyun aaye the? | R | Radvansky et al. 2011 | queued: 005 |
+| Social comparison | Instagram dekh ke apni life boring kyun lagti hai? | S | Festinger 1954 | |
+| Anchoring | Pehla price hi dimaag mein kyun atak jaata hai? | R | Tversky & Kahneman 1974 | |
+| Halo effect | Smart dikhne wale ko hum sab mein achha maan lete hain | S | Thorndike 1920; Nisbett & Wilson 1977 | |
+| IKEA effect | Khud banaya cheez zyada pyaari kyun lagti hai? | R | Norton, Mochon & Ariely 2012 | |
+| Planning fallacy | "Bas do ghante ka kaam hai" kabhi do ghante mein kyun nahi hota? | H | Buehler, Griffin & Ross 1994 | |
+| Bedtime procrastination | Neend aa rahi hai phir bhi phone kyun nahi rakhte? | H | Kroese et al. 2014 | "revenge" version is a popular term, not the paper's |
+| Social loafing | Group project mein ek hi banda kaam kyun karta hai? | S | Latané, Williams & Harkins 1979 | |
+| False consensus | Hum sochte hain sab hamari tarah sochte hain | S | Ross, Greene & House 1977 | |
+| Earworms | Ek gaana dimaag mein atak kyun jaata hai? | R | Williamson et al. 2012; Zeigarnik link | |
+| Hedonic adaptation | Naya phone ki khushi ek hafte mein kyun khatam? | R | Brickman et al. 1978 (lottery winners) | |
+| Reciprocity | Free sample lene ke baad kharidne ka mann kyun karta hai? | S | Cialdini, Influence (1984) | not as manipulation advice |
+| Tip of the tongue | Naam zubaan pe hai par yaad nahi aa raha | R | Brown & McNeill 1966 | |
