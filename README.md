@@ -24,6 +24,7 @@ Reusable AI agent skills distilled from real production sessions — focused on 
 | `reel-script` | Step 2: verified 12–16 line script, Devanagari voice + word-matched Roman captions, visual beats, sources, post caption, script.json | [`skills/reel-script/SKILL.md`](./skills/reel-script/SKILL.md) |
 | `storybook-reel-video` | Step 3: script.json → 2.5D storybook Reel (Blender stickman kit): ElevenLabs voice with exact word timing, scene template, stills review, 8-sample render, word-timed SFX/music mix, checks | [`skills/storybook-reel-video/SKILL.md`](./skills/storybook-reel-video/SKILL.md) |
 | `reel-post-copy` | Step 4: Instagram caption + YouTube Shorts title/description in a fixed, human-sounding Hinglish format (instagram.md, youtube.md) | [`skills/reel-post-copy/SKILL.md`](./skills/reel-post-copy/SKILL.md) |
+| `reel-producer` (agent) | One trigger for the whole Reel pipeline: topics → script → video → post copy, every approval as a multiple-choice question. Run `claude --agent reel-producer` | [`agents/reel-producer.md`](./agents/reel-producer.md) |
 
 ## Use all skills globally (this machine)
 

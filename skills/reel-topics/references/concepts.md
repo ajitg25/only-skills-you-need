@@ -6,9 +6,9 @@ Pillars: R = relatable behaviour, E = famous experiment, S = relationships & soc
 | concept | everyday hook (Hinglish title idea) | pillar | source to verify | notes |
 |---|---|---|---|---|
 | Zeigarnik effect | Raat ko hi overthinking kyun hoti hai? | R | Zeigarnik 1927; Scullin et al. 2018 (bedtime to-do list) | used: 001 |
-| Spotlight effect | Log aapko utna notice nahi karte jitna aap sochte ho | S | Gilovich, Medvec & Savitsky 2000 (embarrassing T-shirt) | strong visual · queued: 002 |
-| Bystander effect | Bheed mein koi madad kyun nahi karta? | E | Darley & Latané 1968 | handle gently; the Kitty Genovese story is disputed, don't use it · queued: 004 |
-| Procrastination as mood repair | Procrastination aalas nahi hai | H | Sirois & Pychyl 2013 | queued: 003 |
+| Spotlight effect | Log aapko utna notice nahi karte jitna aap sochte ho | S | Gilovich, Medvec & Savitsky 2000 (embarrassing T-shirt) | strong visual · used: 002 |
+| Bystander effect | Bheed mein koi madad kyun nahi karta? | E | Darley & Latané 1968 | handle gently; the Kitty Genovese story is disputed, don't use it · used: 004 |
+| Procrastination as mood repair | Procrastination aalas nahi hai | H | Sirois & Pychyl 2013 | used: 003 |
 | Variable rewards | Reels band karna itna mushkil kyun hai? | H | Skinner, intermittent reinforcement; slot-machine analogy | avoid "dopamine addiction" overclaims |
 | Imposter phenomenon | Sab kuch theek chal raha hai phir bhi lagta hai "main fake hoon"? | R | Clance & Imes 1978 | not a diagnosis |
 | Marshmallow test | Ek marshmallow abhi ya do baad mein? | E | Mischel 1972; Watts, Duncan & Quan 2018 replication | say the replication found a smaller effect |
@@ -22,7 +22,7 @@ Pillars: R = relatable behaviour, E = famous experiment, S = relationships & soc
 | Peak–end rule | Trip ka sirf ek pal aur end kyun yaad rehta hai? | R | Kahneman et al. 1993 | |
 | Cocktail party effect | Shor mein bhi apna naam turant sun lete ho | R | Cherry 1953 | |
 | Frequency illusion | Naya phone liya, ab har jagah wahi dikhta hai | R | Zwicky 2006 term ("Baader-Meinhof") | |
-| Doorway effect | Kamre mein aate hi bhool gaye kyun aaye the? | R | Radvansky et al. 2011 | queued: 005 |
+| Doorway effect | Kamre mein aate hi bhool gaye kyun aaye the? | R | Radvansky et al. 2011 | used: 005 (research mixed: McFadyen et al. 2021; hedge) |
 | Social comparison | Instagram dekh ke apni life boring kyun lagti hai? | S | Festinger 1954 | |
 | Anchoring | Pehla price hi dimaag mein kyun atak jaata hai? | R | Tversky & Kahneman 1974 | |
 | Halo effect | Smart dikhne wale ko hum sab mein achha maan lete hain | S | Thorndike 1920; Nisbett & Wilson 1977 | |

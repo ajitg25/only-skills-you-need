@@ -31,7 +31,7 @@ EP=$INSTA/episodes/NNN-slug
    Never call generate twice to retry. Free-tier ElevenLabs voices have no commercial rights: fine for testing.
 3. **Timing** `python3 $SKILL/scripts/make_timing.py $EP` → story/voice.wav + story/timing.json. It says which route it used (exact or estimated).
 4. **Cast** edit `story/cast.json` (hero first; see cheat sheet), then `cd $KIT && $PY kit/chars.py $EP/story && $PY kit/chars_art2.py $EP/story`; look at `story/cast/lineup.jpg`.
-5. **Scene** edit `story/scene.py` from the template (episode 001's scene). Keep the look block, helpers (`W`, `vis`, `attach`, `energy`, `thought`) and any set that fits (night bedroom, office, study). Replace acting, props and shots with the new script's visual beats: one shot per 1–2 lines, every line gets a beat on its key word, hook shot already moving. Build new sets from `references/kit-cheatsheet.md`; don't read studio.py unless the sheet lacks something.
+5. **Scene** edit `story/scene.py` from the template (episode 001's scene). Faster: start from the newest episode whose sets fit and copy its helper block (`W`, `vis`, `windows`, `prop_windows`, `attach`, `energy`, `thought`/`cloud`): 003 night bedroom + desk, 004 outdoor street + crowd ring + booths, 005 bedroom with doorway into a kitchen, 002 office + classroom; every episode has the psychologist's study. Keep the look block, helpers (`W`, `vis`, `attach`, `energy`, `thought`) and any set that fits (night bedroom, office, study). Replace acting, props and shots with the new script's visual beats: one shot per 1–2 lines, every line gets a beat on its key word, hook shot already moving. Build new sets from `references/kit-cheatsheet.md`; don't read studio.py unless the sheet lacks something.
 6. **Stills** `cd $KIT && blender -b --factory-startup --python kit/render.py -- $EP/story --stills auto` then `$PY $SKILL/scripts/sheet.py $EP/story/stills` and look at the sheet. Fix (framing table in the cheat sheet), re-run with `--out stills_2`, check single moments with `--stills 5.8,6.9`. Two rounds is normal.
 7. **Render** (background, one Blender at a time):
    ```
@@ -56,3 +56,7 @@ Stills ~15 s per round · frames ~40 min · handles ~1.5 min · finish + mix ~3 
 | Rendering before reading the stills sheet | stills cost seconds, frames cost 40 minutes |
 | Re-generating the voice to fix timing | timing comes from words_el.json or make_timing's fallback, not a new take |
 | Caption drift | script.json Roman/Devanagari word counts must match per line |
+| Starting the render chain with a shell `&` | use the Bash tool's run_in_background so its end is notified; never kill a running render |
+| `finish.py`: `UnidentifiedImageError … frames/NNNN.jpg` | a killed render left a half-written frame: verify frames with PIL, delete the bad ones, re-run render.py (it resumes), then finish + mix |
+| Attached prop still visible after a character swap | `prop_windows(group, windows)`; character hide keys do not reach attached groups |
+| Saving words_el.json by hand | write the `words` array exactly as returned (text/start/end/type); make_timing needs one entry per Roman word |

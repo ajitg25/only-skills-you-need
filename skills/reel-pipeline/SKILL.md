@@ -27,6 +27,7 @@ Look at `~/Documents/Github/insta-video/episodes/` and `episodes/TOPICS.md`, the
 | all of the above exist | report it; offer fixes or the next topic |
 
 ## Gates
+Ask each gate with the AskUserQuestion tool (multiple choice, recommended option first) when it is available; the `reel-producer` agent (`claude --agent reel-producer`) runs this whole flow that way.
 - After reel-topics: show the 5 topics, end the turn. Continue only on the user's pick.
 - After reel-script: show brief.md, end the turn. Continue only on the user's approval (voice spends ElevenLabs credits).
 - storybook-reel-video runs to the end without stopping, except for a decision that is genuinely the user's (a new set that changes the look, a paid step).
