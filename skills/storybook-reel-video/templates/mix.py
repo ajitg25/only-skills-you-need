@@ -48,7 +48,7 @@ if m.get("b"):
     inputs += ["-i", os.path.join(LIB, "music", m["b"] + ".mp3")]
 for name, _ in ev:
     inputs += ["-i", os.path.join(LIB, S[name][0])]
-# channel watermark (neuroNOt banner, 60% see-through, bottom-left, above the Instagram/Shorts caption bar). "watermark": false in sfx.json turns it off.
+# channel watermark (neuroNOt banner, 60% see-through, flush in the bottom-right corner, above the Instagram/Shorts caption bar). "watermark": false in sfx.json turns it off.
 WM = os.path.normpath(os.path.join(HERE, "..", "..", "assets", "watermark.png"))
 use_wm = CFG.get("watermark", True) and os.path.exists(WM)
 if use_wm:
@@ -71,7 +71,7 @@ fl.append("".join(mix) + f"amix=inputs={len(mix)}:normalize=0:duration=first,lou
 if use_wm:
     wi = first + len(ev)
     fl.append(f"[{wi}:v]scale=340:-1,format=rgba,colorchannelmixer=aa=0.6[wm]")
-    fl.append("[0:v][wm]overlay=x=30:y=H-h-330:format=auto,format=yuv420p[v]")
+    fl.append("[0:v][wm]overlay=x=W-w:y=H-h:format=auto,format=yuv420p[v]")
     vmap, vcodec = "[v]", ["-c:v", "libx264", "-crf", "17", "-preset", "medium", "-pix_fmt", "yuv420p"]
 else:
     vmap, vcodec = "0:v", ["-c:v", "copy"]
