@@ -16,20 +16,27 @@ Everyday human psychology, *why/how do we...* · "Your mind, explained in 45 sec
 
 ## Steps
 1. Read `~/Documents/Github/insta-video/episodes/TOPICS.md`. Never repeat a title or a concept already there (any status).
-2. Pick from `references/concepts.md` (rows without `used:`); prefer the pillar used least in the last 5 episodes. Add new concepts to the bank when you find good ones.
-3. Write 5 topics across at least 3 pillars, each in exactly this table:
+2. **Trend research (mandatory, never skip, never answer from memory).** Find what is working *right now* and write findings to `episodes/TRENDS.md` (dated block, with URLs). Run searches in parallel:
+   - **WebSearch** (`mode: "extended"` for the first query, "standard" for the rest): "Hinglish psychology reels viral", "psychology shorts Hindi most viewed this month", "psychology facts reel trending", "why do we ... shorts viral <current month>", plus Reddit/X chatter on what people are asking about their minds this week.
+   - **YouTube Shorts**: search the Shorts tab for Hindi/Hinglish psychology; note top titles, view counts, upload age, channel size. Use `mcp__claude-in-chrome__*` (load via ToolSearch) to open youtube.com/results?search_query=...&sp=EgIQCQ%253D%253D (Shorts filter, sorted by view count / this month). Read titles + views with get_page_text.
+   - **Instagram**: public pages only; search Reels / hashtags (#psychologyfacts #hindipsychology #dimaag) in Chrome if the user is logged in. If login-walled or blocked, say so, do not guess, and lean on YouTube + web results.
+   - **Our own results**: if the user has numbers for earlier episodes (views, watch time, saves), read them or ask once; weight concepts/pillars/hooks that beat our average.
+   Extract per source: topic, hook wording, format, views vs channel size (outlier = small channel, big views), age. Outliers matter more than raw views. Record 5-10 "what is working" patterns and any rising topics (news, exam season, festival, a viral term).
+3. Pick from `references/concepts.md` (rows without `used:`), **ranked by the trend evidence from step 2**, not just pillar balance. Prefer: concept with proven outlier demand > pillar used least in the last 5 episodes > others. Topics found in research that are not in the bank: map them to a real named concept with a findable source, or drop them; add the good ones to the bank with a `trend:` note (source URL + date).
+4. Write 5 topics across at least 3 pillars, each in exactly this table:
 
 | field | content |
 |---|---|
 | Title | Hinglish question a viewer would say: "Raat ko hi overthinking kyun hoti hai?" |
-| Hook (0–3 s) | first spoken line; inside the feeling or a surprising claim |
+| Hook (0-3 s) | first spoken line; inside the feeling or a surprising claim; borrow the *pattern* of a working hook, never copy a creator's words |
 | "That's me" | the everyday moment the viewer recognises |
 | Concept + source | one named concept + study to verify (author, year) |
 | Takeaway | one small thing to try |
 | Visual beats | 3 picturable moments (place, action, prop) the storybook kit can build |
 | Pillar · risk | pillar letter; `safe` or what needs care |
+| Trend evidence | 1-2 lines + URL: what in step 2 supports this topic (or "bank only, no trend signal") |
 
-4. One-line recommendation (which first, why). Append all five to TOPICS.md as `suggested` with today's date. **End the turn.**
+5. One-line recommendation (which first, why, citing the trend evidence). Append all five to TOPICS.md as `suggested` with today's date. **End the turn.**
 
 ## A good topic
 Everyone has felt it (bed, phone, friends, exams, office, family) · one concept explainable with one analogy · a findable source · happens somewhere drawable (bedroom, office, street, classroom, group chat) · evergreen.

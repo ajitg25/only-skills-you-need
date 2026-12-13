@@ -17,7 +17,7 @@ Pillars: R = relatable behaviour, E = famous experiment, S = relationships & soc
 | Dunning–Kruger effect | Kam jaanne wale zyada confident kyun hote hain? | S | Kruger & Dunning 1999 | popular version is exaggerated; stay with the paper |
 | Sunk cost | Bekaar movie bhi poori kyun dekhte hain? | R | Arkes & Blumer 1985 | |
 | Choice overload | Zyada options = decision mushkil (Netflix scroll) | R | Iyengar & Lepper 2000 (jam study) | later meta-analyses mixed; hedge |
-| Pratfall effect | Chhoti galti se log aapko zyada pasand karte hain? | S | Aronson, Willerman & Floyd 1966 | queued: 006 |
+| Pratfall effect | Chhoti galti se log aapko zyada pasand karte hain? | S | Aronson, Willerman & Floyd 1966 | used: 006 |
 | Ben Franklin effect | Jisse madad maango, wo aapko zyada pasand karta hai | S | Jecker & Landy 1969 | |
 | Peak–end rule | Trip ka sirf ek pal aur end kyun yaad rehta hai? | R | Kahneman et al. 1993 | |
 | Cocktail party effect | Shor mein bhi apna naam turant sun lete ho | R | Cherry 1953 | |

@@ -90,3 +90,19 @@ light keyed on (keep ≤ 70 W or it blows out) · `cloud(at, inside=[...])` icon
 floating storybook: two pages + a page `group` pivoted at the spine flipped with `key_move(rot=(0,0,180))` · camera yaw ~168 to look
 back at a doorway from inside the far room. Kitchen/bedroom framing traps: `yaw` that swings the camera toward a near side wall
 renders black (camera inside the wall), and template props (armchair art card) can sit in a new walk path; check walk shots.
+
+## Reusable pieces from episode 006 (`episodes/006-pratfall-effect/story/scene.py`)
+`mug(at, color)` returns a group pivoted at the mug's bottom edge: `key_move(g, t0, t1, rot=(0, -100, 0))` tips it over ·
+`puddle(at, r)` coffee spill group created at scale 0.01 that grows with `key_move(scale=(1, 1, 1))` (and wipes away by
+scaling back) · `stain(char)` coffee stain attached to a character: **window it with `prop_windows` on the same cut times
+as that character**, or it floats in other shots (it showed up on the quiz podium in stills round 1) · `meter(at, level,
+color)` like-meter: returns `(fill_group, whole_group)`; scale the fill in z to rise/drop, window the whole group (windowing
+only the fill leaves the frame visible) · quiz stage: riser box 0.3 m + podium 0.78 m, contestant `at` on top of the riser;
+a chest stain at local z 1.02 sits just above the podium top · `tick()` / `cross()` glowing marks for scoreboards and
+notice-board sheets. Framing: a subject standing at x ≈ -1.5 in the office needs the wide-shot target at x ≈ -0.6 or it is
+cut at the left edge; `size="cu"` with `height="eye"` cropped the head top and its gag, so `mcu` + `screen=(0.5, 0.48)` is safer.
+
+## Held objects (phone, cookie, cup): always in the hand, never in the air (user feedback, episode 007/008)
+`attach(objs, char, local)` pins an object to the body root, so it floats beside the chest while the arm does something else. Do NOT use it for anything a person holds.
+Use the kit's `hold_in_hand(char, objs, side="r", at=(0, 0.002, -0.015), spin=-14)` (studio.py): the group is parented to that arm's tip and counter-rotated, so it follows the arm and the fist closes over its lower third. Then `char.hold(t0, t1, "r", -40)` bends that arm across the chest for the window (it ignores gestures meanwhile, so use the other arm for pointing), and `prop_windows(group, [(t0, t1)])` shows it only then.
+Build the object around the origin, a little larger than real (phone 0.09 x 0.17), tilt it 10-15 degrees with `spin`. Check a close still at the start, the middle and the end of every holding window: the fist must overlap the object and no daylight between hand and object. Phone glow: a POINT light near it, energy 14-38.

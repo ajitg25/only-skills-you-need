@@ -48,7 +48,11 @@ EP=$INSTA/episodes/NNN-slug
 ## Time and cost (38 s episode, M5 16 GB)
 Stills ~15 s per round · frames ~40 min · handles ~1.5 min · finish + mix ~3 min · voice ≈ characters in credits (~460 for 14 lines).
 
+## Quality bar (user standard: take more time and more frames, get it right)
+Before the long render, read close stills of EVERY close-up and every prop-in-hand moment (start, middle, end of each held window), not just the contact sheet. Held props use `hold_in_hand`, never `attach` (see cheatsheet). Look for: floating props, hands not touching what they hold, faces cropped by captions, empty boards before a note pops, props clipping through furniture. Fix, re-shoot those stills, then render. A re-render is cheaper than shipping a flaw.
+
 ## Common mistakes
+| Held object floats beside the body (phone in the air) | `hold_in_hand` + `char.hold(...)`, not `attach` |
 | Mistake | Fix |
 |---|---|
 | Running kit/setup.py | it creates venvs and downloads models; env.json is hand-written |

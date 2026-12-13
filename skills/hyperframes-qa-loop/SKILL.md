@@ -57,3 +57,11 @@ Open and visually inspect:
    ffmpeg -y -i out.mp4 -vf "select='isnan(prev_selected_t)+gte(t-prev_selected_t\,6.0)',scale=480:-1,tile=4x3" -frames:v 1 mp4-decoded-grid.jpg
    ```
    Open `mp4-decoded-grid.jpg` and inspect the actual rendered video frames before handing off to the user.
+
+## 4. Lint rules that bite (found while building)
+
+- **A `<video>` nested in a wrapper that also has `data-start`** is an error: time the `<video>` (class `clip`, own `data-start`/`data-duration`) and leave the zoom/pan wrapper untimed.
+- **`autoAlpha` on a `.clip`** is an error. Fade clip elements with `opacity`, or fade an inner child.
+- Text under **28 px** warns (including code-editor titles and "Illustrative" tags); the last line of the film must stay on screen about **2 s** or more, so extend the root `data-duration` past the voice end.
+- Snapshot specific moments with `snapshot --at 2 --at 9.5 ...` and tile them into one contact sheet (PIL or ffmpeg `tile`) to review a whole film in one image.
+- The render output flag is `--output <file>` in the CLI wrapper; check `ffprobe` duration and `ebur128` loudness afterwards.
