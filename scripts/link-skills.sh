@@ -14,3 +14,14 @@ for dir in "$REPO"/skills/*/; do
   ln -sfn "${dir%/}" "$target"
   echo "linked $name"
 done
+
+# Agents: symlink every agents/*.md into ~/.claude/agents (same rule: never overwrite a real file).
+ADEST="${CLAUDE_AGENTS_DIR:-$HOME/.claude/agents}"
+if [ -d "$REPO/agents" ]; then
+  mkdir -p "$ADEST"
+  for f in "$REPO"/agents/*.md; do
+    name="$(basename "$f")"; target="$ADEST/$name"
+    if [ -e "$target" ] && [ ! -L "$target" ]; then echo "skip   agent $name (real file exists)"; continue; fi
+    ln -sfn "$f" "$target"; echo "linked agent $name"
+  done
+fi

@@ -1,0 +1,51 @@
+{
+ "chars": {
+  "meera": {
+   "outfit": "#3f63b8",
+   "trim": "#e8e2d4",
+   "hat": "none",
+   "hair": "ponytail",
+   "hair_color": "#2a1a12",
+   "extras": [
+    "collar"
+   ],
+   "facial": "none"
+  },
+  "doctor": {
+   "outfit": "#f2efe8",
+   "trim": "#3f63b8",
+   "hat": "none",
+   "hair": "side_part",
+   "hair_color": "#8a8a8a",
+   "glasses": true,
+   "extras": [
+    "lab_coat",
+    "tie"
+   ],
+   "facial": "beard"
+  },
+  "friend": {
+   "outfit": "#d0583a",
+   "trim": "#f1e3bd",
+   "hat": "none",
+   "hair": "curly",
+   "hair_color": "#3b2a1e",
+   "extras": [
+    "vest"
+   ],
+   "facial": "none"
+  },
+  "boss": {
+   "outfit": "#3a3f4a",
+   "trim": "#e6e0d0",
+   "hat": "none",
+   "hair": "short",
+   "hair_color": "#1e1a18",
+   "extras": [
+    "tie",
+    "buttons"
+   ],
+   "facial": "mustache"
+  }
+ }
+}

@@ -1,0 +1,175 @@
+{
+ "_note": "Episode 001's sound design. Edit 'at' to [line index, word] pairs of the new script. Sounds: whoosh swish pop pop2 phone drop boing tick book chime glass door step.",
+ "music": {
+  "a": "bgm-investigations",
+  "b": "bgm-morning",
+  "switch": [
+   8,
+   "Ye"
+  ],
+  "a_db": -23,
+  "b_db": -22
+ },
+ "events": [
+  {
+   "sfx": "whoosh",
+   "at": [
+    1,
+    "Din"
+   ],
+   "offset": -0.18
+  },
+  {
+   "sfx": "whoosh",
+   "at": [
+    3,
+    "Raat"
+   ],
+   "offset": -0.18
+  },
+  {
+   "sfx": "whoosh",
+   "at": [
+    6,
+    "Psychologists"
+   ],
+   "offset": -0.18
+  },
+  {
+   "sfx": "whoosh",
+   "at": [
+    7,
+    "Distraction"
+   ],
+   "offset": -0.18
+  },
+  {
+   "sfx": "whoosh",
+   "at": [
+    9,
+    "Sone"
+   ],
+   "offset": -0.18
+  },
+  {
+   "sfx": "whoosh",
+   "at": [
+    12,
+    "Likhne"
+   ],
+   "offset": -0.18
+  },
+  {
+   "sfx": "drop",
+   "at": [
+    2,
+    "Kaam"
+   ]
+  },
+  {
+   "sfx": "phone",
+   "at": [
+    2,
+    "phone"
+   ]
+  },
+  {
+   "sfx": "pop2",
+   "at": [
+    2,
+    "logon"
+   ]
+  },
+  {
+   "sfx": "tick",
+   "at": [
+    3,
+    "Raat"
+   ],
+   "offset": 0.0,
+   "repeat": 5,
+   "every": 0.5
+  },
+  {
+   "sfx": "boing",
+   "at": [
+    4,
+    "jaag"
+   ]
+  },
+  {
+   "sfx": "pop",
+   "at": [
+    5,
+    "Purani"
+   ]
+  },
+  {
+   "sfx": "pop2",
+   "at": [
+    5,
+    "adhoore"
+   ]
+  },
+  {
+   "sfx": "pop",
+   "at": [
+    5,
+    "darr"
+   ]
+  },
+  {
+   "sfx": "glass",
+   "at": [
+    6,
+    "pakad"
+   ]
+  },
+  {
+   "sfx": "pop",
+   "at": [
+    7,
+    "thoughts"
+   ],
+   "repeat": 6,
+   "every": 0.22
+  },
+  {
+   "sfx": "book",
+   "at": [
+    9,
+    "likh"
+   ]
+  },
+  {
+   "sfx": "pop",
+   "at": [
+    10,
+    "Jo"
+   ]
+  },
+  {
+   "sfx": "swish",
+   "at": [
+    10,
+    "atka"
+   ],
+   "repeat": 3,
+   "every": 0.08
+  },
+  {
+   "sfx": "chime",
+   "at": [
+    11,
+    "bharosa"
+   ]
+  },
+  {
+   "sfx": "pop2",
+   "at": [
+    13,
+    "Aapko"
+   ]
+  }
+ ]
+}

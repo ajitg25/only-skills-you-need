@@ -42,3 +42,12 @@ description: >-
 - **Full bleed look:** `frame: none, padding: 0, borderRadius: 0, shadowIntensity: 0, backgroundBlur: 0, wallpaper: #000000, aspectRatio: 16:9, cursor.show: false`. The defaults show a rounded window floating on a wallpaper.
 - Title card 0.3 to 3.8 s (size 80, bold, pop), then a small badge. Place the badge clear of the site's own header and corner controls.
 - Export 1080p, 30 fps, then check with a contact sheet and with full-size frames at the moments that matter (tops of tall objects, readable text). Say that the video was checked from frames, not watched.
+
+## 5. Featuring a moving object (flyer, vehicle, banner)
+
+- Do not orbit while hunting for it: it hides behind objects and is tiny. A scene often replays the same route from page load, so record a **still clip right after load** (no drag) and check the path with a 1 fps contact sheet.
+- Park the mouse in empty sky (`page.mouse.move(x, y)` over no object). A pointer over a tower or card triggers the app's hover tooltip in the recording.
+- Colour-detection of the object is unreliable in a busy scene (yellow windows match a yellow banner). Read positions by eye from the contact sheet and keyframe the camera by hand.
+- Zoom in the editor with a CSS camera: wrapper `transform-origin: 0 0`, `scale S`, `x = -vx*S`. Clamp the view so no black edge shows: `0 <= vx <= W - W/S` (and the same for y). Both scale and x are interpolated linearly, so check the middle frame, not only the ends.
+- A clip can be used twice (opening and outro) with different `data-media-start` values and a different push-in.
+- Chained shell commands stop at the first failure: on macOS `sed -i ''` needs the empty string, and a failed early step can delete the capture folder. Run record, trim and render as separate steps.
