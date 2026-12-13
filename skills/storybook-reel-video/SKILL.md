@@ -40,7 +40,7 @@ EP=$INSTA/episodes/NNN-slug
    blender -b --factory-startup --python kit/render.py -- $EP/story --handles > $EP/story/render_handles.log 2>&1 && \
    $PY kit/finish.py $EP/story > $EP/story/finish.log 2>&1 && python3 $EP/mix.py
    ```
-   `STUDIO_SAMPLES=8` ≈ 1.6 s/frame on M5 and looks clean; the default 24 is ~6.5 s/frame (4× slower). Resume-safe: delete frames of a range to re-render it.
+   `STUDIO_SAMPLES=8` ≈ 1.6 s/frame on M5 and looks clean; the default 24 is ~6.5 s/frame (4× slower). Resume-safe: `python3 $SKILL/scripts/redo_range.py $EP 3.2:9.5 21:25` deletes the frames of those time ranges (frames and frames_h), then re-run the chain; only the shots whose props/arms changed need it (a fix touching ~half a reel cost ~25 min).
 8. **Sound** edit `$EP/sfx.json` before step 7's mix: `at` = [line, word] for set-change whooshes, pops on thought clouds, props, a chime on the payoff. Music: `bgm-investigations` (curious) → `bgm-morning` (calm) at the reassurance line; other moods in the library's INDEX.md.
 9. **Check** `ffprobe` duration/size; loudness `ffmpeg -i final_mix.mp4 -af ebur128 -f null -` (≈ −14 LUFS); freezes `ffmpeg -i final_mix.mp4 -vf freezedetect=n=0.002:d=1.0 -an -f null -` (expect none); `$PY $SKILL/scripts/sheet.py $EP/final_mix.mp4` and read it: captions in sync, faces above captions, no empty frames. Then `open` the video.
 10. **Wrap up** README: credits (music "Investigations"/"Morning" Kevin MacLeod CC BY 4.0, SFX CC0), post caption from brief.md, sources. TOPICS.md status → `published` after the user posts. Commit only when asked; render outputs (frames, stills, story/final.mp4) are gitignored in insta-video.
