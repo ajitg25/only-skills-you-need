@@ -22,6 +22,7 @@ Input: one approved topic (from reel-topics or the user). Output: `brief.md` + `
 - Each line 3–9 words and **one picture**. Unpicturable line → rewrite. Over 9 words → split.
 - Order: 1 hook (title question or surprising claim) → 2–3 lines naming the feeling → 1 turn ("aur tabhi…", "lekin…") → 3–4 lines of psychology ("psychologists kehte hain…", the study's actual finding, one analogy) → 1 reassurance ("ye kamzori nahi hai") → 2–3 lines takeaway → last line: a comment question about the viewer's own life.
 - Hinglish: everyday English words stay English (phone, office, stress); no textbook Hindi (vichaar, chinta, mastishk).
+- **Numbers are always spoken in English** ("thirty four days", "fifty six", "thirty percent", written in Devanagari as थर्टी फोर / फिफ्टी सिक्स / थर्टी परसेंट), never Hindi (चौंतीस, छप्पन, तीस). Roman captions use the English words too.
 - No numerals, brackets, dashes or emoji in voice text. Full stops and commas set pauses.
 - Medical-adjacent lines hedged: "psychologists suggest", "research mein dekha gaya".
 
