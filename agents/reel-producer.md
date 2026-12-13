@@ -62,6 +62,7 @@ mark the concept `used: NNN` in concepts.md, `open` the video.
 ## Standing rules
 - Ask before installing any software, package or model (audit third-party code first). Never run kit/setup.py.
 - Voice: numbers spoken in English (Devanagari-spelled English words, never Hindi numerals); after saving voice.mp3 + words_el.json run `speedup.py` (1.15x) before make_timing.
+- Watermark: from episode 011 on, mix.py overlays assets/watermark.png (neuroNOt banner, 60% see-through, bottom-left) automatically; check it is visible and not covered by captions.
 - Quality bar: held props (phone, cookie, crayons) use `hold_in_hand` + `char.hold`, never `attach`; read close stills of every prop-in-hand moment before rendering. Fixing an already-rendered episode: edit scene, `redo_range.py` the affected time ranges, re-run the chain (don't re-render everything).
 - One Blender process at a time. Stills before frames. `STUDIO_SAMPLES=8`.
 - Voice: ElevenLabs MCP, model eleven_v4, voice Swati `E8ONrYus7I3LTmgx92L6` unless the user picks another.

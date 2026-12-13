@@ -48,6 +48,11 @@ if m.get("b"):
     inputs += ["-i", os.path.join(LIB, "music", m["b"] + ".mp3")]
 for name, _ in ev:
     inputs += ["-i", os.path.join(LIB, S[name][0])]
+# channel watermark (neuroNOt banner, 60% see-through, bottom-left, above the Instagram/Shorts caption bar). "watermark": false in sfx.json turns it off.
+WM = os.path.normpath(os.path.join(HERE, "..", "..", "assets", "watermark.png"))
+use_wm = CFG.get("watermark", True) and os.path.exists(WM)
+if use_wm:
+    inputs += ["-i", WM]
 first = 2 if not m.get("b") else 3
 if m.get("b"):
     ts = W(*m["switch"])
@@ -63,6 +68,13 @@ for k, (name, t) in enumerate(ev):
     fl.append(f"[{k + first}:a]aformat=sample_rates=48000:channel_layouts=stereo,volume={S[name][1]}dB,adelay={d}|{d}[s{k}]")
     mix.append(f"[s{k}]")
 fl.append("".join(mix) + f"amix=inputs={len(mix)}:normalize=0:duration=first,loudnorm=I=-14:TP=-1.5:LRA=11[a]")
-subprocess.run(["ffmpeg", "-v", "error", "-y"] + inputs + ["-filter_complex", ";".join(fl), "-map", "0:v", "-map", "[a]",
-                "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", out], check=True)
+if use_wm:
+    wi = first + len(ev)
+    fl.append(f"[{wi}:v]scale=340:-1,format=rgba,colorchannelmixer=aa=0.6[wm]")
+    fl.append("[0:v][wm]overlay=x=30:y=H-h-330:format=auto,format=yuv420p[v]")
+    vmap, vcodec = "[v]", ["-c:v", "libx264", "-crf", "17", "-preset", "medium", "-pix_fmt", "yuv420p"]
+else:
+    vmap, vcodec = "0:v", ["-c:v", "copy"]
+subprocess.run(["ffmpeg", "-v", "error", "-y"] + inputs + ["-filter_complex", ";".join(fl), "-map", vmap, "-map", "[a]"]
+               + vcodec + ["-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", out], check=True)
 print("wrote", out, f"({len(ev)} sfx)")
