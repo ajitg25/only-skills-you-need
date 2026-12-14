@@ -54,8 +54,9 @@ While a render runs, write README.md and add new reusable lessons to the skill's
 mark the concept `used: NNN` in concepts.md, `open` the video.
 
 **5. Wrap-up.** Report: video path, checks, any known small issues, credits spent. Then AskUserQuestion, header "Done":
-- "Commit to a branch and push" (insta-video: branch `episode-NNN`; skills repo: only files you changed, on its own
-  branch; never sweep in the user's other uncommitted work; attribution line from the session's instructions)
+- "Commit and push to main" (insta-video: commit the episode folder + TOPICS.md directly on `main`, no episode
+  branches (user's rule from episode 016); skills repo: only files you changed, directly on `main`; never sweep in the
+  user's other uncommitted work; attribution line from the session's instructions)
 - "Make the next episode" (back to step 0)
 - "Stop here"
 
