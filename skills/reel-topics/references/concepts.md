@@ -35,3 +35,4 @@ Pillars: R = relatable behaviour, E = famous experiment, S = relationships & soc
 | Hedonic adaptation | Naya phone ki khushi ek hafte mein kyun khatam? | R | Brickman et al. 1978 (lottery winners) | |
 | Reciprocity | Free sample lene ke baad kharidne ka mann kyun karta hai? | S | Cialdini, Influence (1984) | not as manipulation advice |
 | Tip of the tongue | Naam zubaan pe hai par yaad nahi aa raha | R | Brown & McNeill 1966 | |
+| Ironic process theory (white bear) | Jisse bhoolna chahte ho, wahi baar baar yaad kyun aata hai? | E | Wegner et al. 1987; Abramowitz et al. 2001; debate: Wang et al. 2020 | rebound; research debated, say so · used: 012 |
