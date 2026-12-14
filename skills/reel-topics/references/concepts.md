@@ -23,7 +23,7 @@ Pillars: R = relatable behaviour, E = famous experiment, S = relationships & soc
 | Cocktail party effect | Shor mein bhi apna naam turant sun lete ho | R | Cherry 1953 | |
 | Frequency illusion | Naya phone liya, ab har jagah wahi dikhta hai | R | Zwicky 2006 term ("Baader-Meinhof") | |
 | Doorway effect | Kamre mein aate hi bhool gaye kyun aaye the? | R | Radvansky et al. 2011 | used: 005 (research mixed: McFadyen et al. 2021; hedge) |
-| Social comparison | Instagram dekh ke apni life boring kyun lagti hai? | S | Festinger 1954 | |
+| Social comparison | Instagram dekh ke apni life boring kyun lagti hai? | S | Festinger 1954 | used: 013 |
 | Anchoring | Pehla price hi dimaag mein kyun atak jaata hai? | R | Tversky & Kahneman 1974 | |
 | Halo effect | Smart dikhne wale ko hum sab mein achha maan lete hain | S | Thorndike 1920; Nisbett & Wilson 1977 | |
 | IKEA effect | Khud banaya cheez zyada pyaari kyun lagti hai? | R | Norton, Mochon & Ariely 2012 | |
