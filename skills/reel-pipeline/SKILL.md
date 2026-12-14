@@ -9,10 +9,10 @@ description: >-
 
 # Reel Pipeline
 
-One episode, three steps, two approval gates. Each step is its own skill; read only the one you are on.
+One episode, three steps, three approval gates (topic, script, cover). Each step is its own skill; read only the one you are on.
 
 ```
-reel-topics ──(user picks a topic)──> reel-script ──(user approves the script)──> storybook-reel-video ──> reel-post-copy
+reel-topics ──(user picks a topic)──> reel-script ──(user approves the script)──> storybook-reel-video ──(user approves the cover)──> reel-post-copy
 ```
 
 ## Where to start
@@ -23,18 +23,20 @@ Look at `~/Documents/Github/insta-video/episodes/` and `episodes/TOPICS.md`, the
 | user named no topic, or asked for ideas | **reel-topics** |
 | user named or approved a topic, no `script.json` for it | **reel-script** |
 | `episodes/NNN-*/script.json` exists and the user approved it | **storybook-reel-video** |
-| `final_mix.mp4` exists, no `instagram.md`/`youtube.md` | **reel-post-copy** |
+| `final_mix.mp4` exists, no `cover.jpg` | **storybook-reel-video** step 10 (cover) |
+| `final_mix.mp4` + `cover.jpg` exist, no `instagram.md`/`youtube.md` | **reel-post-copy** |
 | all of the above exist | report it; offer fixes or the next topic |
 
 ## Gates
 Ask each gate with the AskUserQuestion tool (multiple choice, recommended option first) when it is available; the `reel-producer` agent (`claude --agent reel-producer`) runs this whole flow that way.
 - After reel-topics: show the 5 topics, end the turn. Continue only on the user's pick.
 - After reel-script: show brief.md, end the turn. Continue only on the user's approval (voice spends ElevenLabs credits).
-- storybook-reel-video runs to the end without stopping, except for a decision that is genuinely the user's (a new set that changes the look, a paid step).
+- After the render and checks, storybook-reel-video step 10 makes the cover and asks the user to approve it (title words and frame are theirs to decide).
+- storybook-reel-video otherwise runs to the end without stopping, except for a decision that is genuinely the user's (a new set that changes the look, a paid step).
 - If the user says "no stops" or "go all the way", skip the gates but still pick the recommended topic and say which one you picked.
 
 ## Production in a subagent (only when the user asks for an agent)
 Dispatch one agent with: the episode folder path, "follow skills/storybook-reel-video/SKILL.md exactly", the approved script.json, and the instruction to return the final_mix.mp4 path, the stills sheet path and any open issues. Review its sheet yourself before telling the user it is done.
 
 ## Done means
-`final_mix.mp4` plays, ≈ −14 LUFS, no frozen stretches, captions match the voice on the contact sheet, README has credits + caption, `instagram.md` + `youtube.md` written (reel-post-copy), TOPICS.md updated. Then tell the user the path and open it.
+`cover.jpg` approved and saved in the episode folder, `final_mix.mp4` plays, ≈ −14 LUFS, no frozen stretches, captions match the voice on the contact sheet, README has credits + caption, `instagram.md` + `youtube.md` written (reel-post-copy), TOPICS.md updated. Then tell the user the path and open it.

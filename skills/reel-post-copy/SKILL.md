@@ -78,3 +78,6 @@ If the episode used other music, change the credit line to what `mix.py`/`sfx.js
 | Hashtag wall | exactly 5 |
 | Credit line dropped | CC BY music requires it on every post |
 | Same opener every episode | the hook comes from this episode's own scene |
+
+## Cover
+The episode's `cover.jpg` (made in storybook-reel-video step 10) is posted with the copy: Instagram "Edit cover" → `cover.jpg`; YouTube Shorts custom thumbnail. If it is missing, go back to that step before declaring the episode ready to post.

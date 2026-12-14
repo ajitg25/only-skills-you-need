@@ -44,7 +44,13 @@ EP=$INSTA/episodes/NNN-slug
 8. **Sound** edit `$EP/sfx.json` before step 7's mix: `at` = [line, word] for set-change whooshes, pops on thought clouds, props, a chime on the payoff. Music: `bgm-investigations` (curious) → `bgm-morning` (calm) at the reassurance line; other moods in the library's INDEX.md.
    **Watermark (episode 011 onward):** `mix.py` overlays `insta-video/assets/watermark.png` (the neuroNOt banner, 340 px wide, 60% see-through, flush in the bottom-right corner). It is on by default; set `"watermark": false` in sfx.json to turn it off. This makes mix re-encode the video (libx264 crf 17) instead of copying.
 9. **Check** `ffprobe` duration/size; loudness `ffmpeg -i final_mix.mp4 -af ebur128 -f null -` (≈ −14 LUFS); freezes `ffmpeg -i final_mix.mp4 -vf freezedetect=n=0.002:d=1.0 -an -f null -` (expect none); `$PY $SKILL/scripts/sheet.py $EP/final_mix.mp4` and read it: captions in sync, faces above captions, no empty frames. Then `open` the video.
-10. **Wrap up** README: credits (music "Investigations"/"Morning" Kevin MacLeod CC BY 4.0, SFX CC0), post caption from brief.md, sources. TOPICS.md status → `published` after the user posts. Commit only when asked; render outputs (frames, stills, story/final.mp4) are gitignored in insta-video.
+10. **Cover** (Reels cover / Shorts thumbnail, 1080×1920, `$EP/cover.jpg`). One approval per episode.
+    - Pick a frame: `$PY $INSTA/thumbnails/shot_sheet.py $EP` prints a labelled sheet (`s<shot> <name> #<file>`) and its path; read it. Choose the shot that shows the episode's hook in one glance (the key prop or the character's reaction), preferring wide frames with empty space above the heads. Never a frame that is just a blank board.
+    - Write the title: two lines, Roman Hinglish, **English letters only** (never Devanagari: Chrome renders it but the channel look is Roman), ≤ ~16 characters per line, line 1 white, line 2 yellow (`#FFD23F`), ends with `?` or `!`. Short hook, not the full video title.
+    - Render: `python3 $INSTA/thumbnails/make_cover.py $EP/cover.jpg $EP/story/frames/<NNNN>.jpg "Line one" "Line two?" "EP N" top <shift>` (default `bottom` layout also exists; the user chose **top**). `<shift>` is how many px the picture is pushed down so the title clears heads and key props: ~200 when the top of the frame is already empty, 300–530 when a thought cloud or sign sits high. Read the render, adjust shift or frame until the title does not cover faces, props or the cloud.
+    - Gate: AskUserQuestion (header "Ep N cover", options Approve / Change the title words / Different frame). If they pick "Change the title words" with no wording, ask again with 3 candidate titles. Save only the approved one as `$EP/cover.jpg`; do not accumulate versions in the episode folder.
+    - Post: Instagram "Edit cover" → `cover.jpg` (grid crops to the centre 3:4; the text sits inside it); YouTube Shorts custom thumbnail in Studio.
+11. **Wrap up** README: credits (music "Investigations"/"Morning" Kevin MacLeod CC BY 4.0, SFX CC0), post caption from brief.md, sources. TOPICS.md status → `published` after the user posts. Commit only when asked; render outputs (frames, stills, story/final.mp4) are gitignored in insta-video.
 
 ## Time and cost (38 s episode, M5 16 GB)
 Stills ~15 s per round · frames ~40 min · handles ~1.5 min · finish + mix ~3 min · voice ≈ characters in credits (~460 for 14 lines).
@@ -64,4 +70,6 @@ Before the long render, read close stills of EVERY close-up and every prop-in-ha
 | Starting the render chain with a shell `&` | use the Bash tool's run_in_background so its end is notified; never kill a running render |
 | `finish.py`: `UnidentifiedImageError … frames/NNNN.jpg` | a killed render left a half-written frame: verify frames with PIL, delete the bad ones, re-run render.py (it resumes), then finish + mix |
 | Attached prop still visible after a character swap | `prop_windows(group, windows)`; character hide keys do not reach attached groups |
+| Cover: title over the thought cloud/key prop | raise `<shift>` (picture moves down) or pick another frame |
+| Cover: wrong frame picked from a plain contact sheet | use `shot_sheet.py`, which labels every tile with its file number |
 | Saving words_el.json by hand | write the `words` array exactly as returned (text/start/end/type); make_timing needs one entry per Roman word |
