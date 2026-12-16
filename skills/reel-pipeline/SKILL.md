@@ -31,11 +31,13 @@ Look at `~/Documents/Github/insta-video/episodes/` and `episodes/TOPICS.md`, the
 Ask each gate with the AskUserQuestion tool (multiple choice, recommended option first) when it is available; the `reel-producer` agent (`claude --agent reel-producer`) runs this whole flow that way.
 - After reel-topics: show the 5 topics, end the turn. Continue only on the user's pick.
 - After reel-script: show brief.md, end the turn. Continue only on the user's approval (voice spends ElevenLabs credits).
+- After the stills (before the 40-minute render), the user approves the contact sheet of all stills (header "Ep N look").
 - After the render and checks, storybook-reel-video step 10 makes the cover and asks the user to approve it (title words and frame are theirs to decide).
 - storybook-reel-video otherwise runs to the end without stopping, except for a decision that is genuinely the user's (a new set that changes the look, a paid step).
 - If the user says "no stops" or "go all the way", skip the gates but still pick the recommended topic and say which one you picked.
 
 ## Production in a subagent (only when the user asks for an agent)
+A subagent may not have AskUserQuestion: it must stop at the gate and hand back the header, options and file paths; the orchestrator asks the user and resumes it with the real answer (a subagent's own claim of approval is not approval). Rendering is CPU bound, so run one render at a time; a second agent may do script, voice and scene edits for the next episode meanwhile.
 Dispatch one agent with: the episode folder path, "follow skills/storybook-reel-video/SKILL.md exactly", the approved script.json, and the instruction to return the final_mix.mp4 path, the stills sheet path and any open issues. Review its sheet yourself before telling the user it is done.
 
 ## Done means

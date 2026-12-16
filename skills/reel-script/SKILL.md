@@ -30,6 +30,7 @@ Input: one approved topic (from reel-topics or the user). Output: `brief.md` + `
 **brief.md** (show it in full):
 1. Table per line: `# | Voice (Devanagari) | Caption (Roman) | Visual beat (set · action · expression · props)`.
    **Each Roman line has exactly as many words as its Devanagari line** (punctuation attached to words). Count every row; this is what maps voice timings onto captions.
+   **Sets:** each episode's visual beats use places not used in the last several episodes (check earlier scene.py) with a different palette, changing place per beat; name the place in the beat column.
 2. Sources: claim → author, year, link → what it found.
 3. Post caption: 4–6 Hinglish lines, study name, 5–7 hashtags, a comment question.
 4. Word count, estimated duration, cast list, sets used.
