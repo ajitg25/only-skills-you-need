@@ -31,7 +31,7 @@ Pillars: R = relatable behaviour, E = famous experiment, S = relationships & soc
 | Bedtime procrastination | Neend aa rahi hai phir bhi phone kyun nahi rakhte? | H | Kroese et al. 2014 | "revenge" version is a popular term, not the paper's · used: 016 |
 | Social loafing | Group project mein ek hi banda kaam kyun karta hai? | S | Latané, Williams & Harkins 1979 | |
 | False consensus | Hum sochte hain sab hamari tarah sochte hain | S | Ross, Greene & House 1977 | |
-| Earworms | Ek gaana dimaag mein atak kyun jaata hai? | R | Williamson et al. 2012; Zeigarnik link | |
+| Earworms | Ek gaana dimaag mein atak kyun jaata hai? | R | Williamson et al. 2012; Zeigarnik link | used: 020 |
 | Hedonic adaptation | Naya phone ki khushi ek hafte mein kyun khatam? | R | Brickman et al. 1978 (lottery winners) | used: 018 |
 | Reciprocity | Free sample lene ke baad kharidne ka mann kyun karta hai? | S | Cialdini, Influence (1984) | not as manipulation advice |
 | Tip of the tongue | Naam zubaan pe hai par yaad nahi aa raha | R | Brown & McNeill 1966 | |
