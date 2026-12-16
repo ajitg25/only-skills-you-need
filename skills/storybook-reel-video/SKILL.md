@@ -56,7 +56,7 @@ EP=$INSTA/episodes/NNN-slug
 Stills ~15 s per round · frames ~40 min · handles ~1.5 min · finish + mix ~3 min · voice ≈ characters in credits (~460 for 14 lines).
 
 ## Quality bar (user standard: take more time and more frames, get it right)
-Before the long render, read close stills of EVERY close-up and every prop-in-hand moment (start, middle, end of each held window), not just the contact sheet. Held props use `hold_in_hand`, never `attach` (see cheatsheet). Look for: floating props, hands not touching what they hold, faces cropped by captions, empty boards before a note pops, props clipping through furniture. Fix, re-shoot those stills, then render. A re-render is cheaper than shipping a flaw.
+Before the long render, read close stills of EVERY close-up and every prop-in-hand moment (start, middle, end of each held window), not just the contact sheet. Held props: phone = the ep 013 cutout arm card; other props = user mock-up (hold_in_hand does not grip, see cheatsheet 'Held objects, hard rule'); never `attach`. Look for: floating props, hands not touching what they hold, faces cropped by captions, empty boards before a note pops, props clipping through furniture. Fix, re-shoot those stills, then render. A re-render is cheaper than shipping a flaw.
 
 **When a pose can't be rendered with the rig** (user rejects a pose, e.g. phone held at the chest): ask for or use the user's mock-up image, cut the part out of it and put it on the character as a card that follows the body (episode 013; recipe in the cheat sheet, 'Phone held at chest height'). Show full-frame stills of every shot it appears in plus a side-by-side with the mock-up, and get approval before the long render.
 
