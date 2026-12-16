@@ -13,7 +13,7 @@ Pillars: R = relatable behaviour, E = famous experiment, S = relationships & soc
 | Imposter phenomenon | Sab kuch theek chal raha hai phir bhi lagta hai "main fake hoon"? | R | Clance & Imes 1978 | not a diagnosis |
 | Marshmallow test | Ek marshmallow abhi ya do baad mein? | E | Mischel 1972; Watts, Duncan & Quan 2018 replication | say the replication found a smaller effect |
 | Negativity bias | Sau tareefein bhool jaate hain, ek taana yaad rehta hai | R | Baumeister et al. 2001 "Bad is stronger than good" | used: 019 |
-| Mere exposure effect | Gaana pehli baar bekaar, das baar baad favourite? | R | Zajonc 1968 | |
+| Mere exposure effect | Gaana pehli baar bekaar, das baar baad favourite? | R | Zajonc 1968 | used: 021 |
 | Dunning–Kruger effect | Kam jaanne wale zyada confident kyun hote hain? | S | Kruger & Dunning 1999 | popular version is exaggerated; stay with the paper |
 | Sunk cost | Bekaar movie bhi poori kyun dekhte hain? | R | Arkes & Blumer 1985 | |
 | Choice overload | Zyada options = decision mushkil (Netflix scroll) | R | Iyengar & Lepper 2000 (jam study) | later meta-analyses mixed; hedge |
@@ -36,3 +36,5 @@ Pillars: R = relatable behaviour, E = famous experiment, S = relationships & soc
 | Reciprocity | Free sample lene ke baad kharidne ka mann kyun karta hai? | S | Cialdini, Influence (1984) | not as manipulation advice |
 | Tip of the tongue | Naam zubaan pe hai par yaad nahi aa raha | R | Brown & McNeill 1966 | |
 | Ironic process theory (white bear) | Jisse bhoolna chahte ho, wahi baar baar yaad kyun aata hai? | E | Wegner et al. 1987; Abramowitz et al. 2001; debate: Wang et al. 2020 | rebound; research debated, say so · used: 012 |
+| Einstellung effect (Luchins water jars) | Ek hi tareeka kaam na kare, phir bhi wahi kyun dohrate hain? | E | Luchins 1942 (water jar problems); Luchins & Luchins 1950 | trend: Shorts "gadha roz nadi mein girta tha" 5.7K in 2 days, https://www.youtube.com/results?search_query=psychology+hindi+kyun+shorts (2026-12-16) |
+| Foot-in-the-door | Ek chhoti si haan ke baad badi haan kyun nikal jaati hai? | S | Freedman & Fraser 1966, JPSP | trend: "One small yes" Shorts ~1K in 4 h (2026-12-16); use awareness framing, not manipulation tips |
