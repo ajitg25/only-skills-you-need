@@ -27,6 +27,12 @@ Look at `~/Documents/Github/insta-video/episodes/` and `episodes/TOPICS.md`, the
 | `final_mix.mp4` + `cover.jpg` exist, no `instagram.md`/`youtube.md` | **reel-post-copy** |
 | all of the above exist | report it; offer fixes or the next topic |
 
+## Orchestrator rules when a subagent produces the episode
+- The orchestrator (main session) asks every gate with AskUserQuestion from the subagent's hand-back (topic, script, stills look, cover, commit); open the sheets/covers yourself and mention weak spots you can see, do not just relay.
+- Hand-back messages can arrive late and describe a stale state (e.g. 'nothing committed' after you committed). Check files and `git status` before acting or reporting.
+- After a usage-limit stop, resume with SendMessage after the reset and have the agent verify state from files first. Start `caffeinate -d -i -t 3600` for each long render and restart it if the render outlasts the hour.
+- Commit per episode on main only after the cover is approved and identical to the saved cover.jpg: stage the episode folder + TOPICS.md only, check `git diff --cached --name-only` for frame folders, and commit the skills repo separately. Ignore moved-aside frame folders in .gitignore (`episodes/*/story/frames*_old*/`).
+
 ## Duplicate preflight (every episode, every time)
 before writing any script or spending credits, run `ls episodes/` and grep all `episodes/*/brief.md`, `script.json` and `TOPICS.md` for the concept name, its synonyms and the title words (e.g. 'sunk cost', 'Ben Franklin'), and check `concepts.md` for `used:`. Any hit, in any earlier episode and whatever its status, means it is already done: do not make it. Stop, tell the user which episode has it, and propose a replacement. Print the check (command and result) in your reply so the user can see it ran.
 
