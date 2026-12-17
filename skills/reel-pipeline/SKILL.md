@@ -27,6 +27,9 @@ Look at `~/Documents/Github/insta-video/episodes/` and `episodes/TOPICS.md`, the
 | `final_mix.mp4` + `cover.jpg` exist, no `instagram.md`/`youtube.md` | **reel-post-copy** |
 | all of the above exist | report it; offer fixes or the next topic |
 
+## Duplicate preflight (every episode, every time)
+before writing any script or spending credits, run `ls episodes/` and grep all `episodes/*/brief.md`, `script.json` and `TOPICS.md` for the concept name, its synonyms and the title words (e.g. 'sunk cost', 'Ben Franklin'), and check `concepts.md` for `used:`. Any hit, in any earlier episode and whatever its status, means it is already done: do not make it. Stop, tell the user which episode has it, and propose a replacement. Print the check (command and result) in your reply so the user can see it ran.
+
 ## Gates
 Ask each gate with the AskUserQuestion tool (multiple choice, recommended option first) when it is available; the `reel-producer` agent (`claude --agent reel-producer`) runs this whole flow that way.
 - After reel-topics: show the 5 topics, end the turn. Continue only on the user's pick.

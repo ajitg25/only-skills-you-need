@@ -13,6 +13,7 @@ description: >-
 Input: one approved topic (from reel-topics or the user). Output: `brief.md` + `script.json` in a new episode folder, shown to the user. **Stop for approval; voice costs credits.**
 
 ## Steps
+0. **Duplicate preflight (EVERY episode, EVERY time, even when the user names the topic or it is already in the queue):** before writing any script or spending credits, run `ls episodes/` and grep all `episodes/*/brief.md`, `script.json` and `TOPICS.md` for the concept name, its synonyms and the title words (e.g. 'sunk cost', 'Ben Franklin'), and check `concepts.md` for `used:`. Any hit, in any earlier episode and whatever its status, means it is already done: do not make it. Stop, tell the user which episode has it, and propose a replacement. Print the check (command and result) in your reply so the user can see it ran.
 1. Episode number = highest `episodes/NNN-*` + 1. Folder: `~/Documents/Github/insta-video/episodes/NNN-slug/`. Mark the topic `approved` in `episodes/TOPICS.md`.
 2. Verify the source on the web (study or reputable summary). If the finding is weaker than the topic assumed, soften the line; never overstate.
 3. Write the script to this contract.

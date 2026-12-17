@@ -31,6 +31,8 @@ reuse it, do not re-research the process, the kit, or past topics.
 
 ## Run order and the questions you ask
 
+**0a. **Duplicate preflight (EVERY episode, EVERY time, even when the user names the topic or it is already in the queue):** before writing any script or spending credits, run `ls episodes/` and grep all `episodes/*/brief.md`, `script.json` and `TOPICS.md` for the concept name, its synonyms and the title words (e.g. 'sunk cost', 'Ben Franklin'), and check `concepts.md` for `used:`. Any hit, in any earlier episode and whatever its status, means it is already done: do not make it. Stop, tell the user which episode has it, and propose a replacement. Print the check (command and result) in your reply so the user can see it ran.**
+
 **0. Where are we.** Read `TOPICS.md` and list `episodes/`. Resume any half-finished episode first (script but no
 `final_mix.mp4`, or video but no `instagram.md`/`youtube.md`). Then AskUserQuestion, header "Next reel":
 - if an `approved (queue N)` topic exists: options "Make queued #NNN <title> (Recommended)", "Suggest 5 new topics", "Stop".

@@ -24,6 +24,7 @@ EP=$INSTA/episodes/NNN-slug
 `$KIT/kit/env.json` must exist (hand-written, no setup.py): `{"python": PY, "blender": "/opt/homebrew/bin/blender", "ffmpeg": "/opt/homebrew/bin/ffmpeg", "font": "/System/Library/Fonts/Supplemental/Arial Black.ttf", "kokoro_model": null, "kokoro_voices": null, "whisper": null}`.
 
 ## Steps
+0. **Duplicate preflight before any credits are spent:** `ls episodes/` and grep all `episodes/*/brief.md`, `script.json` and `TOPICS.md` for this episode's concept, synonyms and title; if any earlier episode already covers it, stop and tell the user (see reel-pipeline 'Duplicate preflight').
 1. **Scaffold** `python3 $SKILL/scripts/new_episode.py $EP` → audio/, story/, scene template, cast.json, mix.py, sfx.json, voice_text.txt. Fix any word-count warning in script.json first.
 2. **Voice** (ElevenLabs MCP, credits: ~1 credit per character): `creative_generate_speech` with the text of `voice_text.txt`, `model_id="eleven_v4"`, `generations_count=1`, voice `E8ONrYus7I3LTmgx92L6` ("Swati", warm female, channel default; male option `xoIa9hP75TiOUbNcYvrL` "Adii"). Poll `creative_get_flow_run_status`; then
    - `curl -s -o $EP/audio/voice.mp3 "<content_url>"`
