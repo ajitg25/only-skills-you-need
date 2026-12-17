@@ -21,6 +21,7 @@ Input: one approved topic (from reel-topics or the user). Output: `brief.md` + `
 - **12–16 lines, 90–120 words, 40–50 s** (Hindi TTS ≈ 2.5 words/s; ep 001: 94 words = 38 s).
 - Each line 3–9 words and **one picture**. Unpicturable line → rewrite. Over 9 words → split.
 - Order: 1 hook (title question or surprising claim) → 2–3 lines naming the feeling → 1 turn ("aur tabhi…", "lekin…") → 3–4 lines of psychology ("psychologists kehte hain…", the study's actual finding, one analogy) → 1 reassurance ("ye kamzori nahi hai") → 2–3 lines takeaway → last line: a comment question about the viewer's own life.
+- **Balance (user rule from ep 023 on):** the first phase, the relatable story/example (hook + the scene the viewer recognises + the turn), must be as long as the science explanation, roughly equal line counts (e.g. 6–7 lines of story, 6–7 of science, 2–3 of takeaway). Do not shrink the example to 2–3 lines; make it a small scene with a beginning, a beat and an emotion. Keep the total 90–120 words by shortening lines, not the example.
 - Hinglish: everyday English words stay English (phone, office, stress); no textbook Hindi (vichaar, chinta, mastishk).
 - **Numbers are always spoken in English** ("thirty four days", "fifty six", "thirty percent", written in Devanagari as थर्टी फोर / फिफ्टी सिक्स / थर्टी परसेंट), never Hindi (चौंतीस, छप्पन, तीस). Roman captions use the English words too.
 - No numerals, brackets, dashes or emoji in voice text. Full stops and commas set pauses.
