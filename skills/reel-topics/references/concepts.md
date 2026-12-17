@@ -25,7 +25,7 @@ Pillars: R = relatable behaviour, E = famous experiment, S = relationships & soc
 | Doorway effect | Kamre mein aate hi bhool gaye kyun aaye the? | R | Radvansky et al. 2011 | used: 005 (research mixed: McFadyen et al. 2021; hedge) |
 | Social comparison | Instagram dekh ke apni life boring kyun lagti hai? | S | Festinger 1954 | used: 013 |
 | Anchoring | Pehla price hi dimaag mein kyun atak jaata hai? | R | Tversky & Kahneman 1974 | |
-| Halo effect | Smart dikhne wale ko hum sab mein achha maan lete hain | S | Thorndike 1920; Nisbett & Wilson 1977 | |
+| Halo effect | Smart dikhne wale ko hum sab mein achha maan lete hain | S | Thorndike 1920; Nisbett & Wilson 1977 | used: 028 (effect is a tendency; hedge) |
 | IKEA effect | Khud banaya cheez zyada pyaari kyun lagti hai? | R | Norton, Mochon & Ariely 2012 | |
 | Planning fallacy | "Bas do ghante ka kaam hai" kabhi do ghante mein kyun nahi hota? | H | Buehler, Griffin & Ross 1994 | used: 009 |
 | Bedtime procrastination | Neend aa rahi hai phir bhi phone kyun nahi rakhte? | H | Kroese et al. 2014 | "revenge" version is a popular term, not the paper's · used: 016 |
