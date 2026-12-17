@@ -9,16 +9,16 @@ Pillars: R = relatable behaviour, E = famous experiment, S = relationships & soc
 | Spotlight effect | Log aapko utna notice nahi karte jitna aap sochte ho | S | Gilovich, Medvec & Savitsky 2000 (embarrassing T-shirt) | strong visual · used: 002 |
 | Bystander effect | Bheed mein koi madad kyun nahi karta? | E | Darley & Latané 1968 | handle gently; the Kitty Genovese story is disputed, don't use it · used: 004 |
 | Procrastination as mood repair | Procrastination aalas nahi hai | H | Sirois & Pychyl 2013 | used: 003 |
-| Variable rewards | Reels band karna itna mushkil kyun hai? | H | Skinner, intermittent reinforcement; slot-machine analogy | avoid "dopamine addiction" overclaims |
+| Variable rewards | Reels band karna itna mushkil kyun hai? | H | Skinner, intermittent reinforcement; slot-machine analogy | avoid "dopamine addiction" overclaims · used: 007 |
 | Imposter phenomenon | Sab kuch theek chal raha hai phir bhi lagta hai "main fake hoon"? | R | Clance & Imes 1978 | not a diagnosis · used: 023 |
-| Marshmallow test | Ek marshmallow abhi ya do baad mein? | E | Mischel 1972; Watts, Duncan & Quan 2018 replication | say the replication found a smaller effect |
+| Marshmallow test | Ek marshmallow abhi ya do baad mein? | E | Mischel 1972; Watts, Duncan & Quan 2018 replication | say the replication found a smaller effect · used: 008 |
 | Negativity bias | Sau tareefein bhool jaate hain, ek taana yaad rehta hai | R | Baumeister et al. 2001 "Bad is stronger than good" | used: 019 |
 | Mere exposure effect | Gaana pehli baar bekaar, das baar baad favourite? | R | Zajonc 1968 | used: 021 |
 | Dunning–Kruger effect | Kam jaanne wale zyada confident kyun hote hain? | S | Kruger & Dunning 1999 | popular version is exaggerated; stay with the paper |
-| Sunk cost | Bekaar movie bhi poori kyun dekhte hain? | R | Arkes & Blumer 1985 | used: 027 (field study first-half effect; later work mixed; hedge) |
+| Sunk cost | Bekaar movie bhi poori kyun dekhte hain? | R | Arkes & Blumer 1985 | used: 010 (027 is a duplicate of 010, do not reuse) (field study first-half effect; later work mixed; hedge) |
 | Choice overload | Zyada options = decision mushkil (Netflix scroll) | R | Iyengar & Lepper 2000 (jam study) | later meta-analyses mixed; hedge; used: 025 |
 | Pratfall effect | Chhoti galti se log aapko zyada pasand karte hain? | S | Aronson, Willerman & Floyd 1966 | used: 006 |
-| Ben Franklin effect | Jisse madad maango, wo aapko zyada pasand karta hai | S | Jecker & Landy 1969 | |
+| Ben Franklin effect | Jisse madad maango, wo aapko zyada pasand karta hai | S | Jecker & Landy 1969 | used: 011 |
 | Peak–end rule | Trip ka sirf ek pal aur end kyun yaad rehta hai? | R | Kahneman et al. 1993 | |
 | Cocktail party effect | Shor mein bhi apna naam turant sun lete ho | R | Cherry 1953 | |
 | Frequency illusion | Naya phone liya, ab har jagah wahi dikhta hai | R | Zwicky 2006 term ("Baader-Meinhof") | |
@@ -27,7 +27,7 @@ Pillars: R = relatable behaviour, E = famous experiment, S = relationships & soc
 | Anchoring | Pehla price hi dimaag mein kyun atak jaata hai? | R | Tversky & Kahneman 1974 | |
 | Halo effect | Smart dikhne wale ko hum sab mein achha maan lete hain | S | Thorndike 1920; Nisbett & Wilson 1977 | |
 | IKEA effect | Khud banaya cheez zyada pyaari kyun lagti hai? | R | Norton, Mochon & Ariely 2012 | |
-| Planning fallacy | "Bas do ghante ka kaam hai" kabhi do ghante mein kyun nahi hota? | H | Buehler, Griffin & Ross 1994 | |
+| Planning fallacy | "Bas do ghante ka kaam hai" kabhi do ghante mein kyun nahi hota? | H | Buehler, Griffin & Ross 1994 | used: 009 |
 | Bedtime procrastination | Neend aa rahi hai phir bhi phone kyun nahi rakhte? | H | Kroese et al. 2014 | "revenge" version is a popular term, not the paper's · used: 016 |
 | Social loafing | Group project mein ek hi banda kaam kyun karta hai? | S | Latané, Williams & Harkins 1979 | |
 | False consensus | Hum sochte hain sab hamari tarah sochte hain | S | Ross, Greene & House 1977 | |
