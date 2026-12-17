@@ -10,7 +10,7 @@ Pillars: R = relatable behaviour, E = famous experiment, S = relationships & soc
 | Bystander effect | Bheed mein koi madad kyun nahi karta? | E | Darley & Latané 1968 | handle gently; the Kitty Genovese story is disputed, don't use it · used: 004 |
 | Procrastination as mood repair | Procrastination aalas nahi hai | H | Sirois & Pychyl 2013 | used: 003 |
 | Variable rewards | Reels band karna itna mushkil kyun hai? | H | Skinner, intermittent reinforcement; slot-machine analogy | avoid "dopamine addiction" overclaims |
-| Imposter phenomenon | Sab kuch theek chal raha hai phir bhi lagta hai "main fake hoon"? | R | Clance & Imes 1978 | not a diagnosis |
+| Imposter phenomenon | Sab kuch theek chal raha hai phir bhi lagta hai "main fake hoon"? | R | Clance & Imes 1978 | not a diagnosis · used: 023 |
 | Marshmallow test | Ek marshmallow abhi ya do baad mein? | E | Mischel 1972; Watts, Duncan & Quan 2018 replication | say the replication found a smaller effect |
 | Negativity bias | Sau tareefein bhool jaate hain, ek taana yaad rehta hai | R | Baumeister et al. 2001 "Bad is stronger than good" | used: 019 |
 | Mere exposure effect | Gaana pehli baar bekaar, das baar baad favourite? | R | Zajonc 1968 | used: 021 |
