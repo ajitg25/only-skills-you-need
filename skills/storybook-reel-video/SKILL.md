@@ -56,6 +56,9 @@ EP=$INSTA/episodes/NNN-slug
 ## Time and cost (38 s episode, M5 16 GB)
 Stills ~15 s per round · frames ~40 min · handles ~1.5 min · finish + mix ~3 min · voice ≈ characters in credits (~460 for 14 lines).
 
+## No caption duplicates (user rule from ep 027)
+The burned-in caption is the only place spoken words appear. Do not build plates, cards or notes that restate the narration. Show the idea with icons, props, bars, arrows, floating objects, expressions and gag icons. Allowed text: the concept name once, short proper names or titles (e.g. ARKES AND BLUMER 1985), A/B labels on bars; nothing that duplicates the caption in the same moment. See kit-cheatsheet 'No narration plates'.
+
 ## Quality bar (user standard: take more time and more frames, get it right)
 Before the long render, read close stills of EVERY close-up and every prop-in-hand moment (start, middle, end of each held window), not just the contact sheet. Held props: phone = the ep 013 cutout arm card; other props = user mock-up (hold_in_hand does not grip, see cheatsheet 'Held objects, hard rule'); never `attach`. Look for: floating props, hands not touching what they hold, faces cropped by captions, empty boards before a note pops, props clipping through furniture. Fix, re-shoot those stills, then render. A re-render is cheaper than shipping a flaw.
 

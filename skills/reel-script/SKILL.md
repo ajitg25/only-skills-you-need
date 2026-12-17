@@ -31,6 +31,7 @@ Input: one approved topic (from reel-topics or the user). Output: `brief.md` + `
 **brief.md** (show it in full):
 1. Table per line: `# | Voice (Devanagari) | Caption (Roman) | Visual beat (set · action · expression · props)`.
    **Each Roman line has exactly as many words as its Devanagari line** (punctuation attached to words). Count every row; this is what maps voice timings onto captions.
+   **Visual beats name a picture, not a plate of text (user rule from ep 027):** the burned-in caption is the only place spoken words appear, so never write a beat like "plate DOOBA PAISA LAUTTA NAHI". Write the image: a coin sinking with an arrow, two bars, ticks over person icons, a chilli, a brain. Text on screen only for a concept name once, short proper names/titles, A/B labels.
    **Sets:** each episode's visual beats use places not used in the last several episodes (check earlier scene.py) with a different palette, changing place per beat; name the place in the beat column.
 2. Sources: claim → author, year, link → what it found.
 3. Post caption: 4–6 Hinglish lines, study name, 5–7 hashtags, a comment question.
@@ -52,4 +53,5 @@ Worked example of the whole output: `references/example-episode.md` (episode 001
 | "Kya aap jaante hain…" opening | start inside the feeling |
 | Ending "follow karo" | end on a question about the viewer |
 | One line, two pictures | split it |
+| Visual beat is a text plate repeating the narration | replace with an icon, prop, bar or arrow; captions are the only spoken text |
 | Study cited but unchecked | step 2 first |

@@ -15,7 +15,7 @@ Pillars: R = relatable behaviour, E = famous experiment, S = relationships & soc
 | Negativity bias | Sau tareefein bhool jaate hain, ek taana yaad rehta hai | R | Baumeister et al. 2001 "Bad is stronger than good" | used: 019 |
 | Mere exposure effect | Gaana pehli baar bekaar, das baar baad favourite? | R | Zajonc 1968 | used: 021 |
 | Dunning–Kruger effect | Kam jaanne wale zyada confident kyun hote hain? | S | Kruger & Dunning 1999 | popular version is exaggerated; stay with the paper |
-| Sunk cost | Bekaar movie bhi poori kyun dekhte hain? | R | Arkes & Blumer 1985 | |
+| Sunk cost | Bekaar movie bhi poori kyun dekhte hain? | R | Arkes & Blumer 1985 | used: 027 (field study first-half effect; later work mixed; hedge) |
 | Choice overload | Zyada options = decision mushkil (Netflix scroll) | R | Iyengar & Lepper 2000 (jam study) | later meta-analyses mixed; hedge; used: 025 |
 | Pratfall effect | Chhoti galti se log aapko zyada pasand karte hain? | S | Aronson, Willerman & Floyd 1966 | used: 006 |
 | Ben Franklin effect | Jisse madad maango, wo aapko zyada pasand karta hai | S | Jecker & Landy 1969 | |
