@@ -152,3 +152,5 @@ The `heart` gag sprite in `kit/chars.py` had its pointed tip clipped flat (canva
 
 ## No narration plates (user rule from ep 027)
 The caption is the only place spoken words appear. Replace text plates with pictures built from kit primitives: coins (`cyl(axis="Y")`), tickets and bars (`box`), arrows (`tube` line plus a V head), person icons with ticks, chillies (`ball` squashed tall), a brain (pink squashed balls), a play triangle (`prism`), a progress bar (two boxes), a flag (`cyl` + `prism`). Keep text to a concept name once, short proper names/titles and A/B labels. Remember `box()` origin is the bottom, so props on a panel start at its bottom.
+
+- **group() keeps world positions (030):** `group(objs, at=...)` parents objects without moving them, so children must be built at WORLD coordinates (`C + V(...)`), not local ones. Children built at `V(0, ...)` sit at the world origin: in ep 030 windmill blades, a clock and a laptop lid showed up as a wooden cross in front of the attic camera. Check a still of the first set for stray objects near the camera.
