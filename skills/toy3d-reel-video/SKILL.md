@@ -28,6 +28,8 @@ Dialogue, in the reel-script word-count rules, plus per line `"speaker": "meera"
 the brain owns up → why (study, one line with the number) → "but why do you do it" → honest hedge → tip → a joke that
 loops back to the hook. **No professor in this series** (user rule from ep 032): the brain is the only explainer, in its own space, showing the idea with its own props.
 
+**Length and language (user rule from ep 032):** 40 seconds at most, about 110 words, everyday Hinglish a 12-year-old follows. This overrides the word and second counts in reel-script.
+
 ## Voices (eleven_v4, one take each, never retry)
 | speaker | voice | id |
 |---|---|---|
