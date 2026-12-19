@@ -4,7 +4,8 @@ description: >-
   Use when the user wants a new episode of the Hinglish psychology Reel channel
   made end to end ("make the next reel", "new episode", "start an episode on
   <topic>", "run the reel pipeline"): runs reel-topics, then reel-script, then
-  storybook-reel-video, with the user's approval between steps.
+  the video skill for the chosen style (toy3d-reel-video or
+  storybook-reel-video), with the user's approval between steps.
 ---
 
 # Reel Pipeline
@@ -14,6 +15,14 @@ One episode, three steps, three approval gates (topic, script, cover). Each step
 ```
 reel-topics ──(user picks a topic)──> reel-script ──(user approves the script)──> storybook-reel-video ──(user approves the cover)──> reel-post-copy
 ```
+
+## Styles
+| style | video skill | when |
+|---|---|---|
+| **Toy 3D** (default since episode 031) | toy3d-reel-video | soft 3D, you and your brain in dialogue |
+| **Storybook** (episodes 001–030) | storybook-reel-video | user asks for the old / 2D / storybook style |
+
+Where this page says storybook-reel-video, use the chosen style's skill. An episode folder with `render3d.py` is Toy 3D.
 
 ## Where to start
 Look at `~/Documents/Github/insta-video/episodes/` and `episodes/TOPICS.md`, then enter at the first step not done:

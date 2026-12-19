@@ -19,6 +19,7 @@ Input: one approved topic (from reel-topics or the user). Output: `brief.md` + `
 3. Write the script to this contract.
 
 ## Script contract
+- **Style:** Toy 3D (default) is a two-speaker dialogue: add `"speaker": "meera" | "brain"` to every line and follow the flow in toy3d-reel-video 'Script shape' instead of the narrator order below. Storybook is one narrator, as written here.
 - **12–16 lines, 90–120 words, 40–50 s** (Hindi TTS ≈ 2.5 words/s; ep 001: 94 words = 38 s).
 - Each line 3–9 words and **one picture**. Unpicturable line → rewrite. Over 9 words → split.
 - Order: 1 hook (title question or surprising claim) → 2–3 lines naming the feeling → 1 turn ("aur tabhi…", "lekin…") → 3–4 lines of psychology ("psychologists kehte hain…", the study's actual finding, one analogy) → 1 reassurance ("ye kamzori nahi hai") → 2–3 lines takeaway → last line: a comment question about the viewer's own life.

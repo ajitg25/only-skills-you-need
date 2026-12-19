@@ -10,6 +10,8 @@ description: >-
 
 # Storybook Reel Video (step 3 of reel-pipeline)
 
+This is the **Storybook** style (episodes 001–030). The default since episode 031 is **Toy 3D**: use toy3d-reel-video unless the user asks for this one.
+
 Input: `episodes/NNN-slug/script.json` (approved). Output: `episodes/NNN-slug/final_mix.mp4` (1080×1920, 30 fps, −14 LUFS) + README with credits and caption.
 Reference episode: `~/Documents/Github/insta-video/episodes/001-overthinking-raat/` (38 s, 17 shots, 3 sets, ~45 min on Apple M5).
 

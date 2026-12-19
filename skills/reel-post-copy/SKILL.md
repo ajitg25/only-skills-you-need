@@ -22,6 +22,9 @@ Input: `episodes/NNN-slug/brief.md` (script + sources). Output: two files in the
 - End on the episode's comment question about the viewer's own life, then "👇" (Instagram) or "Comment karo." (YouTube).
 - Avoid AI tells: no em-dash chains, no "Let's dive in", no rhetorical triplets, no "Remember:" sign-offs.
 
+**No episode number** in the title, caption, description or cover (user rule from ep 031). The `# NNN` file heading is internal.
+The title is a full, plain question that states the problem.
+
 ## instagram.md
 ```
 # NNN · Instagram caption
@@ -56,7 +59,7 @@ Length 90–170 words before the hashtags.
 
 <comment question> Comment karo.
 
-Dimaag Ki Baatein #N
+Dimaag Ki Baatein
 
 Music: "Investigations" & "Morning" by Kevin MacLeod (incompetech.com), CC BY 4.0. SFX: Kenney & OpenGameArt (CC0).
 

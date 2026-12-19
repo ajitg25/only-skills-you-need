@@ -1,0 +1,66 @@
+---
+name: toy3d-reel-video
+description: Use when a "Dimaag Ki Baatein" / neuroNOt Reel is to be made in the Toy 3D style (soft 3D, clay or vinyl toy look, 3D characters, talking brain, "Main Tumhara Dimaag" two-voice dialogue), or when an approved dialogue script.json has "speaker" fields. Not for the flat Storybook style (storybook-reel-video).
+---
+
+# Toy 3D Reel Video
+
+Step 3 of reel-pipeline for the **Toy 3D** style: rounded 3D toy characters, no outlines, soft light, plain Blender (bpy)
++ EEVEE. A conversation between a person and their brain. Approved by the user on episode 031; default style since then.
+
+| | Storybook (episodes 001–030) | Toy 3D (031 onwards) |
+|---|---|---|
+| Skill | storybook-reel-video | this one |
+| Look | flat inked characters in 3D sets | soft full-3D characters |
+| Voice | one narrator | two voices in dialogue |
+| Renderer | stickman kit + `scene.py` | the episode's own `render3d.py` |
+
+## Files (all in ~/Documents/Github/insta-video)
+- `assets/characters/build_characters.py`: `student()`, `professor()`, `part(name)` toggles. New characters go here.
+- `episodes/031-phantom-vibration/`: reference episode. Copy `render3d.py`, `sheet3d.py`, `assemble_voice.py`, `mix.py`,
+  `sfx.json` into the new episode, then replace the content. `brain()` and helpers (`box`, `ball`, `qmark`, `bell`) are in
+  `render3d.py`.
+- Reused from the kit: `stickman-advanced/kit/finish.py` (captions), `storybook-reel-video/scripts/{speedup,make_timing}.py`,
+  `thumbnails/make_cover.py`. PY = `~/.cache/stickman-studio/venv/bin/python`.
+
+## Script shape
+Dialogue, in the reel-script word-count rules, plus per line `"speaker": "meera" | "brain"`. Flow: she notices something →
+the brain owns up → why (study, one line with the number) → "but why do you do it" → honest hedge → tip → a joke that
+loops back to the hook. A professor may appear for the study; the brain or Meera speaks that line.
+
+## Voices (eleven_v4, one take each, never retry)
+| speaker | voice | id |
+|---|---|---|
+| Meera | Diljit interactive creator female | `My0mR3c46zfLzarhcdr6` |
+| brain | Sudhir | `xDPnUErWWXb70UMYGEs6` |
+
+Generate one file per speaker (all their lines, in order), save as `audio/<speaker>.mp3`, paste each response's word
+timestamps into `assemble_voice.py`, run it (cuts and reorders into dialogue), then `speedup.py` (1.15x), `make_timing.py`.
+About 500 credits per episode. Free-tier voices have no commercial licence: say so before posting.
+
+## Steps
+1. Duplicate preflight (reel-pipeline), then voice as above, only after the script is approved.
+2. Edit `render3d.py`: sets (new places and palette per episode), `SHOTS`, `pose()` per line, props. Delete `brief`,
+   line numbers and words left over from 031; `word(i, "...")` and `sfx.json` `at` entries raise if the word is absent.
+3. Stills, one per line near its end, and every held prop:
+   `blender -b --factory-startup --python render3d.py -- --stills 0.7,2.9` then `$PY sheet3d.py` → `check/stills3d.jpg`.
+4. **Gate:** user approves the stills sheet before the long render.
+5. Render (run_in_background, inside `caffeinate -d -i`):
+   `blender ... -- --frames` → `$PY kit/finish.py "$PWD/story" --grade 0.5` → `python3 mix.py`.
+   Frames are resumable: after a fix, delete only the affected `story/frames/NNNN.jpg` (frame = seconds × 30) and rerun.
+   About 1,070 frames for 35 s.
+6. Checks: ffprobe duration, ≈ −14 LUFS, freezedetect, contact sheet of `final_mix.mp4`. Then reel-post-copy.
+
+## Rules learned from the user
+- **Held object = a real grip:** palm behind it, four fingers wrapping one edge, thumb over the other, and ONE continuous
+  sleeve shoulder → elbow (outside the body) → cuff → hand. Finger stubs stuck on a phone were rejected twice. Copy the
+  `s_phone` block and crop-zoom a still to check it.
+- Everything inside the frame: visible width = shot height × 9/16. Check `?`, bells, raised hands and boards.
+- No text that repeats the captions. Allowed: a number, a source name.
+- Mouths open and close on word timings; no lip-sync to sounds. Say so if asked.
+
+## Cover
+`make_cover.py $EP/cover.jpg <frame> "line 1" "line 2" "" top 330` (empty tag: **no episode number**). Use a brain or
+character frame with room above. The title is one full, plain question that states the problem, the same words as the
+YouTube title ("Bina phone baje vibration kyun mehsoos hoti hai?"). Short punchy hooks ("Ya dimaag ne?") were rejected
+as unclear. Show the cover for approval.
