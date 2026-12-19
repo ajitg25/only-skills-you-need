@@ -51,6 +51,14 @@ About 500 credits per episode. Free-tier voices have no commercial licence: say 
    About 1,070 frames for 35 s.
 6. Checks: ffprobe duration, ≈ −14 LUFS, freezedetect, contact sheet of `final_mix.mp4`. Then reel-post-copy.
 
+## Draft voice first (user rule from ep 032)
+Before spending ElevenLabs credits, build the whole Short with the free macOS voice (`say -v Lekha`; brain pitched down)
+via the episode's `draft_voice.py`, which also writes word timings. Only after the user approves that video, generate the
+real voices, rebuild timing and re-render (new timings mean new frames).
+
+## Speed
+EEVEE already renders on the Mac GPU (Metal). Use `taa_render_samples = 12` (looks the same as 24, about 38% faster).
+
 ## Rules learned from the user
 - **Held object = a real grip:** palm behind it, four fingers wrapping one edge, thumb over the other, and ONE continuous
   sleeve shoulder → elbow (outside the body) → cuff → hand. Finger stubs stuck on a phone were rejected twice. Copy the
