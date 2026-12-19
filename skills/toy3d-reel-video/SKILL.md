@@ -16,7 +16,7 @@ Step 3 of reel-pipeline for the **Toy 3D** style: rounded 3D toy characters, no 
 | Renderer | stickman kit + `scene.py` | the episode's own `render3d.py` |
 
 ## Files (all in ~/Documents/Github/insta-video)
-- `assets/characters/build_characters.py`: `student()`, `professor()`, `part(name)` toggles. New characters go here.
+- `assets/characters/build_characters.py`: `student()`, `part(name)` toggles (`professor()` is not used in this series). New characters go here.
 - `episodes/031-phantom-vibration/`: reference episode. Copy `render3d.py`, `sheet3d.py`, `assemble_voice.py`, `mix.py`,
   `sfx.json` into the new episode, then replace the content. `brain()` and helpers (`box`, `ball`, `qmark`, `bell`) are in
   `render3d.py`.
@@ -26,7 +26,7 @@ Step 3 of reel-pipeline for the **Toy 3D** style: rounded 3D toy characters, no 
 ## Script shape
 Dialogue, in the reel-script word-count rules, plus per line `"speaker": "meera" | "brain"`. Flow: she notices something →
 the brain owns up → why (study, one line with the number) → "but why do you do it" → honest hedge → tip → a joke that
-loops back to the hook. A professor may appear for the study; the brain or Meera speaks that line.
+loops back to the hook. **No professor in this series** (user rule from ep 032): the brain is the only explainer, in its own space, showing the idea with its own props.
 
 ## Voices (eleven_v4, one take each, never retry)
 | speaker | voice | id |
