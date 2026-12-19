@@ -27,8 +27,22 @@ description: >-
 ## Deploy checklist - do not forget
 - [ ] **Google Cloud Console -> Credentials -> the OAuth client -> Authorized JavaScript origins**: add the production origin(s) (and `www` variant if used) and `http://localhost:5173` for dev. Missing this gives "origin not allowed" and a broken button. The old redirect flow did not need this.
 - [ ] Supabase -> Auth -> Providers -> Google enabled with the **same client ID** (nonce checks stay on; do not enable "Skip nonce checks").
-- [ ] Hosting build env has the client ID (e.g. Cloudflare Pages `G_CLIENT_ID` / `VITE_GOOGLE_CLIENT_ID`), since it is baked in at build time.
-- [ ] Test sign-in on localhost and on production after deploying.
+- [ ] Hosting build env has the client ID (e.g. Cloudflare Pages -> Settings -> Variables and Secrets: `G_CLIENT_ID` / `VITE_GOOGLE_CLIENT_ID`, plaintext, Production **and** Preview). It is baked in at build time, so **redeploy after adding it** (retry the deployment or push a commit). Never add the client secret.
+- [ ] Update the project **README**: list the client ID in the `.env` and hosting variable lists, document the Authorized JavaScript origins requirement, and describe the popup flow plus the redirect fallback. Do this in the same change so it is not forgotten.
+- [ ] Test sign-in on localhost and on **production from a phone or private tab** (cached bundles hide the new flow).
+
+## Troubleshooting: still seeing "Sign in to <ref>.supabase.co"
+That is the redirect fallback running. The popup would show the site address instead. Causes, in order of likelihood:
+1. Client ID missing from the hosting build env (works locally because `.env` has it, which hides the problem).
+2. Deployed before the variable was added; needs a fresh build.
+3. Stale cached bundle on the device.
+Quick test: clicking Sign in should open a small dialog with Google's button. If it jumps straight to Google's page, the ID is not in the build.
+Also "origin not allowed" / 400 in the popup means the site origin is missing from Authorized JavaScript origins (can take a few minutes to apply).
+
+## Other things users will ask
+- Users never see the Supabase project ref or the internal user UUID in the UI. The ref is only visible in network calls and is not a secret (publishable key + RLS protect data).
+- Google-only login sends no Supabase emails. If email login is added later, set custom SMTP so mail does not come from Supabase's default sender.
+- Fill Google Auth Platform -> Branding (app name, logo, privacy/terms links); Google may need to review it.
 
 ## Reference implementation
 `x-creator` repo: `src/lib/googleIdentity.ts`, `src/components/GoogleSignInDialog.tsx`, wiring in `src/App.tsx` and `vite.config.ts`.
