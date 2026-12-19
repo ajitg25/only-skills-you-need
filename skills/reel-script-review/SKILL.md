@@ -27,6 +27,14 @@ Read only the Roman lines, top to bottom, as a viewer who has never seen the cha
 | 8 | Dialogue (Toy 3D) | Meera only asks "kyun?/matlab?" as a prompt for a lecture; she should push back, joke or misunderstand. Brain has more than 4 lines in a row |
 | 9 | Cut test | a line can be deleted and nothing is lost: delete it |
 
+**Story tests (retention on Reels and Shorts).** All must pass:
+- **Open loop:** line 1 is something the viewer must see explained ("Maine tumhari Goa trip delete kar di"), and the answer is not given until past the middle.
+- **Stakes:** the character is about to do or lose something because of this (say no to friends, throw something away). No decision at risk = no story.
+- **Change:** the character ends somewhere different from where they started, and the change comes from what they learnt.
+- **Callback:** a detail from the start returns in the last lines.
+- **Comment pull:** the closing question asks for a memory or choice the viewer can type in one line.
+Aim for retention honestly: no fake cliffhanger, no "end tak dekho", and a hook that exaggerates must be corrected inside the video.
+
 ## 3. Truth check
 Make a row per factual claim: **line · claim · what the source actually says · verdict (ok / soften / cut)**.
 Open the source (web) for every number, "zyada log", "scientists ne", and causal "kyunki". A lab result is not a claim
