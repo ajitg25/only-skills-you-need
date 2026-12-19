@@ -22,6 +22,7 @@ that needs no approval first, so the hand-back is short. Use full absolute paths
 | orchestration rules | reel-pipeline | ~/Documents/Github/only-skills-you-need/skills/reel-pipeline/SKILL.md |
 | 1 topics | reel-topics | …/skills/reel-topics/SKILL.md (+ references/concepts.md) |
 | 2 script | reel-script | …/skills/reel-script/SKILL.md (+ references/example-episode.md) |
+| 2b script review (required) | reel-script-review | …/skills/reel-script-review/SKILL.md |
 | 3 video, Toy 3D (default) | toy3d-reel-video | …/skills/toy3d-reel-video/SKILL.md |
 | 3 video, Storybook | storybook-reel-video | …/skills/storybook-reel-video/SKILL.md (+ references/kit-cheatsheet.md) |
 | 4 post copy | reel-post-copy | …/skills/reel-post-copy/SKILL.md (+ references/example-005.md) |
@@ -52,7 +53,8 @@ concept + pillar), and say in the question that topic 5 or their own idea goes i
 question in the same call, header "Queue", multiSelect: which of the remaining topics to keep `approved (queue N)` for
 later episodes. Update TOPICS.md with the answers.
 
-**2. Script (reel-script).** Verify sources on the web, write `brief.md` + `script.json`, show the full brief table
+**2. Script (reel-script, then reel-script-review).** Verify sources on the web, write `brief.md` + `script.json`, run the
+reel-script-review skill and fix what it finds, show its scores, the full brief table
 and sources as text, then AskUserQuestion, header "Script":
 - "Approve, make the reel (~550 ElevenLabs credits) (Recommended)"
 - "Change some lines" (they describe changes in notes/Other; revise and ask again)

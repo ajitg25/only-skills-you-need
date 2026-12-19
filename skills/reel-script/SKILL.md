@@ -18,6 +18,8 @@ Input: one approved topic (from reel-topics or the user). Output: `brief.md` + `
 2. Verify the source on the web (study or reputable summary). If the finding is weaker than the topic assumed, soften the line; never overstate.
 3. Write the script to this contract.
 
+4. **Run reel-script-review** (required) on the draft and apply its fixes before showing anything to the user.
+
 ## Script contract
 - **Style:** Toy 3D (default) is a two-speaker dialogue: add `"speaker": "meera" | "brain"` to every line and follow the flow in toy3d-reel-video 'Script shape' instead of the narrator order below. Storybook is one narrator, as written here.
 - **12–16 lines, 90–120 words, 40–50 s** (Hindi TTS ≈ 2.5 words/s; ep 001: 94 words = 38 s).
