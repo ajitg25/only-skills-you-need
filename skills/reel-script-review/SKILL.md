@@ -44,3 +44,8 @@ about the viewer's life; say where it stops. A number not seen in a source is cu
 Score 1–5: hook, pull, clarity, truth, payoff. Fix and re-run steps 1–3 until every score is 4+ (at most two rounds; then
 show what is still weak). Append `## Review` to brief.md: scores, claim table, what changed and why. Tell the user the
 scores, the two or three biggest changes and any remaining weakness. This review never replaces the user's approval.
+
+## Lines the user has rewritten
+Clipped, clever fragments get rewritten. Each line should be a whole sentence a person would really say aloud:
+"Maine! Kal se nayi main. Gym pakka." became "Maine lagaya! Kal se main Gym jaungi."
+

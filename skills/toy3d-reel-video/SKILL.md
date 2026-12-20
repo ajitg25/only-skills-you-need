@@ -17,9 +17,11 @@ Step 3 of reel-pipeline for the **Toy 3D** style: rounded 3D toy characters, no 
 
 ## Files (all in ~/Documents/Github/insta-video)
 - `assets/characters/build_characters.py`: `student()`, `part(name)` toggles (`professor()` is not used in this series). New characters go here.
-- `episodes/031-phantom-vibration/`: reference episode. Copy `render3d.py`, `sheet3d.py`, `assemble_voice.py`, `mix.py`,
-  `sfx.json` into the new episode, then replace the content. `brain()` and helpers (`box`, `ball`, `qmark`, `bell`) are in
-  `render3d.py`.
+- **Start from `episodes/032-night-vs-morning/`** (newest reference). Copy `render3d.py`, `sheet3d.py`, `draft_voice.py`,
+  `assemble_voice.py`, `mix.py`, `sfx.json`, then replace the content. Its `render3d.py` already has: `brain()` with swappable
+  mouth/brow/arm parts, the brain's screen for showing each idea as a picture, day and night bedroom, `clock()`, `shoes()`,
+  `text()`, Meera's expressions (open/o/big/sad mouths, up/worry/keen brows, sleepy lids), a quilt wrap and a fist pump.
+- For a phone held in the hand, copy the `s_phone` grip block from `episodes/031-phantom-vibration/render3d.py` (032 has none).
 - Reused from the kit: `stickman-advanced/kit/finish.py` (captions), `storybook-reel-video/scripts/{speedup,make_timing}.py`,
   `thumbnails/make_cover.py`. PY = `~/.cache/stickman-studio/venv/bin/python`.
 
@@ -30,6 +32,13 @@ loops back to the hook. **No professor in this series** (user rule from ep 032):
 
 **Length and language (user rule from ep 032):** 40 seconds at most, about 110 words, everyday Hinglish a 12-year-old follows. This overrides the word and second counts in reel-script.
 
+**What the user liked and rejected (032):**
+- Keep a conflict between the two voices from the first line to the last. A study told as an experiment was "boring":
+  give it 2 or 3 lines at most. Ep 032 worked as claim (night) → denial (morning) → why → what now → joke → comment question.
+- Write whole spoken sentences, the way a person says them. The user rewrote a clipped, clever line
+  ("Maine! Kal se nayi main. Gym pakka.") to "Maine lagaya! Kal se main Gym jaungi."
+- Numbers the user says in Hindi stay as they wrote them ("paanch baje"); keep later numbers in the same style.
+
 ## Voices (eleven_v4, one take each, never retry)
 | speaker | voice | id |
 |---|---|---|
@@ -37,7 +46,8 @@ loops back to the hook. **No professor in this series** (user rule from ep 032):
 | brain | Sudhir | `xDPnUErWWXb70UMYGEs6` |
 
 Generate one file per speaker (all their lines, in order), save as `audio/<speaker>.mp3`, paste each response's word
-timestamps into `assemble_voice.py`, run it (cuts and reorders into dialogue), then `speedup.py` (1.15x), `make_timing.py`.
+timestamps into `assemble_voice.py` (032's version takes "start end" pairs in the `W` dict and checks the word count),
+run it (cuts and reorders into dialogue), then `speedup.py` (1.15x), `make_timing.py`.
 About 500 credits per episode. Free-tier voices have no commercial licence: say so before posting.
 
 ## Steps
@@ -57,6 +67,7 @@ About 500 credits per episode. Free-tier voices have no commercial licence: say 
 Before spending ElevenLabs credits, build the whole Short with the free macOS voice (`say -v Lekha`; brain pitched down)
 via the episode's `draft_voice.py`, which also writes word timings. Only after the user approves that video, generate the
 real voices, rebuild timing and re-render (new timings mean new frames).
+If the user says to go straight to ElevenLabs for an episode, do that; it is for that episode only.
 
 ## Speed
 EEVEE already renders on the Mac GPU (Metal). Use `taa_render_samples = 12` (looks the same as 24, about 38% faster).
@@ -66,6 +77,8 @@ EEVEE already renders on the Mac GPU (Metal). Use `taa_render_samples = 12` (loo
   sleeve shoulder → elbow (outside the body) → cuff → hand. Finger stubs stuck on a phone were rejected twice. Copy the
   `s_phone` block and crop-zoom a still to check it.
 - Everything inside the frame: visible width = shot height × 9/16. Check `?`, bells, raised hands and boards.
+- Props must agree with the words: if she says "chhe baje", every clock from then on shows 6.
+- 3D text on a screen: set `o.visible_shadow = False`, or a faint second copy appears behind it.
 - No text that repeats the captions. Allowed: a number, a source name.
 - Mouths open and close on word timings; no lip-sync to sounds. Say so if asked.
 
