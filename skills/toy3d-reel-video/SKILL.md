@@ -87,3 +87,8 @@ EEVEE already renders on the Mac GPU (Metal). Use `taa_render_samples = 12` (loo
 character frame with room above. The title is one full, plain question that states the problem, the same words as the
 YouTube title ("Bina phone baje vibration kyun mehsoos hoti hai?"). Short punchy hooks ("Ya dimaag ne?") were rejected
 as unclear. Show the cover for approval.
+- Two hands on a handlebar (ep 033, `s_grip`): shoot the vehicle from the front so its shield hides the legs; one sleeve per
+  arm to the grip, palm on top of the bar, four finger tubes curling down the front, thumb under.
+- Scenes with many multi-part props (30+ scooters) take about 100 s to build before the first still, so batch all still
+  times into one run.
+- `--stills` renders at 40%; `STILL_PCT=100` (ep 033's render3d.py) gives full-size frames for cropping hands.

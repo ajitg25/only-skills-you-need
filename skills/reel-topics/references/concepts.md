@@ -21,7 +21,7 @@ Pillars: R = relatable behaviour, E = famous experiment, S = relationships & soc
 | Ben Franklin effect | Jisse madad maango, wo aapko zyada pasand karta hai | S | Jecker & Landy 1969 | used: 011 |
 | Peak–end rule | Trip ka sirf ek pal aur end kyun yaad rehta hai? | R | Kahneman et al. 1993 | |
 | Cocktail party effect | Shor mein bhi apna naam turant sun lete ho | R | Cherry 1953 | |
-| Frequency illusion | Naya phone liya, ab har jagah wahi dikhta hai | R | Zwicky 2006 term ("Baader-Meinhof") | |
+| Frequency illusion | Naya phone liya, ab har jagah wahi dikhta hai | R | Zwicky 2005 term ("Baader-Meinhof") | used: 033 |
 | Doorway effect | Kamre mein aate hi bhool gaye kyun aaye the? | R | Radvansky et al. 2011 | used: 005 (research mixed: McFadyen et al. 2021; hedge) |
 | Social comparison | Instagram dekh ke apni life boring kyun lagti hai? | S | Festinger 1954 | used: 013 |
 | Anchoring | Pehla price hi dimaag mein kyun atak jaata hai? | R | Tversky & Kahneman 1974 | |
