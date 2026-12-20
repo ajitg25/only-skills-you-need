@@ -54,6 +54,8 @@ About 500 credits per episode. Free-tier voices have no commercial licence: say 
 1. Duplicate preflight (reel-pipeline), then voice as above, only after the script is approved.
 2. Edit `render3d.py`: sets (new places and palette per episode), `SHOTS`, `pose()` per line, props. Delete `brief`,
    line numbers and words left over from 031; `word(i, "...")` and `sfx.json` `at` entries raise if the word is absent.
+   No whole-body bounce while talking (user rejected it on ep 033 as weird jumping): feet stay planted, a talking
+   character only nods the head about 2° and flaps the mouth. Older render3d.py files still have `bounce`; remove it.
 3. Stills, one per line near its end, and every held prop:
    `blender -b --factory-startup --python render3d.py -- --stills 0.7,2.9` then `$PY sheet3d.py` → `check/stills3d.jpg`.
 4. **Gate:** user approves the stills sheet before the long render.
