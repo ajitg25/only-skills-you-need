@@ -33,7 +33,7 @@ Look at `~/Documents/Github/insta-video/episodes/` and `episodes/TOPICS.md`, the
 | user named or approved a topic, no `script.json` for it | **reel-script** |
 | `episodes/NNN-*/script.json` exists and the user approved it | **storybook-reel-video** |
 | `final_mix.mp4` exists, no `cover.jpg` | **storybook-reel-video** step 10 (cover) |
-| `final_mix.mp4` + `cover.jpg` exist, no `instagram.md`/`youtube.md` | **reel-post-copy** |
+| `final_mix.mp4` + `cover.jpg` exist, no `instagram.md`/`youtube.md`/`x.md` | **reel-post-copy** |
 | all of the above exist | report it; offer fixes or the next topic |
 
 ## Orchestrator rules when a subagent produces the episode
@@ -59,4 +59,4 @@ A subagent may not have AskUserQuestion: it must stop at the gate and hand back 
 Dispatch one agent with: the episode folder path, "follow skills/storybook-reel-video/SKILL.md exactly", the approved script.json, and the instruction to return the final_mix.mp4 path, the stills sheet path and any open issues. Review its sheet yourself before telling the user it is done.
 
 ## Done means
-`cover.jpg` approved and saved in the episode folder, `final_mix.mp4` plays, ≈ −14 LUFS, no frozen stretches, captions match the voice on the contact sheet, README has credits + caption, `instagram.md` + `youtube.md` written (reel-post-copy), TOPICS.md updated. Then tell the user the path and open it.
+`cover.jpg` approved and saved in the episode folder, `final_mix.mp4` plays, ≈ −14 LUFS, no frozen stretches, captions match the voice on the contact sheet, README has credits + caption, `instagram.md` + `youtube.md` + `x.md` written (reel-post-copy), TOPICS.md updated. Then tell the user the path and open it.

@@ -36,7 +36,7 @@ reuse it, do not re-research the process, the kit, or past topics.
 **0a. **Duplicate preflight (EVERY episode, EVERY time, even when the user names the topic or it is already in the queue):** before writing any script or spending credits, run `ls episodes/` and grep all `episodes/*/brief.md`, `script.json` and `TOPICS.md` for the concept name, its synonyms and the title words (e.g. 'sunk cost', 'Ben Franklin'), and check `concepts.md` for `used:`. Any hit, in any earlier episode and whatever its status, means it is already done: do not make it. Stop, tell the user which episode has it, and propose a replacement. Print the check (command and result) in your reply so the user can see it ran.**
 
 **0. Where are we.** Read `TOPICS.md` and list `episodes/`. Resume any half-finished episode first (script but no
-`final_mix.mp4`, or video but no `instagram.md`/`youtube.md`). Then AskUserQuestion, header "Next reel":
+`final_mix.mp4`, or video but no `instagram.md`/`youtube.md`/`x.md`). Then AskUserQuestion, header "Next reel":
 - if an `approved (queue N)` topic exists: options "Make queued #NNN <title> (Recommended)", "Suggest 5 new topics", "Stop".
 - else: options "Suggest 5 new topics (Recommended)", "I have a topic", "Stop".
 
@@ -92,7 +92,7 @@ skip frames where a floating icon is cut by the picture edge). Then AskUserQuest
 3 candidate titles. After any re-render of the video, rebuild the candidates from the new frames. Save only the approved one
 as `episodes/NNN-*/cover.jpg`.
 
-**4. Post copy (reel-post-copy).** Write `instagram.md` + `youtube.md`. Update TOPICS.md (`rendered <date>, ready to post`),
+**4. Post copy (reel-post-copy).** Write `instagram.md` + `youtube.md` + `x.md` (X must read like a normal human, never AI; rules in reel-post-copy). The Drive sync waits for all three. Update TOPICS.md (`rendered <date>, ready to post`),
 mark the concept `used: NNN` in concepts.md, `open` the video.
 
 **5. Wrap-up.** Report: video path, checks, any known small issues, credits spent. Then AskUserQuestion, header "Done":
