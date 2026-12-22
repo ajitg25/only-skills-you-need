@@ -27,6 +27,7 @@ Pillars: R = relatable behaviour, E = famous experiment, S = relationships & soc
 | Anchoring | Pehla price hi dimaag mein kyun atak jaata hai? | R | Tversky & Kahneman 1974 | |
 | Halo effect | Smart dikhne wale ko hum sab mein achha maan lete hain | S | Thorndike 1920; Nisbett & Wilson 1977 | used: 028 (effect is a tendency; hedge) |
 | IKEA effect | Khud banaya cheez zyada pyaari kyun lagti hai? | R | Norton, Mochon & Ariely 2012 | |
+| Endowment effect | Apni purani cheez ka daam zyada kyun lagta hai? | R | Kahneman, Knetsch & Thaler 1990 (JPE); List 2003 | weaker in experienced traders, say so · used: 034 |
 | Planning fallacy | "Bas do ghante ka kaam hai" kabhi do ghante mein kyun nahi hota? | H | Buehler, Griffin & Ross 1994 | used: 009 |
 | Bedtime procrastination | Neend aa rahi hai phir bhi phone kyun nahi rakhte? | H | Kroese et al. 2014 | "revenge" version is a popular term, not the paper's · used: 016 |
 | Social loafing | Group project mein ek hi banda kaam kyun karta hai? | S | Latané, Williams & Harkins 1979 | |

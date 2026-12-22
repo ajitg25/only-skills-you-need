@@ -84,6 +84,15 @@ EEVEE already renders on the Mac GPU (Metal). Use `taa_render_samples = 12` (loo
 - No text that repeats the captions. Allowed: a number, a source name.
 - Mouths open and close on word timings; no lip-sync to sounds. Say so if asked.
 
+- Brain holding a tool (ep 034, `gavel_at`): the stock open glove leaves the tool floating above the hand. Draw its own
+  arm with a closed glove: palm behind the handle, three fingers and a thumb wrapping it, handle passing through.
+- `assemble_voice.py`: clamp each cut to the take's own length (ep 034's `DUR`), or a last line padded past the file end
+  shifts every later word.
+- The user may skip the free draft at the stills gate and go straight to ElevenLabs.
+
+- A small or short character (the talking brain) sits at caption height in wide shots and the caption covers its face.
+  Stand it on a small dais (0.3-0.45 m, ep 034 `DAIS`) and check stills with captions burned in before handing over.
+
 ## Cover
 `make_cover.py $EP/cover.jpg <frame> "line 1" "line 2" "" top 330` (empty tag: **no episode number**). Use a brain or
 character frame with room above. The title is one full, plain question that states the problem, the same words as the
