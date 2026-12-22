@@ -23,6 +23,7 @@ that needs no approval first, so the hand-back is short. Use full absolute paths
 | 1 topics | reel-topics | …/skills/reel-topics/SKILL.md (+ references/concepts.md) |
 | 2 script | reel-script | …/skills/reel-script/SKILL.md (+ references/example-episode.md) |
 | 2b script review (required) | reel-script-review | …/skills/reel-script-review/SKILL.md |
+| 2c silent video review (before any voice) | reel-video-review | …/skills/reel-video-review/SKILL.md |
 | 3 video, Toy 3D (default) | toy3d-reel-video | …/skills/toy3d-reel-video/SKILL.md |
 | 3 video, Storybook | storybook-reel-video | …/skills/storybook-reel-video/SKILL.md (+ references/kit-cheatsheet.md) |
 | 4 post copy | reel-post-copy | …/skills/reel-post-copy/SKILL.md (+ references/example-005.md) |
@@ -61,7 +62,7 @@ and sources as text, then AskUserQuestion, header "Script":
 - "Different topic" (back to step 1 or the queue)
 Nothing that costs credits happens before "Approve".
 
-**3. Video (toy3d-reel-video or storybook-reel-video, per the style).** Toy 3D: follow that skill's steps and its stills gate.
+**3. Video (toy3d-reel-video or storybook-reel-video, per the style).** First build the scene and stills and run reel-video-review; generate voice only after the user approves the silent cut. Toy 3D: follow that skill's steps and its stills gate.
 Storybook: run steps 1–10 of the skill without stopping: voice (one take, never retry a
 generation), exact timing, cast, scene, stills rounds (look at every contact sheet yourself and fix framing before the
 render), render chain with the Bash tool's `run_in_background` (wait for the notification; never poll, never use `&`),

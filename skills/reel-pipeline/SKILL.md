@@ -49,7 +49,7 @@ before writing any script or spending credits, run `ls episodes/` and grep all `
 Ask each gate with the AskUserQuestion tool (multiple choice, recommended option first) when it is available; the `reel-producer` agent (`claude --agent reel-producer`) runs this whole flow that way.
 - After reel-topics: show the 5 topics, end the turn. Continue only on the user's pick.
 - After reel-script: show brief.md, end the turn. Continue only on the user's approval (voice spends ElevenLabs credits).
-- After the stills (before the 40-minute render), the user approves the contact sheet of all stills (header "Ep N look").
+- After the stills and **before any voice is generated**, run reel-video-review (silent cut: frames plus captions). The user approves its sheet and silent.mp4 (header "Ep N look"). Only then spend ElevenLabs credits and render. This order overrides a video skill that generates voice first.
 - After the render and checks, storybook-reel-video step 10 makes the cover and asks the user to approve it (title words and frame are theirs to decide).
 - storybook-reel-video otherwise runs to the end without stopping, except for a decision that is genuinely the user's (a new set that changes the look, a paid step).
 - If the user says "no stops" or "go all the way", skip the gates but still pick the recommended topic and say which one you picked.
