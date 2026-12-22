@@ -9,6 +9,7 @@ One dated line per real signal. Newest last. Only real verdicts and real analyti
   a new charger joke with nothing resolved. Wanted: a proper ending, even if longer (longer approved for this episode).
 - 2026-12-22, ep 034: chose the ending where time passes and keeping the phone costs something (price falls, both end in
   the drawer) over two punchline endings.
+- 2026-12-22, ep 034 final: "five thousand" was heard 5 times and the user asked if that made sense; two reviews had passed it. Count every repeated number or phrase across the whole script; keep only the mentions that set up or pay off something.
 
 ## Post analytics
 None recorded yet. When the user shares them, log: episode, platform, stayed/swiped, average watched, likes, sends, comments.
