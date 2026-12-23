@@ -1,10 +1,10 @@
 ---
-name: shorts-converted
-description: Use when a finished landscape or square video must become a vertical 9:16 YouTube Short, Instagram Reel or TikTok without re-editing it, with a title above and a link or call to action below. Triggers include "/shorts-converted <video link>", "convert this video to shorts", "make a shorts version", "same video in vertical".
+name: shorts-converter
+description: Use when a finished landscape or square video must become a vertical 9:16 YouTube Short, Instagram Reel or TikTok without re-editing it, with a title above and a link or call to action below. Triggers include "/shorts-converter <video link>", "convert this video to shorts", "make a shorts version", "same video in vertical".
 argument-hint: <video link or file path>
 ---
 
-# Shorts Converted
+# Shorts Converter
 
 The video itself stays as it is: same cuts, speed, captions and sound, scaled to fit the frame. Only the space above and below is designed, and **the user chooses what goes there**.
 
