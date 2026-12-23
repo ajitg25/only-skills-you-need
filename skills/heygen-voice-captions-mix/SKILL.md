@@ -28,7 +28,7 @@ Synthesize each scene's spoken line individually via HeyGen Starfish (`heygen-tt
 
 ## 2. Synchronized Word-Highlighted Captions
 
-Run [scripts/group-captions.mjs](./scripts/group-captions.mjs) (passing scene offsets) to merge per-scene `.words.json` files into `3–4` word phrase groups without 1-word orphans:
+Run [scripts/group-captions.js](./scripts/group-captions.js) (passing scene offsets) to merge per-scene `.words.json` files into `3–4` word phrase groups without 1-word orphans:
 
 - Breaks cleanly at sentence punctuation (`.,:?!—`) or pauses `>= 0.25 s`, while peeking ahead so trailing punctuation stays attached to its phrase.
 - Clamps consecutive group overlaps (`groups[i].end = groups[i+1].start`) so only one caption group is ever visible at once.

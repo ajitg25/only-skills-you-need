@@ -3,7 +3,7 @@
 // (3-4 words per group, punctuation/pause-aware, avoids 1-word orphans).
 //
 // Usage:
-//   node group-captions.mjs --dir assets/voice --offsets "s01=1.15,s02=7.95,..." --out caption_groups.json
+//   node group-captions.js --dir assets/voice --offsets "s01=1.15,s02=7.95,..." --out caption_groups.json
 
 import { readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
@@ -19,7 +19,7 @@ const offsetsRaw = getArg("--offsets", "");
 const outPath = getArg("--out", "caption_groups.json");
 
 if (!offsetsRaw) {
-  console.error('Usage: node group-captions.mjs --dir assets/voice --offsets "s01=1.15,s02=7.95" --out caption_groups.json');
+  console.error('Usage: node group-captions.js --dir assets/voice --offsets "s01=1.15,s02=7.95" --out caption_groups.json');
   process.exit(1);
 }
 

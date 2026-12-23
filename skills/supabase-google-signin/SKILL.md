@@ -43,6 +43,3 @@ Also "origin not allowed" / 400 in the popup means the site origin is missing fr
 - Users never see the Supabase project ref or the internal user UUID in the UI. The ref is only visible in network calls and is not a secret (publishable key + RLS protect data).
 - Google-only login sends no Supabase emails. If email login is added later, set custom SMTP so mail does not come from Supabase's default sender.
 - Fill Google Auth Platform -> Branding (app name, logo, privacy/terms links); Google may need to review it.
-
-## Reference implementation
-`x-creator` repo: `src/lib/googleIdentity.ts`, `src/components/GoogleSignInDialog.tsx`, wiring in `src/App.tsx` and `vite.config.ts`.

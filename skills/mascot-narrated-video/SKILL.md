@@ -18,7 +18,7 @@ description: >-
 
 ## 2. Voiceover
 
-- Generate one take for the whole script (`generations_count: 1`), never retry a generation (it charges twice). Spell brand names for speech ("thita dot A I"), write "AI" as "A I".
+- Generate one take for the whole script (`generations_count: 1`), never retry a generation (it charges twice). Spell brand names for speech ("acme dot A I"), write "AI" as "A I".
 - Poll the run status, then download the audio from the returned signed `content_url` with `curl` (it expires). The status call also returns per-word `start`/`end` times: use them for the bubble phrases and scene timings.
 
 ## 3. Lip sync from loudness

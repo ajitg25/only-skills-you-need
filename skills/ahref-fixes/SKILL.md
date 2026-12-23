@@ -108,7 +108,7 @@ In Ahrefs Site Audit, **Scheme** (`http + https` vs `https`) and **Target mode**
 
 ### New Project Setup
 - Set **Scheme** → **`https`**
-- Set **Target mode** → **`Domain`** (not `Subdomains`) with canonical host (add trailing `/` if Ahrefs requires it, e.g. `xcreators.pages.dev/` or `www.example.com/`), or use **Import from Google Search Console**.
+- Set **Target mode** → **`Domain`** (not `Subdomains`) with canonical host (add trailing `/` if Ahrefs requires it, e.g. `my-site.pages.dev/` or `www.example.com/`), or use **Import from Google Search Console**.
 - Under **URL sources**, keep **Website** and **Auto-detected sitemaps** checked.
 
 ### Existing Project (Clear `www.`, `http://`, or Apex Redirect Noise)
