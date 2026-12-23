@@ -69,4 +69,8 @@ Submit as a draft before publishing when possible.
 
 ## Before handing it back
 
-Re-read the draft against the "Never write these" list and fix every hit. Then list for him: placeholders still to fill, any fact you were unsure of, and one line on which publication fits. Remind him that publications screening for AI text want his own words, so he should read it through and change anything that doesn't sound like him.
+1. Load the `humanizer` skill and run its "How to edit" steps on the full draft, title and subtitle included. If he gave a writing sample or rough notes, use them as the voice sample. For a review-only request, list the passages to change and leave the draft alone.
+2. Where the two skills differ, this one wins: no em dashes at all, and no fact he didn't give you. Keep every **[Add: ...]** placeholder.
+3. Re-read the result against the "Never write these" list and fix every hit.
+
+Hand back the finished draft, then list for him: placeholders still to fill, any fact you were unsure of, and one line on which publication fits. Remind him that publications screening for AI text want his own words, so he should read it through and change anything that doesn't sound like him.

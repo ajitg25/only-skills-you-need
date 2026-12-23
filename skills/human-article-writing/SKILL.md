@@ -21,3 +21,4 @@ description: >-
 1. Reread once and swap every hard word for a plain one (utilise -> use, implement -> build, latency -> delay).
 2. Cut any sentence a non-engineer would have to reread.
 3. Keep titles short and concrete; end LinkedIn posts with one real question.
+4. Load the `humanizer` skill and run its "How to edit" steps on the full draft. Where the two differ, the rules above win: add no fact the author didn't give, keep every `[bracket]`, and keep the closing LinkedIn question.
