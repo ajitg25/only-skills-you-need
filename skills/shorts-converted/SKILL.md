@@ -26,6 +26,7 @@ Skip any question the user's message already answers. If they said "you choose" 
 1. **Top:** 3 options, each a name plus a one-liner, e.g. `Gitropolis / Your GitHub year as a tower in the snow`. Vary the angle: what it is, a hook or question, the result.
 2. **Bottom:** the website, the @handle, a call to action such as "Follow for part 2", or nothing.
 3. **Look:** 2 or 3 themes that suit the frames.
+4. **YouTube text:** "Do you need a title and description to post this on YouTube?" Yes (Recommended) or No. If the user said "you choose", treat it as yes.
 
 Keep the name under about 14 characters and the one-liner under about 42. The script shrinks longer text to fit, so it gets harder to read on a phone.
 
@@ -58,4 +59,16 @@ The script keeps text inside the margins and leaves the bottom 400 px clear, bec
 - Over 3 minutes, YouTube does not treat it as a Short. Tell the user and ask before trimming.
 - "Already vertical" means there is nothing to convert. Say so.
 
-Give the full path, open its folder, and write a title (under 100 characters) and a description with the link and any music credit. Mention that links in Shorts descriptions usually are not clickable, and that you checked frames but cannot hear the sound. Do not upload or post it.
+Give the full path and open its folder. Say that you checked frames but cannot hear the sound. Do not upload or post it.
+
+## 5. YouTube text, if the user said yes
+
+Print it in the reply itself, in the terminal, not only in a file. Use one code block each so it can be copied as it is:
+
+- **Title:** under 100 characters, the main words first, ending in `#shorts`.
+- **Description:** one or two plain lines on what the video shows, then the link with `https://`, any music or asset credit, and 3 hashtags at most.
+- **Tags:** 8 to 12, separated by commas.
+
+Use only facts, links and credits found in step 1 or given by the user. After the blocks, add one line: links in Shorts descriptions usually are not clickable, so the link should also be on the channel profile.
+
+If the user said no, leave this out and do not offer it again.
