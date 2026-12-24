@@ -1,11 +1,11 @@
 // Checks that two versions of a site answer the same way. Only sends GET requests.
-// Usage: node compare.mjs <old-url> <new-url> <path> [path...]
+// Usage: node compare.js <old-url> <new-url> <path> [path...]
 // Exit code 1 if any path really differs.
 import { createHash } from "node:crypto";
 
 const [oldBase, newBase, ...paths] = process.argv.slice(2);
 if (!paths.length) {
-  console.error("Usage: node compare.mjs <old-url> <new-url> <path> [path...]");
+  console.error("Usage: node compare.js <old-url> <new-url> <path> [path...]");
   process.exit(2);
 }
 

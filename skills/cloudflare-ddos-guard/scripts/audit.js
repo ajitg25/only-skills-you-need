@@ -1,5 +1,5 @@
 // Shows which requests run server code on a Cloudflare Pages project.
-// Usage: node audit.mjs <project-dir> <build-output-dir>   (read-only; build the project first)
+// Usage: node audit.js <project-dir> <build-output-dir>   (read-only; build the project first)
 import { spawnSync } from "node:child_process";
 import { existsSync, mkdtempSync, readFileSync, readdirSync, rmSync } from "node:fs";
 import { tmpdir } from "node:os";
@@ -7,7 +7,7 @@ import { join, relative, resolve, sep } from "node:path";
 
 const [project, output] = process.argv.slice(2).map((p) => resolve(p));
 if (!project || !output || !existsSync(output)) {
-  console.error("Usage: node audit.mjs <project-dir> <build-output-dir>  (build the project first)");
+  console.error("Usage: node audit.js <project-dir> <build-output-dir>  (build the project first)");
   process.exit(2);
 }
 

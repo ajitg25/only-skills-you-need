@@ -32,7 +32,7 @@ Limits and prices change: check them in the Cloudflare docs (add `/index.md` to 
 Build the project, then run (in this skill's folder):
 
 ```bash
-node scripts/audit.mjs <project-dir> <build-output-dir>
+node scripts/audit.js <project-dir> <build-output-dir>
 ```
 
 It prints the routing in force and how many static files run server code. Never judge this from the folder layout: a single dynamic file such as `functions/[handle]/page.js` makes Cloudflare's generated routing cover `/*`, the whole site. A `_worker.js` build (for example OpenNext) with no `_routes.json` does the same.
@@ -69,7 +69,7 @@ Cover each function path with and without the trailing slash. Exclude only files
 Run the project's own tests and build, run the audit again, then compare old and new:
 
 ```bash
-node scripts/compare.mjs <old-url> <new-url> / /about /api/thing /a/profile /unknown /assets/app.js
+node scripts/compare.js <old-url> <new-url> / /about /api/thing /a/profile /unknown /assets/app.js
 ```
 
 - Use **one build, copied twice**, with and without the new `_routes.json`. Two separate builds differ anyway: Next.js puts a new build ID in every page.
