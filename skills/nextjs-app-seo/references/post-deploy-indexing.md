@@ -17,7 +17,7 @@ Use **Import from Google Search Console** (copies verification and sitemaps), th
 ## Structured Data Validation
 
 - [Rich Results Test](https://search.google.com/test/rich-results) lists only types eligible for rich results. `WebSite` and `Organization` not appearing is expected; check all types at [validator.schema.org](https://validator.schema.org).
-- FAQ rich results are limited to authoritative government and health sites; FAQ content still helps comprehension.
+- Google stopped showing FAQ rich results in May 2026 ([notice](https://searchengineland.com/google-to-no-longer-support-faq-rich-results-476957)). Visible FAQ text can still help readers.
 - "Missing aggregateRating (optional)" is safe to leave unless real reviews exist.
 
 ## Timelines (typical for a new domain, not guaranteed)

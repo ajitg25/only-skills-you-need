@@ -7,7 +7,10 @@ description: >-
   before crawling to achieve a 100 Health Score, 100 AI Discoverability Score,
   and zero avoidable warnings (redirects, canonicals, sitemap, title/description
   lengths, Open Graph completeness, Schema.org validation, SSR speed, Ahrefs
-  project scope/exclusions, and Web Analytics installation).
+  project scope/exclusions, and Web Analytics installation). Also use when pages
+  are not indexed ("URL is unknown to Google", sitemap pending), when pages
+  disappear after data updates, when asked to be "on top of SEO", or for GEO,
+  AEO and getting found by ChatGPT, Claude or Perplexity.
 ---
 
 # Ahrefs Site Audit Fixes & Pre-Flight 100-Score Checklist
@@ -81,7 +84,8 @@ Run mentally or via validator against strict **Schema.org** rules (not just Goog
    - Individual posts (`/blog/[slug]`): emit `BlogPosting` (or `Article`) JSON-LD with `headline`, `description`, `url`, `datePublished` & `dateModified` (ISO 8601), `image`, `author`, and `publisher`, plus visible `<time dateTime="...">` elements.
    - Keep blog index pages (`/blog`) typed as `Blog` (not `Article`).
 4. **Never invent fake `aggregateRating` or `Review` blocks** just to clear optional Rich Result hints.
-5. **Safe serialization:** Escape `<` (`JSON.stringify(data).replace(/</g, "\\u003c")`) inside `<script type="application/ld+json">`.
+5. **`JobPosting` only on a page about one job.** Google does not allow it on lists of jobs, and expired jobs must lose the markup or the page ([rules](https://developers.google.com/search/docs/appearance/structured-data/job-posting)).
+6. **Safe serialization:** Escape `<` (`JSON.stringify(data).replace(/</g, "\\u003c")`) inside `<script type="application/ld+json">`.
 
 ---
 
@@ -130,14 +134,20 @@ Then trigger **New crawl**.
 
 ## 9. Pre-Audit Verification Commands
 
-Run these checks against a production build or live URL before running Ahrefs Site Audit:
+Run these checks against a production build or live URL before running Ahrefs Site Audit.
+
+**Static build (Astro, Vite, Next export):** the bundled script checks every page at once. Give it the live sitemap too, and it lists addresses the new build would delete. Fix every `FIX` line and judge each `LOOK` line.
+
+```bash
+node ~/.claude/skills/ahref-fixes/scripts/audit-build.mjs dist https://example.com/sitemap.xml
+```
+
+**Any live site:**
 
 ```bash
 # 1. Verify sitemap URLs and canonical routes all return 200 OK (no 301/308/404)
-curl -s https://example.com/sitemap.xml | grep -oE '<loc>[^<]+</loc>' | sed 's/<[^>]*>//g' | while read -r u; do
-  code=$(curl -s -o /dev/null -w "%{http_code}" "$u")
-  echo "$code $u"
-done
+curl -s https://example.com/sitemap.xml | grep -oE '<loc>[^<]+</loc>' | sed 's/<[^>]*>//g' \
+  | xargs -P 12 -I{} curl -s -m 20 -o /dev/null -w '%{http_code} {}\n' {} | sort | grep -v '^200' || echo "all 200"
 
 # 2. Audit title length (target <= 65), description length (120-155), canonical, and OG tags
 curl -s https://example.com/ | node -e '
@@ -152,3 +162,45 @@ const ld = [...h.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/scr
 console.log({ titleLen: t.length, title: t, descLen: d.length, canonical: c, og, jsonLd: ld });
 '
 ```
+
+---
+
+## 10. Found, Indexed and Stable (a 100 score does not cover this)
+
+A site can pass every check above while Google has never read most of it. Check these too, and report them first when they fail.
+
+| Check | How | If it fails |
+| --- | --- | --- |
+| Are pages indexed? | Search Console URL Inspection, or a connected tool that reads it, on the home page plus one page of each type | "URL is unknown to Google" on everything but the home page is a discovery problem. Rewriting titles will not fix it |
+| Was the sitemap read? | Search Console → Sitemaps: is there a last-read date? | Still pending after a few days: the owner removes it, submits it again, and requests indexing for about 10 key pages |
+| Do addresses survive a data update? | `audit-build.mjs` with the live sitemap, or compare today's sitemap with last week's | See "Pages built from changing data" below |
+| Are the sitemap dates true? | Do all pages share one `lastmod`? | Use the day the content changed, or leave `lastmod` out. Google [ignores dates it cannot trust](https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap), and always ignores `priority` and `changefreq` |
+| Will the text still be true next month? | Search for "this year", "so far" and hard-coded years, above all in December | Name the year instead |
+
+**Pages built from changing data** (jobs, listings, products, stock):
+- Keep a committed record of every published page: path, first date, last changed date, and a hash of its content. Hash the data, not the HTML, and sort lists first, so a new order or a new view count is not a change.
+- Use a higher limit to create a page than to keep it (for example 5 items to start, 1 to stay). One limit for both makes pages appear and vanish as counts move around it.
+- When an entity runs out of items, keep its page with the facts that are still true and links to similar pages. Return 404 only when nothing useful is left.
+- Prove the dates work: regenerate from unchanged data and confirm that no page gets a new date.
+
+**Bing:** send changed pages with [IndexNow](https://www.indexnow.org/documentation) after the deploy is live. It needs a public key file on the site. Google does not use it.
+
+**Domain:** if the site is on a shared address such as `*.pages.dev` or `*.vercel.app`, tell the owner that moving to their own domain is easiest before many pages are indexed.
+
+---
+
+## 11. Growth and AI Search Tips (SEO, GEO, AEO): What Holds Up
+
+Use this when the user shares a "how I grew organic traffic" post or asks about ChatGPT, Claude or Perplexity traffic. Compare each tip with the site as it is today, and say which are done, which are worth doing and which to skip.
+
+| Tip | Do this |
+| --- | --- |
+| Many pages, one per search | Yes, when each page has its own real content. Skip near-empty pages made from a template |
+| Many languages | Only after the first language is indexed, with proof of demand and a fluent check. Link the versions with `hreflang` |
+| FAQ sections | Yes, as visible text answering real questions, ideally counted from the site's own data with links to the pages it names. Do not promise FAQ results in Google: they [ended in May 2026](https://searchengineland.com/google-to-no-longer-support-faq-rich-results-476957) |
+| `llms.txt` | Optional. [Google Search ignores it](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide). Never sell it as a fix |
+| Easy for AI to read | Content in the HTML without JavaScript, and AI crawlers not blocked. Test with their user agents: `curl -A "GPTBot/1.2"`, `ClaudeBot/1.0`, `PerplexityBot/1.0`, `OAI-SearchBot/1.0` |
+| Stop changing the copy | Keep addresses, titles and h1s steady. Daily numbers belong in the body and the description |
+| Get mentioned elsewhere | Often the biggest gap on a new site, and only the owner can do it. Suggest places and draft text. Never post for them without a yes |
+
+A post's numbers are one site's story. Do not repeat them as an expected result.
