@@ -1,6 +1,6 @@
 # Video plan
 
-Read this when `launch-kit` has to make a new video. Fill in `<project>/launch-video/BRIEF.md` (template at the end) before writing storylines. The brief decides what the film says and when. The `hyperframes` skill decides how it looks, moves and sounds; where its beat table differs from the one here, use this one.
+Read this when `launch-kit` has to make a new video. Fill in `<project>/launch-video/BRIEF.md` (template at the end) before writing storylines. The two 7-second films use section 1, the first click and the claims; the rest is for the story film. The brief decides what the film says and when. The `hyperframes` skill decides how it looks, moves and sounds; where its beat table differs from the one here, use this one.
 
 ## 1. One problem, one promise, one action
 
@@ -49,7 +49,16 @@ Take only the moment from a call. The customer's name, words, data and recording
 | 20–25 s | Proof | The strongest visual from section 3 |
 | 25–30 s | Reason to try | Why now (free, no sign-in, what they get), then the last frame, held at least 2 s |
 
-For another length keep the order and scale the times. The three storylines differ in their world, device and form; all three keep this order.
+For another length keep the order and scale the times. All three storylines keep this order, and each one uses a different form:
+
+| Form | What you see | Fits |
+|---|---|---|
+| One job | A laptop or phone opens and one real job runs from start to finish in one unbroken shot. Hardly any words | a product you can watch working |
+| Question, answer | One object stays in the middle. A worry appears ("Too big?"), the product fixes it, the object changes. The pairs fill 3–20 s | one thing that gets better in 3 to 5 true ways |
+| Mascot | The logo as a small character: it suffers the old way, then watches the product work | a logo with a simple shape |
+| Confession | First person. Opens on something slightly embarrassing people do without the product, and the end leads back to the start | a film made for Reels or Shorts first |
+
+One example runs through the whole film: the same person, file or order from the first shot to the last.
 
 ## 5. The last frame is the first click
 
@@ -63,6 +72,16 @@ When they don't match, use the first that works:
 2. Rewrite the line to name what the site does offer first.
 
 The site itself stays as it is. If a change there would help, suggest it in the report.
+
+## 6. Checks before you hand it over
+
+1. **Only yours.** Would this beat work just as well for another product? Then change it until it only fits this one.
+2. **Small.** Shrink the check sheet until each frame is 400 px wide. Every word can be read, and you can tell what changed.
+3. **One line at a time.** A line has gone before the next one starts, and stays at least 1.2 s.
+4. **A stranger.** After one watch, what would someone say the product does? If that is wrong or vague, the film is not done.
+5. **Weakest three.** Find the three weakest seconds and fix them.
+
+The forms and checks are adapted from the ideas in [RinX's film prompts](https://0xrinx.in/prompts/).
 
 ## BRIEF.md
 

@@ -4,7 +4,8 @@ This skill is vendored from [atharvamhaske/viral-hook-launch](https://github.com
 
 - **Commit:** `4c0f911eece3c30f50e7cc319107abd6c1c968b6` (2026-12-27)
 - **License:** MIT (see [`../LICENSE`](../LICENSE), Copyright (c) 2026 Atharva Mhaske)
-- **Included files, unchanged:**
+- **Changed here:** only the `description` in `SKILL.md`, which now sends an open "make a launch video" to `launch-kit`
+- **Included files:**
   - `SKILL.md` and `film/` — upstream `skills/viral-hook-launch`
   - `LICENSE` — upstream MIT license
 - **Left out:** the upstream `README.md` and `examples/` (sample films and logos, which the MIT license does not cover)
