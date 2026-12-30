@@ -1,7 +1,9 @@
+import { Analytics } from '@vercel/analytics/next';
 import type { Metadata, Viewport } from 'next';
 import { Archivo, JetBrains_Mono } from 'next/font/google';
 import Link from 'next/link';
 import type { ReactNode } from 'react';
+import { VisitCount } from '@/components/VisitCount';
 import { REPO_URL, SITE_URL } from '@/lib/skills';
 import './globals.css';
 
@@ -24,7 +26,9 @@ export default function RootLayout({ children }: { children: ReactNode }) {
         <main id="main">{children}</main>
         <footer className="site-footer wrap">
           <p>Made by <a href="https://www.ajitgupta.online">Ajit Gupta</a>. Skills from other authors are credited on their pages.</p>
+          <VisitCount />
         </footer>
+        <Analytics />
       </body>
     </html>
   );

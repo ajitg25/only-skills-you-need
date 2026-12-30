@@ -26,6 +26,9 @@ h1, h2 { font-stretch: 122%; font-weight: 800; letter-spacing: -.035em; line-hei
 .brand { font-weight: 750; font-stretch: 112%; }
 .site-footer { margin-top: 6rem; padding-block: 2rem; border-top: 1px solid var(--line); color: var(--soft); font-size: .9375rem; }
 
+.site-footer { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 1rem 2rem; }
+.visits strong { color: var(--ink); font-size: 1.75rem; font-stretch: 122%; font-weight: 800; font-variant-numeric: tabular-nums; }
+
 .hero { display: grid; grid-template-columns: minmax(0, 1.02fr) minmax(0, 1fr); gap: 1rem; align-items: center; min-height: min(50rem, calc(100svh - 4.5rem)); }
 .hero-copy { position: relative; z-index: 1; padding-block: 1.5rem 2.5rem; }
 .hero h1 { font-size: clamp(2.9rem, 5.9vw, 5.6rem); }
