@@ -4,6 +4,8 @@ import matter from 'gray-matter';
 import { CATALOG, HIDDEN, type Credit } from './catalog';
 
 export const SITE_URL = 'https://skills.ajitgupta.online';
+export const X_HANDLE = '@unfiltered_ajit';
+export const X_URL = 'https://x.com/unfiltered_ajit';
 export const REPO = 'ajitg25/only-skills-you-need';
 export const REPO_URL = `https://github.com/${REPO}`;
 

@@ -3,8 +3,9 @@ import type { Metadata, Viewport } from 'next';
 import { Archivo, JetBrains_Mono } from 'next/font/google';
 import Link from 'next/link';
 import type { ReactNode } from 'react';
-import { VisitCount } from '@/components/VisitCount';
-import { REPO_URL, SITE_URL } from '@/lib/skills';
+import { Footer } from '@/components/Footer';
+import { XLogo } from '@/components/XLogo';
+import { REPO_URL, SITE_URL, X_HANDLE, X_URL } from '@/lib/skills';
 import './globals.css';
 
 const sans = Archivo({ subsets: ['latin'], axes: ['wdth'], variable: '--sans' });
@@ -21,13 +22,10 @@ export default function RootLayout({ children }: { children: ReactNode }) {
         <a className="skip" href="#main">Skip to content</a>
         <header className="site-header wrap">
           <Link className="brand" href="/">Only Skills You Need</Link>
-          <nav aria-label="Main"><Link href="/#skills">All skills</Link><Link href="/agents">For agents</Link><a href={REPO_URL}>GitHub</a></nav>
+          <nav aria-label="Main"><Link href="/#skills">All skills</Link><Link href="/agents">For agents</Link><a href={REPO_URL}>GitHub</a><a className="nav-x" href={X_URL} aria-label={`${X_HANDLE} on X`}><XLogo /></a></nav>
         </header>
         <main id="main">{children}</main>
-        <footer className="site-footer wrap">
-          <p>Made by <a href="https://www.ajitgupta.online">Ajit Gupta</a>. Skills from other authors are credited on their pages. <Link href="/about">About</Link>, <Link href="/privacy">Privacy</Link></p>
-          <VisitCount />
-        </footer>
+        <Footer />
         <Analytics />
       </body>
     </html>

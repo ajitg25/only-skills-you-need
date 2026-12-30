@@ -1,5 +1,5 @@
 import { CATEGORIES } from './catalog';
-import { installCommand, loadSkills, REPO_URL, resolveSkillLink, SITE_URL, type Skill } from './skills';
+import { installCommand, loadSkills, REPO_URL, resolveSkillLink, SITE_URL, type Skill, X_HANDLE, X_URL } from './skills';
 
 export const FAQ = [
   { q: 'What is an AI agent skill?', a: 'A skill is a folder with a SKILL.md file: step-by-step instructions that an AI agent reads when a task needs them. Some skills also include scripts or reference files.' },
@@ -68,7 +68,7 @@ Some skills are for my own channel, accounts or writing style. They are labelled
 ## Contact
 
 - To report a problem with a skill or suggest a change, [open an issue on GitHub](${REPO_URL}/issues).
-- For anything else, use the [contact page on my website](https://www.ajitgupta.online/contact).
+- For anything else, message me on X at [${X_HANDLE}](${X_URL}) or use the [contact page on my website](https://www.ajitgupta.online/contact).
 `;
 
 const PRIVACY = `# Privacy
@@ -140,6 +140,7 @@ ${FAQ.map(({ q, a }) => `### ${q}\n\n${a}`).join('\n\n')}
 - [Privacy](${SITE_URL}/privacy.md)
 - [Skills index (JSON)](${SITE_URL}/.well-known/agent-skills/index.json)
 - [Source on GitHub](${REPO_URL})
+- [Ajit on X, ${X_HANDLE}](${X_URL})
 `;
 }
 

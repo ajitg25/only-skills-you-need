@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import Markdown from 'react-markdown';
 import { PAGES } from '@/lib/content';
+import { X_HANDLE } from '@/lib/skills';
 
 export function infoMetadata(name: string): Metadata {
   const { title, description } = PAGES[name];
@@ -9,7 +10,7 @@ export function infoMetadata(name: string): Metadata {
     title, description,
     alternates: { canonical: url, types: { 'text/markdown': `${url}.md` } },
     openGraph: { title, description, url, type: 'website', siteName: 'Only Skills You Need', images: ['/opengraph-image'] },
-    twitter: { card: 'summary_large_image', title, description, images: ['/opengraph-image'] },
+    twitter: { card: 'summary_large_image', creator: X_HANDLE, title, description, images: ['/opengraph-image'] },
   };
 }
 

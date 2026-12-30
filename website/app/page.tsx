@@ -7,7 +7,7 @@ import { SkillBrowser } from '@/components/SkillBrowser';
 import { CATEGORIES } from '@/lib/catalog';
 import { FAQ } from '@/lib/content';
 import { homeSchema } from '@/lib/schema';
-import { getSkill, getSteps, installCommand, loadSkills } from '@/lib/skills';
+import { getSkill, getSteps, installCommand, loadSkills, X_HANDLE } from '@/lib/skills';
 
 const title = 'Free skills for AI coding agents | Ajit Gupta';
 const description = 'Install free skills that teach your AI agent to fix SEO, make launch videos, edit writing and more. Each one installs with a single command.';
@@ -17,7 +17,7 @@ export const metadata: Metadata = {
   description,
   alternates: { canonical: '/', types: { 'text/markdown': '/llms.txt' } },
   openGraph: { title, description, url: '/', type: 'website', siteName: 'Only Skills You Need', images: ['/opengraph-image'] },
-  twitter: { card: 'summary_large_image', title, description, images: ['/opengraph-image'] },
+  twitter: { card: 'summary_large_image', creator: X_HANDLE, title, description, images: ['/opengraph-image'] },
 };
 
 const DEMOS = [

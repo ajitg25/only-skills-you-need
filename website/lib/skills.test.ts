@@ -57,3 +57,9 @@ test('relative links point at the file on GitHub', () => {
   expect(resolveSkillLink('a', 'https://example.org/x')).toBe('https://example.org/x');
   expect(resolveSkillLink('a', '#part')).toBe('#part');
 });
+
+test('agents and readers can find the X account', async () => {
+  const { homeMarkdown, PAGES } = await import('./content');
+  expect(homeMarkdown()).toContain('https://x.com/unfiltered_ajit');
+  expect(PAGES.about.markdown).toContain('[@unfiltered_ajit](https://x.com/unfiltered_ajit)');
+});

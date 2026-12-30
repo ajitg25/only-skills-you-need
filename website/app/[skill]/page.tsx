@@ -8,7 +8,7 @@ import { JsonLd } from '@/components/JsonLd';
 import { Sigil } from '@/components/Sigil';
 import { HUES } from '@/lib/colors';
 import { skillSchema } from '@/lib/schema';
-import { getSkill, hasScripts, installCommand, loadSkills, REPO_URL, resolveSkillLink, SITE_URL } from '@/lib/skills';
+import { getSkill, hasScripts, installCommand, loadSkills, REPO_URL, resolveSkillLink, SITE_URL, X_HANDLE } from '@/lib/skills';
 
 type Props = { params: Promise<{ skill: string }> };
 
@@ -28,7 +28,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     description,
     alternates: { canonical: url, types: { 'text/markdown': `${url}.md` } },
     openGraph: { title, description, url, type: 'article', siteName: 'Only Skills You Need', images: ['/opengraph-image'] },
-    twitter: { card: 'summary_large_image', title, description, images: ['/opengraph-image'] },
+    twitter: { card: 'summary_large_image', creator: X_HANDLE, title, description, images: ['/opengraph-image'] },
   };
 }
 
