@@ -3,7 +3,7 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "sync": "node scripts/sync-skills.mjs",
+    "sync": "node scripts/sync-skills.mjs && node scripts/publish-skills.mjs",
     "predev": "npm run sync",
     "dev": "next dev",
     "prebuild": "npm run sync",
@@ -13,14 +13,17 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
+    "@modelcontextprotocol/server": "^2.6.0",
     "@neondatabase/serverless": "^1.2.2",
     "@vercel/analytics": "^2.0.1",
     "gray-matter": "^4.0.3",
+    "mcp-handler": "^2.6.0",
     "next": "^16.5.3",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "react-markdown": "^10.1.0",
-    "remark-gfm": "^4.0.1"
+    "remark-gfm": "^4.0.1",
+    "zod": "^4.6.7"
   },
   "devDependencies": {
     "@types/node": "^26.6.12",

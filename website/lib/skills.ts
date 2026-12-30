@@ -47,7 +47,7 @@ export function getSkill(name: string): Skill | undefined {
 }
 
 export function installCommand(name?: string): string {
-  return `npx skills add ${REPO}${name ? ` --skill ${name}` : ''}`;
+  return `npx skills add ${SITE_URL}${name ? ` --skill ${name}` : ''}`;
 }
 
 export function resolveSkillLink(name: string, href: string): string {
@@ -59,4 +59,11 @@ export function getSteps(body: string): string[] {
   return [...body.replace(/^```[\s\S]*?^```/gm, '').matchAll(/^## (.+)$/gm)].map((match) =>
     match[1].replace(/[`*]/g, '').replace(/^(step )?\d+[.:)]\s*/i, '').trim(),
   );
+}
+
+/** True when the skill comes with scripts, so reading SKILL.md alone is not enough to use it. */
+export function hasScripts(name: string, dir = path.join(process.cwd(), '.skills-src', 'skills')): boolean {
+  return fs
+    .readdirSync(path.join(/*turbopackIgnore: true*/ dir, name), { recursive: true })
+    .some((file) => /\.(m?js|ts|py|sh)$/.test(String(file)));
 }

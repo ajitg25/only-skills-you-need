@@ -22,7 +22,7 @@ h1, h2 { font-stretch: 122%; font-weight: 800; letter-spacing: -.035em; line-hei
 
 .site-header { display: flex; justify-content: space-between; align-items: center; padding-block: 1.1rem; position: relative; z-index: 2; }
 .site-header nav { display: flex; gap: 1.75rem; }
-.site-header a { text-decoration: none; padding-block: .4rem; }
+.site-header a { white-space: nowrap; text-decoration: none; padding-block: .4rem; }
 .brand { font-weight: 750; font-stretch: 112%; }
 .site-footer { margin-top: 6rem; padding-block: 2rem; border-top: 1px solid var(--line); color: var(--soft); font-size: .9375rem; }
 
@@ -120,6 +120,17 @@ h1, h2 { font-stretch: 122%; font-weight: 800; letter-spacing: -.035em; line-hei
 .group li p { margin: .4rem 0 1.25rem; color: var(--soft); font-size: 1rem; line-height: 1.45; }
 .group h4 a::after { content: ''; position: absolute; inset: 0; }
 .group .copy-compact { margin-top: auto; }
+.faq { display: grid; grid-template-columns: 1fr 2fr; gap: 2rem 4rem; padding-top: 6rem; }
+.faq h2 { font-size: clamp(2.3rem, 4vw, 3.5rem); }
+.faq h3 { font-size: 1.1875rem; font-weight: 700; line-height: 1.35; }
+.faq div > div + div { margin-top: 2rem; }
+.faq p { margin-top: .4rem; color: var(--soft); max-width: 46rem; overflow-wrap: anywhere; }
+.faq code { color: var(--ink); font-size: .875em; }
+.or { margin: 1.25rem 0 .6rem; color: var(--soft); }
+.info { padding-top: 2.5rem; max-width: none; }
+.info > * { max-width: 46rem; }
+.info h1 { font-size: clamp(2.4rem, 5vw, 4rem); max-width: 60rem; margin-bottom: 1.75rem; }
+.info h2 { font-size: 1.5rem; margin-top: 2.75rem; line-height: 1.2; }
 .empty { padding-block: 4rem; display: grid; justify-items: start; gap: 1rem; }
 .empty h1 { font-size: 3rem; }
 
@@ -159,7 +170,7 @@ h1, h2 { font-stretch: 122%; font-weight: 800; letter-spacing: -.035em; line-hei
   .hero-copy { padding-bottom: 0; }
   .answers { min-height: 0; }
   .core { width: 100%; margin: 0; height: min(34rem, 104vw); }
-  .load, .grab { grid-template-columns: minmax(0, 1fr); }
+  .load, .grab, .faq { grid-template-columns: minmax(0, 1fr); }
   .load { padding-block: 4rem; }
   .grab h2 { grid-row: auto; }
 }
@@ -170,7 +181,8 @@ h1, h2 { font-stretch: 122%; font-weight: 800; letter-spacing: -.035em; line-hei
   .tries button { flex: none; }
   .wrap { width: calc(100% - 2.5rem); }
   .hero h1 { font-size: clamp(2.5rem, 12.4vw, 3.4rem); }
-  .site-header nav { gap: 1.1rem; }
+  .site-header { flex-wrap: wrap; column-gap: 1.5rem; }
+  .site-header nav { gap: 1.25rem; }
   .trace { padding: 1.25rem; min-height: 38rem; }
   .skill-top { align-items: flex-start; gap: 1rem; flex-direction: column-reverse; }
   .skill dl > div { grid-template-columns: minmax(0, 1fr); }

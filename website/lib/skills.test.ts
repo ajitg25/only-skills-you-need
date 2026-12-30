@@ -46,8 +46,8 @@ test('no skills is an error', () => {
 });
 
 test('install commands', () => {
-  expect(installCommand()).toBe('npx skills add ajitg25/only-skills-you-need');
-  expect(installCommand('humanizer')).toBe('npx skills add ajitg25/only-skills-you-need --skill humanizer');
+  expect(installCommand()).toBe('npx skills add https://skills.ajitgupta.online');
+  expect(installCommand('humanizer')).toBe('npx skills add https://skills.ajitgupta.online --skill humanizer');
 });
 
 test('relative links point at the file on GitHub', () => {

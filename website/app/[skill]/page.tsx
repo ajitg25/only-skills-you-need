@@ -4,9 +4,11 @@ import { notFound } from 'next/navigation';
 import Markdown from 'react-markdown';
 import remarkGfm from 'remark-gfm';
 import { CopyCommand } from '@/components/CopyCommand';
+import { JsonLd } from '@/components/JsonLd';
 import { Sigil } from '@/components/Sigil';
 import { HUES } from '@/lib/colors';
-import { getSkill, installCommand, loadSkills, REPO_URL, resolveSkillLink } from '@/lib/skills';
+import { skillSchema } from '@/lib/schema';
+import { getSkill, hasScripts, installCommand, loadSkills, REPO_URL, resolveSkillLink, SITE_URL } from '@/lib/skills';
 
 type Props = { params: Promise<{ skill: string }> };
 
@@ -19,12 +21,12 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const skill = getSkill((await params).skill);
   if (!skill) return {};
   const title = `${skill.name}: AI agent skill`;
-  const description = `${skill.summary} Install it with one command.`;
+  const description = `${skill.summary} A free skill for Claude Code and other AI agents. Install it with one command.`;
   const url = `/${skill.name}`;
   return {
     title,
     description,
-    alternates: { canonical: url },
+    alternates: { canonical: url, types: { 'text/markdown': `${url}.md` } },
     openGraph: { title, description, url, type: 'article', siteName: 'Only Skills You Need', images: ['/opengraph-image'] },
     twitter: { card: 'summary_large_image', title, description, images: ['/opengraph-image'] },
   };
@@ -35,6 +37,7 @@ export default async function SkillPage({ params }: Props) {
   if (!skill) notFound();
   return (
     <article className="skill wrap" style={{ '--hue': HUES[skill.category] } as React.CSSProperties}>
+      <JsonLd data={skillSchema(skill)} />
       <Link className="back" href="/#skills">All skills</Link>
       <div className="skill-top">
         <div>
@@ -45,6 +48,12 @@ export default async function SkillPage({ params }: Props) {
       </div>
       {skill.personal && <p className="notice">I built this for my own work, so it expects my channel, accounts or writing style. You will need to adapt it.</p>}
       <CopyCommand command={installCommand(skill.name)} label={`Copy install command for ${skill.name}`} />
+      {!hasScripts(skill.name) && (
+        <>
+          <p className="or">Or paste this to your agent to use it without installing:</p>
+          <CopyCommand command={`Read ${SITE_URL}/${skill.name}.md and follow it for this task.`} label={`Copy prompt for ${skill.name}`} />
+        </>
+      )}
 
       <dl>
         <div><dt>When your agent uses it</dt><dd>{skill.description}</dd></div>

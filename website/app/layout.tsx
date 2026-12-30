@@ -21,11 +21,11 @@ export default function RootLayout({ children }: { children: ReactNode }) {
         <a className="skip" href="#main">Skip to content</a>
         <header className="site-header wrap">
           <Link className="brand" href="/">Only Skills You Need</Link>
-          <nav aria-label="Main"><Link href="/#skills">All skills</Link><a href={REPO_URL}>GitHub</a></nav>
+          <nav aria-label="Main"><Link href="/#skills">All skills</Link><Link href="/agents">For agents</Link><a href={REPO_URL}>GitHub</a></nav>
         </header>
         <main id="main">{children}</main>
         <footer className="site-footer wrap">
-          <p>Made by <a href="https://www.ajitgupta.online">Ajit Gupta</a>. Skills from other authors are credited on their pages.</p>
+          <p>Made by <a href="https://www.ajitgupta.online">Ajit Gupta</a>. Skills from other authors are credited on their pages. <Link href="/about">About</Link>, <Link href="/privacy">Privacy</Link></p>
           <VisitCount />
         </footer>
         <Analytics />

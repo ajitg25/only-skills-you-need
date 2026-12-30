@@ -10,16 +10,10 @@ const local = process.env.SKILLS_REPO_DIR;
 
 fs.rmSync(target, { recursive: true, force: true });
 
-if (local) {
-  fs.cpSync(path.join(local, 'skills'), path.join(target, 'skills'), {
-    recursive: true,
-    filter: (src) => !src.split(path.sep).includes('node_modules'),
-  });
-} else {
-  execFileSync(
-    'git',
-    ['clone', '--quiet', '--depth', '1', '--branch', 'main', 'https://github.com/ajitg25/only-skills-you-need.git', target],
-    { stdio: 'inherit' },
-  );
-}
+// Cloning (also from a local checkout) means only committed files are ever published.
+execFileSync(
+  'git',
+  ['clone', '--quiet', '--depth', '1', '--branch', 'main', local ? `file://${path.resolve(local)}` : 'https://github.com/ajitg25/only-skills-you-need.git', target],
+  { stdio: 'inherit' },
+);
 console.log(`Skills copied from ${local ?? 'GitHub main'}`);
