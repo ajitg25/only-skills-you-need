@@ -4,6 +4,8 @@ import { notFound } from 'next/navigation';
 import Markdown from 'react-markdown';
 import remarkGfm from 'remark-gfm';
 import { CopyCommand } from '@/components/CopyCommand';
+import { Sigil } from '@/components/Sigil';
+import { HUES } from '@/lib/colors';
 import { getSkill, installCommand, loadSkills, REPO_URL, resolveSkillLink } from '@/lib/skills';
 
 type Props = { params: Promise<{ skill: string }> };
@@ -32,10 +34,15 @@ export default async function SkillPage({ params }: Props) {
   const skill = getSkill((await params).skill);
   if (!skill) notFound();
   return (
-    <article className="skill">
-      <Link className="back" href="/">All skills</Link>
-      <h1>{skill.name}</h1>
-      <p className="lede">{skill.summary}</p>
+    <article className="skill wrap" style={{ '--hue': HUES[skill.category] } as React.CSSProperties}>
+      <Link className="back" href="/#skills">All skills</Link>
+      <div className="skill-top">
+        <div>
+          <h1>{skill.name}</h1>
+          <p className="lede">{skill.summary}</p>
+        </div>
+        <Sigil name={skill.name} />
+      </div>
       {skill.personal && <p className="notice">I built this for my own work, so it expects my channel, accounts or writing style. You will need to adapt it.</p>}
       <CopyCommand command={installCommand(skill.name)} label={`Copy install command for ${skill.name}`} />
 

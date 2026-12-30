@@ -54,3 +54,9 @@ export function resolveSkillLink(name: string, href: string): string {
   if (href.startsWith('#')) return href;
   return new URL(href, `${REPO_URL}/blob/main/skills/${name}/`).href;
 }
+
+export function getSteps(body: string): string[] {
+  return [...body.replace(/^```[\s\S]*?^```/gm, '').matchAll(/^## (.+)$/gm)].map((match) =>
+    match[1].replace(/[`*]/g, '').replace(/^(step )?\d+[.:)]\s*/i, '').trim(),
+  );
+}

@@ -5,7 +5,7 @@ export const metadata: Metadata = { title: 'Page not found', robots: { index: fa
 
 export default function NotFound() {
   return (
-    <div className="empty">
+    <div className="empty wrap">
       <h1>Page not found</h1>
       <p>This skill may have been renamed or removed. <Link href="/">See all skills</Link></p>
     </div>
