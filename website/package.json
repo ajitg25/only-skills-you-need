@@ -7,7 +7,7 @@
     "predev": "npm run sync",
     "dev": "next dev",
     "prebuild": "npm run sync",
-    "build": "next build && node scripts/check-build.mjs",
+    "build": "vitest run && next build",
     "start": "next start",
     "test": "vitest run",
     "typecheck": "tsc --noEmit"
