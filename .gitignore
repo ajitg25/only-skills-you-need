@@ -1,0 +1,8 @@
+.DS_Store
+node_modules/
+.next/
+.vercel/
+.skills-src/
+.superpowers/
+next-env.d.ts
+*.tsbuildinfo
