@@ -5,6 +5,7 @@ import Markdown from 'react-markdown';
 import remarkGfm from 'remark-gfm';
 import { CopyCommand } from '@/components/CopyCommand';
 import { JsonLd } from '@/components/JsonLd';
+import { ShareSkill } from '@/components/ShareSkill';
 import { Sigil } from '@/components/Sigil';
 import { HUES } from '@/lib/colors';
 import { skillSchema } from '@/lib/schema';
@@ -27,8 +28,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     title,
     description,
     alternates: { canonical: url, types: { 'text/markdown': `${url}.md` } },
-    openGraph: { title, description, url, type: 'article', siteName: 'Only Skills You Need', images: ['/opengraph-image'] },
-    twitter: { card: 'summary_large_image', creator: X_HANDLE, title, description, images: ['/opengraph-image'] },
+    openGraph: { title, description, url, type: 'article', siteName: 'Only Skills You Need' },
+    twitter: { card: 'summary_large_image', creator: X_HANDLE, title, description },
   };
 }
 
@@ -43,6 +44,7 @@ export default async function SkillPage({ params }: Props) {
         <div>
           <h1>{skill.name}</h1>
           <p className="lede">{skill.summary}</p>
+          <ShareSkill name={skill.name} summary={skill.summary} url={`${SITE_URL}/${skill.name}`} />
         </div>
         <Sigil name={skill.name} />
       </div>

@@ -30,6 +30,7 @@ export const CATALOG: Record<string, CatalogEntry> = {
   'blender-to-webgl-assets': { category: WEB, summary: 'Makes low-poly 3D models in Blender and loads them in three.js as plain JSON.', needs: 'Blender and a three.js app' },
 
   'launch-kit': { category: LAUNCH, summary: 'Makes a launch video, a vertical version and the post text for a project.', needs: 'The HyperFrames skill for its 30-second film, and rclone to sync to Google Drive' },
+  'creator-reels': { category: LAUNCH, summary: 'Makes a fast vertical Reel or Short for your product, with the caption and title.', needs: 'Node.js and FFmpeg' },
   'launch-video': { category: LAUNCH, summary: 'Makes a 7-second logo film with scenes drawn from the brand.', needs: 'Node.js 20 or newer, Google Chrome and FFmpeg', credit: { author: 'Siddharth', url: 'https://github.com/SiddDevZ/launch-video-skill', license: 'MIT' } },
   'viral-hook-launch': { category: LAUNCH, summary: 'Turns a website link into a 7-second launch video with 30 fast cuts.', needs: 'Remotion, which larger companies need a licence for', credit: { author: 'Atharva Mhaske', url: 'https://github.com/atharvamhaske/viral-hook-launch', license: 'MIT' } },
   'web-app-demo-video': { category: LAUNCH, summary: 'Records a demo of a live web app without anyone moving the mouse.', needs: 'Playwright, FFmpeg and OpenScreen' },

@@ -6,10 +6,11 @@ import { HUES } from '@/lib/colors';
 import { EXAMPLES, searchSkills } from '@/lib/search';
 import { CopyCommand } from './CopyCommand';
 import { Core } from './Core';
+import { ShareSkill } from './ShareSkill';
 import { Sigil } from './Sigil';
 
 export type SkillRow = {
-  name: string; summary: string; description: string; category: string; personal: boolean; command: string;
+  name: string; summary: string; description: string; category: string; personal: boolean; command: string; url: string;
 };
 type Props = { skills: SkillRow[]; categories: string[]; intro: ReactNode; children: ReactNode };
 const NONE: string[] = [];
@@ -139,7 +140,10 @@ export function SkillBrowser({ skills, categories, intro, children }: Props) {
                   <Sigil name={skill.name} />
                   <h4><Link href={`/${skill.name}`}>{skill.name}</Link></h4>
                   <p>{skill.summary}</p>
-                  <CopyCommand compact command={skill.command} label={`Copy install command for ${skill.name}`} />
+                  <div className="card-actions">
+                    <CopyCommand compact command={skill.command} label={`Copy install command for ${skill.name}`} />
+                    <ShareSkill compact name={skill.name} summary={skill.summary} url={skill.url} />
+                  </div>
                 </li>
               ))}
             </ul>

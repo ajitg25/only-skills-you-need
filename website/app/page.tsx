@@ -7,7 +7,7 @@ import { SkillBrowser } from '@/components/SkillBrowser';
 import { CATEGORIES } from '@/lib/catalog';
 import { FAQ } from '@/lib/content';
 import { homeSchema } from '@/lib/schema';
-import { getSkill, getSteps, installCommand, loadSkills, X_HANDLE } from '@/lib/skills';
+import { getSkill, getSteps, installCommand, loadSkills, SITE_URL, X_HANDLE } from '@/lib/skills';
 
 const title = 'Free skills for AI coding agents | Ajit Gupta';
 const description = 'Install free skills that teach your AI agent to fix SEO, make launch videos, edit writing and more. Each one installs with a single command.';
@@ -30,6 +30,7 @@ export default function Home() {
   const skills = loadSkills().map(({ body: _body, credit: _credit, needs: _needs, ...skill }) => ({
     ...skill,
     command: installCommand(skill.name),
+    url: `${SITE_URL}/${skill.name}`,
   }));
   const categories = CATEGORIES.filter((name) => skills.some((skill) => skill.category === name));
   const demos = DEMOS.map(({ request, name }) => {
