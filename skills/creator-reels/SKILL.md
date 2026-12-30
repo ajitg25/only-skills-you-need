@@ -100,6 +100,8 @@ Always make this with the reel, or alone when the user has a finished one. Write
 
 Give the full path and open the folder. Then list what to know before posting: limits the reel leaves out, the date the numbers were read, licences to check (free plans of image, voice and music tools often forbid promotional use), and credits spent. Do not post it unless asked.
 
+Add the upload steps for Instagram: post it as a Reel, keep its own sound on, and pick the cover at a named second. Choose the frame with the promise in the middle, because the profile grid trims the top and bottom. Say where the link goes (see post-text.md).
+
 ## Personal and vlog reels
 
 No recipe yet. Steps 1, 5, 6 and 7 apply. Use the user's real footage and voice, never a generated version of them. After the first one they approve, write down here what worked.
