@@ -21,6 +21,16 @@ One command, three things, no questions in between:
 
 Input is the user's script, in any spelling, or only a feature name. No script: write one from the live product, in the shape below, and say so. Stop to ask only about spending, a download, or a fact only the user has.
 
+Folders, so the user only ever opens one:
+
+```
+<project>/launch-video/
+  FINAL/    <name>-launch.mp4, <name>-reel.mp4, <name>-post.md   nothing else
+  source/   <name>-film/, <name>-reel/                           code, music, screens
+```
+
+Never replace an older video in `FINAL`: a new version gets a new name, unless the user asks to replace it.
+
 ## 1. Facts first
 
 - Look at the live site and the user's last videos. Match their energy.
@@ -31,7 +41,8 @@ Input is the user's script, in any spelling, or only a feature name. No script: 
 ## 2. Launch video
 
 ```bash
-cp -R <this skill>/starter/film <project>/launch-video/<name>-film && cd "$_" && npm install && mkdir -p public/ui out
+mkdir -p <project>/launch-video/{FINAL,source}
+cp -R <this skill>/starter/film <project>/launch-video/source/<name>-film && cd "$_" && npm install && mkdir -p public/ui out
 ```
 
 `src/Film.tsx` is a full example to rewrite scene by scene; its text belongs to another product. Needs in `public/`: `music.wav`, `logo.svg`, the brand font (named in `Film`), the sounds listed in `sfx`, and screens in `ui/`.
@@ -53,14 +64,15 @@ Its own layout, never the film cropped. `starter/reel`, same steps, screens take
 
 ```bash
 npx tsc --noEmit && npx remotion render src/index.tsx <Film|Reel> out/draft.mp4 --scale=0.4 --crf=26   # look at this one first
-npx remotion render src/index.tsx <Film|Reel> out/raw.mp4 --crf=16 && node scripts/finish.mjs out/raw.mp4 out/<name>.mp4
+npx remotion render src/index.tsx <Film|Reel> out/raw.mp4 --crf=16 && node scripts/finish.mjs out/raw.mp4 out/<name>-<launch|reel>.mp4
+mv -n out/<name>-<launch|reel>.mp4 ../../FINAL/   # after the checks below
 ```
 
 Open `out/sheet.png`, and the last frame at full size: a web address wider than its box gets cut off there. Text inside a coloured box goes through `fit()`. Flashes stay at 3 a second or fewer. Transcribe the finished reel and compare it with the script, which shows if the music hides the voice. You cannot hear it: say so.
 
 ## 5. Posting text
 
-Write `out/post.md` beside the reel, following `creator-reels/references/post-text.md`, with these changes:
+Write `FINAL/<name>-post.md`, following `creator-reels/references/post-text.md`, with these changes:
 
 - Instagram action is "Comment WORD and I'll send you the link". No "link in bio", no address in the caption.
 - Add the message to send people who comment (link, the first two steps, one question), and a short public reply.
@@ -71,4 +83,4 @@ Run `humanizer` on it and print each block in the reply, ready to copy.
 
 ## 6. Hand over
 
-Both file paths, what is invented, the date of the numbers, licences (music, voice), and that the user has to answer every "WORD" comment by hand unless they set up an automatic reply. Do not post, commit or upload unless asked. `launch-kit` can sync the result to Drive.
+The `FINAL` folder and its three files, what is invented, the date of the numbers, licences (music, voice), and that the user has to answer every "WORD" comment by hand unless they set up an automatic reply. Do not post, commit or upload unless asked. `launch-kit` can sync the result to Drive.
