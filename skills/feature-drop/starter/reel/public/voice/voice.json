@@ -1,0 +1,56 @@
+[
+ {
+  "file": "01.wav",
+  "text": "Don't be unemployed in 2027!",
+  "seconds": 1.78,
+  "group": 1
+ },
+ {
+  "file": "02.wav",
+  "text": "Getting the latest job is easier than ever.",
+  "seconds": 1.65,
+  "group": 1
+ },
+ {
+  "file": "03.wav",
+  "text": "Stop doomscrolling LinkedIn. Stop applying to stale jobs.",
+  "seconds": 2.51,
+  "group": 1
+ },
+ {
+  "file": "04.wav",
+  "text": "Get ahead of the crowd!",
+  "seconds": 0.77,
+  "group": 1
+ },
+ {
+  "file": "05.wav",
+  "text": "Choose your roles. Drop your email.",
+  "seconds": 1.48,
+  "group": 2
+ },
+ {
+  "file": "06.wav",
+  "text": "The day a new job matches, it lands in your inbox.",
+  "seconds": 2.26,
+  "group": 2
+ },
+ {
+  "file": "07.wav",
+  "text": "Be the first to know. Apply right away!",
+  "seconds": 1.82,
+  "group": 2
+ },
+ {
+  "file": "08.wav",
+  "text": "It's free. No login.",
+  "seconds": 1.12,
+  "group": 2
+ },
+ {
+  "file": "09.wav",
+  "text": "Comment the word JOB below, and I'll send you the link!",
+  "seconds": 2.47,
+  "group": 3
+ }
+]
