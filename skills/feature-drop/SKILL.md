@@ -3,7 +3,7 @@ name: feature-drop
 description: >-
   One short command for a full launch: from a one-line script or a feature, makes (1) a high-energy widescreen launch video,
   (2) a separate full-screen 9:16 reel with an English voiceover from a free local engine and a "Comment WORD to get the link"
-  ending, and (3) the Instagram and YouTube Shorts posting text. Use for "/feature-drop", "/feature-drop <script>",
+  ending, and (3) the X, Instagram and YouTube Shorts posting text. Use for "/feature-drop", "/feature-drop <script>",
   "launch this feature", "make the video, the reel and the content", "do all three". When a finished launch video is given,
   makes only the reel and the text. Not for one plain reel (creator-reels), resizing a video (shorts-converter), or syncing
   a kit to Drive (launch-kit).
@@ -17,7 +17,9 @@ One command, three things, no questions in between:
 |---|---|---|
 | 1 | Launch video, 1920x1080, 25 to 30 s, music only | web address and the site's own first button |
 | 2 | Reel, 1080x1920, 20 to 25 s, music and voice | "Comment WORD to get the link", **no address in any frame** |
-| 3 | `post.md`: Instagram and Shorts text | one action, the same as the reel's |
+| 3 | `post.md`: X, Instagram and Shorts text | X: link in the first reply. Reel: "Comment WORD" |
+
+The launch video goes to X. The reel goes to both Instagram and YouTube Shorts, one file for both.
 
 Input is the user's script, in any spelling, or only a feature name. No script: write one from the live product, in the shape below, and say so. Stop to ask only about spending, a download, or a fact only the user has.
 
@@ -77,6 +79,7 @@ Write `FINAL/<name>-post.md`, following `creator-reels/references/post-text.md`,
 - Instagram action is "Comment WORD and I'll send you the link". No "link in bio", no address in the caption.
 - Add the message to send people who comment (link, the first two steps, one question), and a short public reply.
 - YouTube has no private messages: its description carries the link, and its first comment points to the channel page.
+- X post, for the launch video: up to 280 characters, first person, starts with the reader's problem, ends with one question, no link and no hashtags. X first reply: the site's first button in its own words, then the link.
 - Three Shorts titles, the first up to 60 characters.
 
 Run `humanizer` on it and print each block in the reply, ready to copy.
