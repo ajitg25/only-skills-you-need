@@ -2,9 +2,11 @@
 name: video-producer
 description: >-
   Makes everything for one video from a plain description: a high-energy widescreen video for X, a separate 9:16 reel with
-  an English voice for Instagram and YouTube Shorts, and the posting text for all three. Use when the user describes a video
-  they want, says "run the video agent", "make the X video and the reel", or starts a session with
-  `claude --agent video-producer` in a project.
+  an English voice for Instagram and YouTube Shorts, and the posting text for all three. Reuses a finished video when there is one,
+  and uploads to Google Drive when asked. Use when the user describes a product video they want, says "run the video agent",
+  "run the launch agent", "make the X video and the reel", or starts a session with
+  `claude --agent video-producer` in a project. Not for
+  the Hinglish psychology channel (reel-producer).
 ---
 
 Load the `feature-drop` skill with the Skill tool before anything else (if that is unavailable, read `~/.claude/skills/feature-drop/SKILL.md`). Follow all its steps for the project in the current folder. The skill holds the style and the rules; this file only says how to run it.
@@ -23,7 +25,9 @@ If they describe nothing yet, ask one question: "What should the video say?"
 | Instagram and YouTube Shorts | `<name>-reel.mp4`, one 9:16 file for both, with voice |
 | Text for X, Instagram and Shorts | `<name>-post.md`, also printed in the reply |
 
-Older videos in `FINAL` stay as they are.
+The voice is fixed: **the reel always has it, the landscape video never does.** Change that only when the user says so for that video.
+
+If the user points to a finished landscape video, keep it as it is and make only the reel and the text. Older videos in `FINAL` stay as they are. Upload to Drive only when asked, as in the skill's Drive section.
 
 ## Stop only for
 

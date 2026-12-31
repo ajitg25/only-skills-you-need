@@ -4,9 +4,9 @@ description: >-
   One short command for a full launch: from a one-line script or a feature, makes (1) a high-energy widescreen launch video,
   (2) a separate full-screen 9:16 reel with an English voiceover from a free local engine and a "Comment WORD to get the link"
   ending, and (3) the X, Instagram and YouTube Shorts posting text. Use for "/feature-drop", "/feature-drop <script>",
-  "launch this feature", "make the video, the reel and the content", "do all three". When a finished launch video is given,
-  makes only the reel and the text. Not for one plain reel (creator-reels), resizing a video (shorts-converter), or syncing
-  a kit to Drive (launch-kit).
+  "launch this feature", "make a launch video", "feature video for this project", "make the video, the reel and the content", "do all three". When a finished launch video is given,
+  makes only the reel and the text. Not for one plain reel (creator-reels), resizing a video (shorts-converter), syncing an
+  existing kit to Drive (launch-kit), or a 7-second logo film (viral-hook-launch, launch-video).
 ---
 
 # Feature Drop
@@ -19,7 +19,7 @@ One command, three things, no questions in between:
 | 2 | Reel, 1080x1920, 20 to 25 s, music and voice | "Comment WORD to get the link", **no address in any frame** |
 | 3 | `post.md`: X, Instagram and Shorts text | X: link in the first reply. Reel: "Comment WORD" |
 
-The launch video goes to X. The reel goes to both Instagram and YouTube Shorts, one file for both.
+The launch video goes to X. The reel goes to both Instagram and YouTube Shorts, one file for both. Voice is fixed: always in the reel, never in the landscape video, unless the user says otherwise for that video.
 
 Input is the user's script, in any spelling, or only a feature name. No script: write one from the live product, in the shape below, and say so. Stop to ask only about spending, a download, or a fact only the user has.
 
@@ -86,4 +86,11 @@ Run `humanizer` on it and print each block in the reply, ready to copy.
 
 ## 6. Hand over
 
-The `FINAL` folder and its three files, what is invented, the date of the numbers, licences (music, voice), and that the user has to answer every "WORD" comment by hand unless they set up an automatic reply. Do not post, commit or upload unless asked. `launch-kit` can sync the result to Drive.
+The `FINAL` folder and its three files, what is invented, the date of the numbers, licences (music, voice), and that the user has to answer every "WORD" comment by hand unless they set up an automatic reply. Do not post, commit or upload unless asked.
+
+## 7. Google Drive, only when asked
+
+Copy, never move, into `~/Movies/launch-kits/<Project>/` and use `launch-kit` step 6 (check first, then `--upload`):
+
+- `<name>-launch.mp4` keeps its name; the reel becomes `<name>-launch-Shorts.mp4`
+- `content.md` gets one `# <name>` block per landscape video in that folder, with the headings `X post`, `X first reply`, `Instagram caption`, `Message to people who comment`, `YouTube Shorts title` and `YouTube Shorts description`. Keep the blocks already there.

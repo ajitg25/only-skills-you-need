@@ -1,6 +1,6 @@
 ---
 name: viral-hook-launch
-description: Turn a website link into a 7 second launch video in the viral pinned-logo format - the logo stays dead centre while 30 scenes cut around it, faster at first and slower towards the end, with a Dock, an iPhone, a MacBook, a card wall and the name landing last. Reads the brand from the site itself (name, logo, colour, fonts, headline, screenshots), so the link is all that is needed. Use when someone gives a product link and wants a hook video, a 7 second X or Twitter launch clip, "a video like Ribbon, Puffle or Inboxjot", or says "viral hook launch". When they only say "launch video" and not which kind, use launch-kit, which offers this film and two others.
+description: Turn a website link into a 7 second launch video in the viral pinned-logo format - the logo stays dead centre while 30 scenes cut around it, faster at first and slower towards the end, with a Dock, an iPhone, a MacBook, a card wall and the name landing last. Reads the brand from the site itself (name, logo, colour, fonts, headline, screenshots), so the link is all that is needed. Use when someone gives a product link and wants a hook video, a 7 second X or Twitter launch clip, "a video like Ribbon, Puffle or Inboxjot", or says "viral hook launch". When they only say "launch video" and not which kind, use feature-drop.
 ---
 
 # Viral Hook Launch

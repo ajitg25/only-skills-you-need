@@ -1,9 +1,10 @@
 ---
 name: launch-kit
 description: >-
-  Use when a project needs a launch video, or its launch material made or synced to Google Drive: "/launch-kit",
-  "make a launch video", "make the launch kit", "launch video, short and content for this project",
-  "sync my launch videos to Drive", "feature video for this project", or when the launch-producer agent runs. Works from inside one project, or on several named projects.
+  Use when finished launch videos and their text must be synced to Google Drive ("/launch-kit", "sync my launch videos to
+  Drive", "upload the launch kit"), or when the user wants to pick between the older film styles: a 30-second story film, a
+  7-second quick hook or a 7-second brand world. Works from inside one project, or on several named projects. For a new
+  launch or feature video with a reel and text, use feature-drop.
 ---
 
 # Launch Kit
@@ -97,6 +98,8 @@ https://funbuilds.pages.dev
 
 #indiegame #gamedev #buildinpublic
 ```
+
+`## Instagram caption` and `## Message to people who comment` are optional; `feature-drop` adds them.
 
 - X post: up to 280 characters, first person, starts with the reader's problem or the fun part, no link (it goes in the reply).
 - X first reply: the action in the words of the first click, then the link to the page where it happens.

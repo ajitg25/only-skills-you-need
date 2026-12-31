@@ -5,7 +5,7 @@ description: >-
   vlog reels: fast cuts on the beat, big type, the real product on screen, background music, plus the Instagram caption
   and the Shorts title and description. Use for "make a reel for my product", "insta reel", "YouTube short for my launch",
   "flashy / high energy reel", "reel like this one", "write the caption and Shorts title for this reel". Not for resizing
-  a finished video (shorts-converter), a landscape launch film (launch-kit), or the Hinglish psychology channel (reel-*).
+  a finished video (shorts-converter), a launch video together with its reel (feature-drop), or the Hinglish psychology channel (reel-*).
 ---
 
 # Creator Reels

@@ -41,13 +41,14 @@ for (const s of videos.filter((f) => !mains.includes(f))) if (!mains.includes(s.
 
 // 2. The content has every section, within the platform limits.
 const HEADS = ["X post", "X first reply", "YouTube Shorts title", "YouTube Shorts description"];
+const EXTRA = ["Instagram caption", "Message to people who comment"]; // optional
 const blocks = [];
 for (const line of fs.readFileSync(path.join(kit, "content.md"), "utf8").split(/\r?\n/)) {
   if (line.startsWith("# ")) blocks.push({ name: line.slice(2).trim(), parts: {} });
   else if (line.startsWith("## ")) {
     const b = blocks.at(-1) ?? die("content.md must start with a # heading");
     b.head = line.slice(3).trim();
-    if (!HEADS.includes(b.head)) die(`unknown section "${b.head}"; use ${HEADS.join(", ")}`);
+    if (![...HEADS, ...EXTRA].includes(b.head)) die(`unknown section "${b.head}"; use ${[...HEADS, ...EXTRA].join(", ")}`);
     b.parts[b.head] = "";
   } else if (blocks.at(-1)?.head) blocks.at(-1).parts[blocks.at(-1).head] += line + "\n";
   else if (line.trim()) die(`text outside a section: "${line}"`);
@@ -100,7 +101,7 @@ if (sendDoc) {
   const tmp = fs.mkdtempSync(path.join(os.tmpdir(), "launch-kit-"));
   const esc = (s) => s.replace(/[&<>]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;" })[c]);
   const para = (t) => t.split(/\n\s*\n/).map((p) => `<p>${esc(p.trim()).replace(/\n/g, "<br>")}</p>`).join("");
-  const body = blocks.map((b) => `<h1>${esc(b.name)}</h1>` + HEADS.map((h) => `<h2>${h}</h2>${para(b.parts[h])}`).join("")).join("");
+  const body = blocks.map((b) => `<h1>${esc(b.name)}</h1>` + [...HEADS, ...EXTRA].filter((h) => b.parts[h]?.trim()).map((h) => `<h2>${h}</h2>${para(b.parts[h])}`).join("")).join("");
   fs.writeFileSync(path.join(tmp, "content.html"), `<html><head><meta charset="utf-8"><style>body{font-family:Arial;font-size:11pt}</style></head><body>${body}</body></html>`);
   execFileSync("textutil", ["-convert", "docx", "-inputencoding", "UTF-8", path.join(tmp, "content.html"), "-output", path.join(tmp, "content.docx")]);
   rclone("copy", path.join(tmp, "content.docx"), remote(project), "--ignore-times", ...(isDrive ? ["--drive-import-formats", "docx"] : []));
