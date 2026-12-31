@@ -11,7 +11,7 @@ description: >-
 
 # Feature Drop
 
-One command, three things, no questions in between:
+One command, three things, two questions: the script before anything is made, and Google Drive at the end.
 
 | | Made | Ends on |
 |---|---|---|
@@ -21,7 +21,7 @@ One command, three things, no questions in between:
 
 The launch video goes to X. The reel goes to both Instagram and YouTube Shorts, one file for both. Voice is fixed: always in the reel, never in the landscape video, unless the user says otherwise for that video.
 
-Input is the user's script, in any spelling, or only a feature name. No script: write one from the live product, in the shape below, and say so. Stop to ask only about spending, a download, or a fact only the user has.
+Input is the user's script, in any spelling, or only a feature name. No script: write one from the live product, in the shape below, and say so. Apart from the two questions, stop only about spending, a download, or a fact only the user has.
 
 Folders, so the user only ever opens one:
 
@@ -40,7 +40,17 @@ Never replace an older video in `FINAL`: a new version gets a new name, unless t
 - Find one real number that proves the main line ("411 new jobs found in one day") and put its date on screen.
 - Check who can see what: crop out photos, unread counts, browser bars, email addresses and other people's names. Ask for or use the user's own screenshot when the result shows up in a private account, such as an inbox. Do not draw a fake one.
 
-## 2. Launch video
+## 2. Script, and wait for a yes
+
+Before any music, voice, screens or code, show the user in one message:
+
+- **Landscape video:** the words on screen, scene by scene, with rough seconds
+- **Reel:** every spoken line, and the comment word
+- the claims with their numbers and dates, and anything invented
+
+Then ask one question: make it, or change something? Change it and show it again until they say yes. A script the user wrote still gets shown, because grammar, claims and the reel's lines change. Skip this only if the user says "no stops" for that video.
+
+## 3. Launch video
 
 ```bash
 mkdir -p <project>/launch-video/{FINAL,source}
@@ -53,7 +63,7 @@ cp -R <this skill>/starter/film <project>/launch-video/source/<name>-film && cd 
 - **Shape:** hook with everything on frame 0, a 3-2-1 countdown into the drop, the promise, the number, the old way (2 scenes), the turn, the real product (click, choose, type, confirm), the result, the action, "Free." and "No login." if true, name and button on the last hit.
 - **Screens:** adapt `scripts/shots.mjs`. It opens the live page, blocks its sign-up and visit counting, types `you@example.com` and saves one picture per letter. Nothing is saved or sent.
 
-## 3. Reel
+## 4. Reel
 
 Its own layout, never the film cropped. `starter/reel`, same steps, screens taken at 390 x 844. Main words between y 250 and 1250.
 
@@ -62,7 +72,7 @@ Its own layout, never the film cropped. `starter/reel`, same steps, screens take
 - Put the start beat of each line in `lineAt`, then move the scene cuts to the spoken words. The music steps back by itself while the voice speaks.
 - Too long: take whole bars out of the middle of the music so its last hit lands on "send you the link".
 
-## 4. Render and check, both videos
+## 5. Render and check, both videos
 
 ```bash
 npx tsc --noEmit && npx remotion render src/index.tsx <Film|Reel> out/draft.mp4 --scale=0.4 --crf=26   # look at this one first
@@ -72,7 +82,7 @@ mv -n out/<name>-<launch|reel>.mp4 ../../FINAL/   # after the checks below
 
 Open `out/sheet.png`, and the last frame at full size: a web address wider than its box gets cut off there. Text inside a coloured box goes through `fit()`. Flashes stay at 3 a second or fewer. Transcribe the finished reel and compare it with the script, which shows if the music hides the voice. You cannot hear it: say so.
 
-## 5. Posting text
+## 6. Posting text
 
 Write `FINAL/<name>-post.md`, following `creator-reels/references/post-text.md`, with these changes:
 
@@ -84,11 +94,13 @@ Write `FINAL/<name>-post.md`, following `creator-reels/references/post-text.md`,
 
 Run `humanizer` on it and print each block in the reply, ready to copy.
 
-## 6. Hand over
+## 7. Hand over
 
 The `FINAL` folder and its three files, what is invented, the date of the numbers, licences (music, voice), and that the user has to answer every "WORD" comment by hand unless they set up an automatic reply. Do not post, commit or upload unless asked.
 
-## 7. Google Drive, only when asked
+## 8. Google Drive, optional
+
+After every hand over, end with one question: upload these to Google Drive? Upload only after a yes to that question. No answer or a no means nothing is uploaded, and it is not asked again for that video.
 
 Copy, never move, into `~/Movies/launch-kits/<Project>/` and use `launch-kit` step 6 (check first, then `--upload`):
 
