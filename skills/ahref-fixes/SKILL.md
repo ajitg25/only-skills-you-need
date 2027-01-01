@@ -8,7 +8,8 @@ description: >-
   and zero avoidable warnings (redirects, canonicals, sitemap, title/description
   lengths, Open Graph completeness, Schema.org validation, SSR speed, Ahrefs
   project scope/exclusions, and Web Analytics installation). Also use when pages
-  are not indexed ("URL is unknown to Google", sitemap pending), when pages
+  are not indexed ("URL is unknown to Google", sitemap pending), when Google
+  shows the wrong site name ("Cloudflare", "Vercel", "Netlify"), when pages
   disappear after data updates, when asked to be "on top of SEO", or for GEO,
   AEO and getting found by ChatGPT, Claude or Perplexity.
 ---
@@ -86,6 +87,36 @@ Run mentally or via validator against strict **Schema.org** rules (not just Goog
 4. **Never invent fake `aggregateRating` or `Review` blocks** just to clear optional Rich Result hints.
 5. **`JobPosting` only on a page about one job.** Google does not allow it on lists of jobs, and expired jobs must lose the markup or the page ([rules](https://developers.google.com/search/docs/appearance/structured-data/job-posting)).
 6. **Safe serialization:** Escape `<` (`JSON.stringify(data).replace(/</g, "\\u003c")`) inside `<script type="application/ld+json">`.
+
+### Site name in Google (required on every site)
+
+Google shows a site name above each result, for every page, and takes it from the **home page**. On a shared address (`*.pages.dev`, `*.vercel.app`, `*.netlify.app`) it can show the host's name instead: "Cloudflare", "Vercel". Ahrefs does not check this.
+
+Every home page has all four:
+
+1. **One** `WebSite` node with `name`, `alternateName` and `url`. `alternateName` lists other forms of the name, best first, and **ends with the site's own address in lowercase**. Google [strongly considers that backup](https://developers.google.com/search/docs/appearance/site-names) when it is not sure of `name`.
+2. `og:site_name` equal to `name`.
+3. A `<title>` that contains `name`.
+4. The same data on every copy of the home page (per country, per language, `www`).
+
+```json
+{ "@type": "WebSite", "name": "Burnt & Toast", "alternateName": ["Burnt and Toast", "burnt-toast.pages.dev"], "url": "https://burnt-toast.pages.dev/" }
+```
+
+Check it on any framework, with a live URL or a built file (`audit-build.mjs` runs it too):
+
+```bash
+node ~/.claude/skills/ahref-fixes/scripts/site-name.mjs https://example.com/
+```
+
+**When Google already shows the wrong name**, look before you edit:
+
+1. Run the script on the live home page. The tags may already be there, with only the backup address missing.
+2. Read the home page's last crawl date in Search Console URL Inspection, and compare it with the day the tags went live.
+3. Fix, deploy, run the script on the live URL again, then the owner clicks **Request indexing** on the home page. It takes days to weeks, and inner pages change after the home page.
+4. Still wrong a few weeks after a fresh crawl: suggest the site's own domain. Using the address itself as `name` is Google's last resort.
+
+Google picks the name by itself, so never promise a date or a result. The Rich Results Test does not cover site names; use [validator.schema.org](https://validator.schema.org).
 
 ---
 
@@ -172,6 +203,7 @@ A site can pass every check above while Google has never read most of it. Check 
 | Check | How | If it fails |
 | --- | --- | --- |
 | Are pages indexed? | Search Console URL Inspection, or a connected tool that reads it, on the home page plus one page of each type | "URL is unknown to Google" on everything but the home page is a discovery problem. Rewriting titles will not fix it |
+| Does Google show the right site name? | `site-name.mjs` on the live home page, and the owner searches for the brand | See "Site name in Google" in Section 5 |
 | Was the sitemap read? | Search Console → Sitemaps: is there a last-read date? | Still pending after a few days: the owner removes it, submits it again, and requests indexing for about 10 key pages |
 | Do addresses survive a data update? | `audit-build.mjs` with the live sitemap, or compare today's sitemap with last week's | See "Pages built from changing data" below |
 | Are the sitemap dates true? | Do all pages share one `lastmod`? | Use the day the content changed, or leave `lastmod` out. Google [ignores dates it cannot trust](https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap), and always ignores `priority` and `changefreq` |

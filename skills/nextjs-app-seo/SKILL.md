@@ -73,8 +73,9 @@ Implements clean, crawlable technical SEO, canonical hygiene, dedicated social c
 4. **One indexability predicate** (e.g. `isIndexableProfile()` in `lib/seo/`), unit tested, shared by page `robots` metadata, `sitemap.ts`, and `llms.txt`. Mock, seed, or empty profiles get `noindex, follow`.
 5. **Canonical URL shape:** when moving to a new path (e.g. `/user/<name>` to `/user/<name>/<year>`), `308` the old one and update every internal link.
 6. **Query-parameter views** (`?mode=`, `?focus=`): canonical to the clean URL plus `noindex, follow`. Give canvas/WebGL pages a server-rendered text summary.
-7. **Schemas:** homepage `WebSite`, `Organization`, `SoftwareApplication`/`WebApplication`; profiles `ProfilePage` + `BreadcrumbList`. Never invent `aggregateRating` or reviews to clear an "optional field" warning.
-8. **Images:** explicit `width`, `height`, and descriptive `alt` on avatars and share-card previews.
+7. **Site name in Google (required):** the homepage has exactly one `WebSite` node with `name`, `url` and an `alternateName` list that ends with the site's own lowercase address, `openGraph.siteName` equals `name`, and the `<title>` contains it. Otherwise results can show the host's name, such as "Vercel". Check with `node ~/.claude/skills/ahref-fixes/scripts/site-name.mjs <live URL or .next/server/app/index.html>`; for a wrong name already in Google, follow "Site name in Google" in the `ahref-fixes` skill.
+8. **Schemas:** homepage `WebSite`, `Organization`, `SoftwareApplication`/`WebApplication`; profiles `ProfilePage` + `BreadcrumbList`. Never invent `aggregateRating` or reviews to clear an "optional field" warning.
+9. **Images:** explicit `width`, `height`, and descriptive `alt` on avatars and share-card previews.
 
 ## 7. Analytics & Verification Tags
 
